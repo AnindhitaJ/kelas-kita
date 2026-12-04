@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --color-electric-purple: #7C3AED;
+  --color-bright-grape: #9333EA;
+  --color-sunny-yellow: #FACC15;
+  --color-coral-pink: #FB7185;
+  --color-sky-cyan: #38BDF8;
+  --color-mint-green: #34D399;
+  --color-lavender-cream: #FAF5FF;
+  --color-deep-plum: #2E1065;
+
+  --font-display: "Fredoka", "Nunito", ui-rounded, system-ui, sans-serif;
+  --font-sans: "Nunito", ui-rounded, system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #FAF5FF;
+    color: #2E1065;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Subtle storybook dot pattern */
+.bg-storybook-dots {
+  background-image: radial-gradient(#DDD6FE 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+}
+
+/* Tactile pop shadow utilities */
+.shadow-pop-purple {
+  box-shadow: 0 6px 0 #5B21B6;
+}
+
+.shadow-pop-yellow {
+  box-shadow: 0 6px 0 #CA8A04;
+}
+
+.shadow-pop-soft {
+  box-shadow: 0 10px 25px -5px rgba(124, 58, 237, 0.12), 0 4px 10px -2px rgba(124, 58, 237, 0.06);
+}

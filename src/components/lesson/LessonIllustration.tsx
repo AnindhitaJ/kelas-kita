@@ -1,0 +1,1573 @@
+import React from 'react';
+import type { IllustrationKey } from '../../types/lesson';
+import { KikiMascot } from '../ui/KikiMascot';
+
+interface LessonIllustrationProps {
+  illustration: IllustrationKey;
+  className?: string;
+}
+
+export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
+  illustration,
+  className = '',
+}) => {
+  switch (illustration) {
+    case 'solar-system-overview':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#1E1B4B" />
+          {/* Stars */}
+          <circle cx="48" cy="40" r="3" fill="#FACC15" />
+          <circle cx="120" cy="28" r="2" fill="#FFFFFF" />
+          <circle cx="310" cy="36" r="3.5" fill="#38BDF8" />
+          <circle cx="378" cy="70" r="2.5" fill="#FACC15" />
+          <circle cx="66" cy="218" r="2.5" fill="#FFFFFF" />
+          <circle cx="364" cy="212" r="3" fill="#FB7185" />
+          {/* Orbit rings */}
+          <ellipse cx="95" cy="130" rx="76" ry="38" stroke="#6D28D9" strokeWidth="2" strokeDasharray="5 5" />
+          <ellipse cx="95" cy="130" rx="135" ry="66" stroke="#7C3AED" strokeWidth="2" strokeDasharray="6 6" />
+          <ellipse cx="95" cy="130" rx="205" ry="96" stroke="#8B5CF6" strokeWidth="2" strokeDasharray="6 6" />
+          <ellipse cx="95" cy="130" rx="285" ry="118" stroke="#A78BFA" strokeWidth="1.5" strokeDasharray="6 6" />
+          {/* Sun */}
+          <circle cx="72" cy="130" r="46" fill="#FACC15" fillOpacity="0.22" />
+          <circle cx="72" cy="130" r="34" fill="#FACC15" stroke="#F59E0B" strokeWidth="4" />
+          <circle cx="62" cy="122" r="5" fill="#FEF08A" />
+          {/* Mercury */}
+          <circle cx="152" cy="105" r="8" fill="#CBD5E1" stroke="#64748B" strokeWidth="2" />
+          {/* Venus */}
+          <circle cx="184" cy="156" r="11" fill="#FDBA74" stroke="#EA580C" strokeWidth="2.5" />
+          {/* Earth */}
+          <circle cx="222" cy="94" r="14" fill="#38BDF8" stroke="#0284C7" strokeWidth="2.5" />
+          <path d="M214 91 Q222 86 229 93 Q224 102 216 98 Z" fill="#34D399" />
+          {/* Mars */}
+          <circle cx="256" cy="176" r="11" fill="#FB7185" stroke="#E11D48" strokeWidth="2.5" />
+          {/* Jupiter */}
+          <circle cx="305" cy="116" r="24" fill="#FBBF24" stroke="#D97706" strokeWidth="3" />
+          <path d="M284 111 H326 M283 121 H327" stroke="#F97316" strokeWidth="4" strokeLinecap="round" />
+          {/* Saturn */}
+          <ellipse cx="364" cy="166" rx="32" ry="9" transform="rotate(-18 364 166)" stroke="#FDE047" strokeWidth="5" />
+          <circle cx="364" cy="166" r="16" fill="#FDE68A" stroke="#CA8A04" strokeWidth="2.5" />
+          {/* Neptune */}
+          <circle cx="372" cy="76" r="12" fill="#60A5FA" stroke="#2563EB" strokeWidth="2.5" />
+        </svg>
+      );
+
+    case 'sun-core':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FFF7ED" />
+          <circle cx="210" cy="130" r="96" fill="#FEF08A" fillOpacity="0.65" />
+          <circle cx="210" cy="130" r="76" fill="#FDE047" fillOpacity="0.85" />
+          {/* Sun rays */}
+          {[0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330].map((deg) => (
+            <line
+              key={deg}
+              x1="210"
+              y1="26"
+              x2="210"
+              y2="46"
+              stroke="#F59E0B"
+              strokeWidth="6"
+              strokeLinecap="round"
+              transform={`rotate(${deg} 210 130)`}
+            />
+          ))}
+          <circle cx="210" cy="130" r="58" fill="#FACC15" stroke="#EA580C" strokeWidth="5" />
+          {/* Cute face on Sun */}
+          <circle cx="192" cy="122" r="6" fill="#7C2D12" />
+          <circle cx="228" cy="122" r="6" fill="#7C2D12" />
+          <ellipse cx="180" cy="134" rx="7" ry="4" fill="#FB7185" fillOpacity="0.6" />
+          <ellipse cx="240" cy="134" rx="7" ry="4" fill="#FB7185" fillOpacity="0.6" />
+          <path d="M196 142 Q210 156 224 142" stroke="#7C2D12" strokeWidth="4.5" strokeLinecap="round" />
+        </svg>
+      );
+
+    case 'inner-planets':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#1E1B4B" />
+          <circle cx="44" cy="40" r="2.5" fill="#FACC15" />
+          <circle cx="380" cy="44" r="3" fill="#38BDF8" />
+          <circle cx="215" cy="34" r="2" fill="#FFFFFF" />
+          {/* Mercury */}
+          <circle cx="72" cy="126" r="20" fill="#CBD5E1" stroke="#64748B" strokeWidth="3.5" />
+          <circle cx="66" cy="120" r="4" fill="#94A3B8" />
+          <circle cx="79" cy="133" r="5" fill="#94A3B8" />
+          <text x="72" y="180" textAnchor="middle" fill="#FFFFFF" fontSize="14" fontWeight="800">Merkurius</text>
+          {/* Venus */}
+          <circle cx="164" cy="126" r="28" fill="#FDBA74" stroke="#EA580C" strokeWidth="3.5" />
+          <path d="M142 120 Q164 112 186 120" stroke="#FED7AA" strokeWidth="4" strokeLinecap="round" />
+          <text x="164" y="180" textAnchor="middle" fill="#FFFFFF" fontSize="14" fontWeight="800">Venus</text>
+          {/* Earth */}
+          <circle cx="262" cy="126" r="30" fill="#38BDF8" stroke="#0284C7" strokeWidth="3.5" />
+          <path d="M244 118 Q258 106 274 118 Q270 138 250 134 Z" fill="#34D399" />
+          <circle cx="275" cy="138" r="7" fill="#34D399" />
+          <text x="262" y="180" textAnchor="middle" fill="#FFFFFF" fontSize="14" fontWeight="800">Bumi</text>
+          {/* Mars */}
+          <circle cx="352" cy="126" r="23" fill="#FB7185" stroke="#BE123C" strokeWidth="3.5" />
+          <circle cx="346" cy="119" r="5" fill="#FDA4AF" />
+          <text x="352" y="180" textAnchor="middle" fill="#FFFFFF" fontSize="14" fontWeight="800">Mars</text>
+        </svg>
+      );
+
+    case 'outer-planets':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#0C4A6E" />
+          <circle cx="52" cy="36" r="2.5" fill="#FACC15" />
+          <circle cx="368" cy="40" r="3" fill="#FDE047" />
+          {/* Jupiter */}
+          <circle cx="82" cy="124" r="42" fill="#FBBF24" stroke="#B45309" strokeWidth="4" />
+          <path d="M44 112 H120 M42 126 H122 M48 140 H116" stroke="#EA580C" strokeWidth="5" strokeLinecap="round" />
+          <ellipse cx="94" cy="134" rx="10" ry="6" fill="#EF4444" />
+          <text x="82" y="196" textAnchor="middle" fill="#FFFFFF" fontSize="14" fontWeight="800">Jupiter</text>
+          {/* Saturn */}
+          <ellipse cx="196" cy="124" rx="50" ry="14" transform="rotate(-16 196 124)" stroke="#FDE047" strokeWidth="7" />
+          <circle cx="196" cy="124" r="28" fill="#FEF08A" stroke="#CA8A04" strokeWidth="3.5" />
+          <text x="196" y="196" textAnchor="middle" fill="#FFFFFF" fontSize="14" fontWeight="800">Saturnus</text>
+          {/* Uranus */}
+          <circle cx="294" cy="124" r="24" fill="#67E8F9" stroke="#0891B2" strokeWidth="3.5" />
+          <ellipse cx="294" cy="124" rx="8" ry="34" transform="rotate(14 294 124)" stroke="#CFFAFE" strokeWidth="3" />
+          <text x="294" y="196" textAnchor="middle" fill="#FFFFFF" fontSize="14" fontWeight="800">Uranus</text>
+          {/* Neptune */}
+          <circle cx="368" cy="124" r="24" fill="#60A5FA" stroke="#1D4ED8" strokeWidth="3.5" />
+          <path d="M352 120 Q368 114 384 122" stroke="#93C5FD" strokeWidth="4" strokeLinecap="round" />
+          <text x="368" y="196" textAnchor="middle" fill="#FFFFFF" fontSize="14" fontWeight="800">Neptunus</text>
+        </svg>
+      );
+
+    case 'earth-orbit':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#064E3B" />
+          <ellipse cx="210" cy="130" rx="146" ry="74" stroke="#6EE7B7" strokeWidth="3.5" strokeDasharray="10 8" />
+          <circle cx="210" cy="130" r="38" fill="#FACC15" stroke="#EA580C" strokeWidth="4" />
+          <circle cx="338" cy="96" r="26" fill="#38BDF8" stroke="#0284C7" strokeWidth="4" />
+          <path d="M324 90 Q336 82 348 92 Q342 108 328 104 Z" fill="#34D399" />
+          <circle cx="372" cy="74" r="8" fill="#E2E8F0" stroke="#94A3B8" strokeWidth="2" />
+          <text x="210" y="230" textAnchor="middle" fill="#D1FAE5" fontSize="15" fontWeight="800">
+            Jalur Orbit Bumi Mengelilingi Matahari
+          </text>
+        </svg>
+      );
+
+    case 'saturn-rings':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#2E1065" />
+          <circle cx="64" cy="48" r="3.5" fill="#FACC15" />
+          <circle cx="352" cy="52" r="4" fill="#38BDF8" />
+          <circle cx="96" cy="212" r="3" fill="#FB7185" />
+          <ellipse cx="210" cy="134" rx="132" ry="36" transform="rotate(-14 210 134)" stroke="#FDE047" strokeWidth="14" />
+          <ellipse cx="210" cy="134" rx="108" ry="27" transform="rotate(-14 210 134)" stroke="#FB923C" strokeWidth="5" />
+          <circle cx="210" cy="134" r="56" fill="#FDE68A" stroke="#CA8A04" strokeWidth="5" />
+          <path d="M160 124 Q210 112 260 124" stroke="#F59E0B" strokeWidth="5" strokeLinecap="round" />
+          <path d="M162 146 Q210 136 258 146" stroke="#F59E0B" strokeWidth="4" strokeLinecap="round" />
+        </svg>
+      );
+
+    case 'astronaut-kiki':
+      return (
+        <div
+          className={`w-full rounded-3xl bg-gradient-to-br from-[#2E1065] via-[#4C1D95] to-[#7C3AED] p-6 flex items-center justify-center relative overflow-hidden min-h-[220px] ${className}`}
+        >
+          <div className="absolute top-5 left-7 w-3 h-3 rounded-full bg-[#FACC15]" />
+          <div className="absolute top-12 right-10 w-2.5 h-2.5 rounded-full bg-[#38BDF8]" />
+          <div className="absolute bottom-8 left-12 w-2.5 h-2.5 rounded-full bg-[#FB7185]" />
+          <div className="relative">
+            <div className="w-44 h-44 rounded-full bg-white/15 border-4 border-[#38BDF8]/70 flex items-center justify-center backdrop-blur-xs">
+              <KikiMascot expression="happy" size="lg" />
+            </div>
+          </div>
+        </div>
+      );
+
+    case 'trophy-celebration':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FEF9C3" />
+          {/* Confetti */}
+          <circle cx="70" cy="58" r="9" fill="#FB7185" />
+          <circle cx="350" cy="64" r="8" fill="#38BDF8" />
+          <circle cx="96" cy="202" r="7" fill="#34D399" />
+          <circle cx="330" cy="196" r="9" fill="#7C3AED" />
+          {/* Trophy */}
+          <path d="M148 74 C122 74 118 118 152 124" stroke="#CA8A04" strokeWidth="8" strokeLinecap="round" />
+          <path d="M272 74 C298 74 302 118 268 124" stroke="#CA8A04" strokeWidth="8" strokeLinecap="round" />
+          <path d="M150 60 H270 L256 146 C250 170 170 170 164 146 Z" fill="#FACC15" stroke="#CA8A04" strokeWidth="5" strokeLinejoin="round" />
+          <rect x="196" y="166" width="28" height="32" fill="#EAB308" stroke="#CA8A04" strokeWidth="4" />
+          <rect x="164" y="196" width="92" height="22" rx="8" fill="#7C3AED" stroke="#5B21B6" strokeWidth="4" />
+          <path d="M210 82 L218 100 L238 102 L222 114 L227 134 L210 123 L193 134 L198 114 L182 102 L202 100 Z" fill="#FFFFFF" />
+        </svg>
+      );
+
+    case 'math-fractions':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FEF3C7" />
+          {/* Whole Pizza cut in 4 */}
+          <circle cx="150" cy="130" r="76" fill="#FDBA74" stroke="#C2410C" strokeWidth="6" />
+          <circle cx="150" cy="130" r="64" fill="#FDE047" />
+          <line x1="150" y1="54" x2="150" y2="206" stroke="#C2410C" strokeWidth="4" />
+          <line x1="74" y1="130" x2="226" y2="130" stroke="#C2410C" strokeWidth="4" />
+          <circle cx="124" cy="104" r="9" fill="#FB7185" />
+          <circle cx="176" cy="102" r="9" fill="#FB7185" />
+          <circle cx="122" cy="156" r="9" fill="#FB7185" />
+          <circle cx="178" cy="154" r="9" fill="#FB7185" />
+          {/* Fraction Card */}
+          <rect x="266" y="68" width="108" height="124" rx="24" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="4" />
+          <text x="320" y="118" textAnchor="middle" fill="#7C3AED" fontSize="38" fontWeight="900">1</text>
+          <line x1="292" y1="132" x2="348" y2="132" stroke="#2E1065" strokeWidth="5" strokeLinecap="round" />
+          <text x="320" y="174" textAnchor="middle" fill="#FB7185" fontSize="38" fontWeight="900">4</text>
+        </svg>
+      );
+
+    case 'story-book':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FFE4E6" />
+          <path d="M74 84 C116 66 174 72 210 92 L210 202 C172 184 116 180 74 196 Z" fill="#FFFFFF" stroke="#E11D48" strokeWidth="5" strokeLinejoin="round" />
+          <path d="M346 84 C304 66 246 72 210 92 L210 202 C248 184 304 180 346 196 Z" fill="#FFF1F2" stroke="#E11D48" strokeWidth="5" strokeLinejoin="round" />
+          <line x1="102" y1="116" x2="180" y2="122" stroke="#FDA4AF" strokeWidth="6" strokeLinecap="round" />
+          <line x1="102" y1="140" x2="180" y2="146" stroke="#FDA4AF" strokeWidth="6" strokeLinecap="round" />
+          <line x1="240" y1="122" x2="318" y2="116" stroke="#FDA4AF" strokeWidth="6" strokeLinecap="round" />
+          <line x1="240" y1="146" x2="318" y2="140" stroke="#FDA4AF" strokeWidth="6" strokeLinecap="round" />
+          <circle cx="210" cy="48" r="14" fill="#FACC15" stroke="#CA8A04" strokeWidth="3" />
+        </svg>
+      );
+
+    case 'english-greetings':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#E0F2FE" />
+          <circle cx="96" cy="84" r="34" fill="#FACC15" stroke="#EA580C" strokeWidth="4" />
+          <rect x="160" y="64" width="190" height="66" rx="24" fill="#FFFFFF" stroke="#0284C7" strokeWidth="4" />
+          <text x="255" y="106" textAnchor="middle" fill="#0369A1" fontSize="24" fontWeight="900">Good Morning!</text>
+          <rect x="90" y="152" width="180" height="58" rx="24" fill="#7C3AED" stroke="#5B21B6" strokeWidth="4" />
+          <text x="180" y="189" textAnchor="middle" fill="#FFFFFF" fontSize="22" fontWeight="900">Hello, Friend!</text>
+        </svg>
+      );
+
+    case 'indonesia-map':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#D1FAE5" />
+          {/* Stylized Archipelago Islands */}
+          <path d="M56 108 Q84 128 110 162 Q92 174 72 156 Q48 134 56 108 Z" fill="#10B981" stroke="#047857" strokeWidth="4" />
+          <path d="M122 178 Q174 182 214 186 Q210 202 164 200 Q124 196 122 178 Z" fill="#10B981" stroke="#047857" strokeWidth="4" />
+          <path d="M174 102 Q216 96 226 138 Q196 156 170 140 Z" fill="#34D399" stroke="#047857" strokeWidth="4" />
+          <path d="M248 112 Q272 106 276 138 Q264 156 246 146 Z" fill="#34D399" stroke="#047857" strokeWidth="4" />
+          <path d="M306 128 Q354 118 378 158 Q350 176 314 160 Z" fill="#10B981" stroke="#047857" strokeWidth="4" />
+          {/* Mini Flag */}
+          <rect x="190" y="42" width="44" height="14" rx="2" fill="#EF4444" />
+          <rect x="190" y="56" width="44" height="14" rx="2" fill="#FFFFFF" stroke="#CBD5E1" strokeWidth="1" />
+          <line x1="190" y1="40" x2="190" y2="86" stroke="#064E3B" strokeWidth="4" strokeLinecap="round" />
+        </svg>
+      );
+
+    case 'cake-party':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FEF9C3" />
+          {/* Party bunting flags */}
+          <path d="M20 34 Q210 74 400 34" stroke="#7C3AED" strokeWidth="3" />
+          <path d="M64 44 L86 48 L74 72 Z" fill="#FB7185" />
+          <path d="M140 54 L164 56 L152 80 Z" fill="#38BDF8" />
+          <path d="M256 56 L280 54 L268 80 Z" fill="#34D399" />
+          <path d="M334 48 L356 44 L346 72 Z" fill="#7C3AED" />
+          {/* Cake Plate */}
+          <ellipse cx="210" cy="212" rx="116" ry="20" fill="#FFFFFF" stroke="#DDD6FE" strokeWidth="4" />
+          {/* Cake Base */}
+          <rect x="118" y="138" width="184" height="70" rx="18" fill="#FDBA74" stroke="#C2410C" strokeWidth="4.5" />
+          {/* Pink Frosting Drip */}
+          <path d="M118 152 Q142 172 164 152 Q186 172 210 152 Q234 172 256 152 Q278 172 302 152 V138 H118 Z" fill="#FB7185" stroke="#BE123C" strokeWidth="3.5" strokeLinejoin="round" />
+          {/* Candles */}
+          <rect x="168" y="96" width="12" height="42" rx="4" fill="#38BDF8" stroke="#0284C7" strokeWidth="3" />
+          <rect x="204" y="90" width="12" height="48" rx="4" fill="#FACC15" stroke="#CA8A04" strokeWidth="3" />
+          <rect x="240" y="96" width="12" height="42" rx="4" fill="#34D399" stroke="#059669" strokeWidth="3" />
+          {/* Flames */}
+          <path d="M174 76 C181 84 181 94 174 96 C167 94 167 84 174 76 Z" fill="#F59E0B" />
+          <path d="M210 70 C217 78 217 88 210 90 C203 88 203 78 210 70 Z" fill="#F59E0B" />
+          <path d="M246 76 C253 84 253 94 246 96 C239 94 239 84 246 76 Z" fill="#F59E0B" />
+        </svg>
+      );
+
+    case 'cake-sliced':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FFF7ED" />
+          {/* Round Top-Down Cake Divided into 4 Equal Slices */}
+          <circle cx="154" cy="130" r="82" fill="#FDE68A" stroke="#CA8A04" strokeWidth="5" />
+          {/* Highlighted 1/4 slice */}
+          <path d="M154 130 L154 48 A82 82 0 0 1 236 130 Z" fill="#FB7185" stroke="#BE123C" strokeWidth="4" />
+          <line x1="154" y1="48" x2="154" y2="212" stroke="#92400E" strokeWidth="4" />
+          <line x1="72" y1="130" x2="236" y2="130" stroke="#92400E" strokeWidth="4" />
+          {/* Cherries */}
+          <circle cx="188" cy="96" r="9" fill="#FFFFFF" stroke="#BE123C" strokeWidth="3" />
+          <circle cx="120" cy="96" r="9" fill="#FB7185" />
+          <circle cx="120" cy="164" r="9" fill="#FB7185" />
+          <circle cx="188" cy="164" r="9" fill="#FB7185" />
+          {/* Label Badge */}
+          <rect x="272" y="66" width="114" height="128" rx="24" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="4" />
+          <text x="329" y="114" textAnchor="middle" fill="#FB7185" fontSize="36" fontWeight="900">1</text>
+          <line x1="298" y1="128" x2="360" y2="128" stroke="#2E1065" strokeWidth="5" strokeLinecap="round" />
+          <text x="329" y="170" textAnchor="middle" fill="#7C3AED" fontSize="36" fontWeight="900">4</text>
+        </svg>
+      );
+
+    case 'fraction-anatomy':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#F3E8FF" />
+          {/* Big Fraction Box */}
+          <rect x="76" y="42" width="126" height="176" rx="28" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="5" />
+          <text x="139" y="112" textAnchor="middle" fill="#FB7185" fontSize="54" fontWeight="900">3</text>
+          <line x1="102" y1="130" x2="176" y2="130" stroke="#2E1065" strokeWidth="7" strokeLinecap="round" />
+          <text x="139" y="194" textAnchor="middle" fill="#0284C7" fontSize="54" fontWeight="900">4</text>
+          {/* Arrows & Labels */}
+          <path d="M210 92 H244" stroke="#FB7185" strokeWidth="5" strokeLinecap="round" />
+          <rect x="248" y="64" width="144" height="54" rx="18" fill="#FFE4E6" stroke="#FB7185" strokeWidth="3.5" />
+          <text x="320" y="90" textAnchor="middle" fill="#9F1239" fontSize="16" fontWeight="900">PEMBILANG</text>
+          <text x="320" y="108" textAnchor="middle" fill="#BE123C" fontSize="11" fontWeight="700">Bagian yang diambil</text>
+
+          <path d="M210 172 H244" stroke="#0284C7" strokeWidth="5" strokeLinecap="round" />
+          <rect x="248" y="144" width="144" height="54" rx="18" fill="#E0F2FE" stroke="#38BDF8" strokeWidth="3.5" />
+          <text x="320" y="170" textAnchor="middle" fill="#0369A1" fontSize="16" fontWeight="900">PENYEBUT</text>
+          <text x="320" y="188" textAnchor="middle" fill="#0284C7" fontSize="11" fontWeight="700">Total semua potongan</text>
+        </svg>
+      );
+
+    case 'equivalent-fractions':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#ECFDF5" />
+          {/* Left Circle: 1/2 */}
+          <circle cx="110" cy="118" r="64" fill="#FFFFFF" stroke="#059669" strokeWidth="4.5" />
+          <path d="M110 54 A64 64 0 0 1 110 182 Z" fill="#34D399" stroke="#059669" strokeWidth="4" />
+          <text x="110" y="218" textAnchor="middle" fill="#064E3B" fontSize="24" fontWeight="900">1/2</text>
+          {/* Equals Sign */}
+          <rect x="194" y="104" width="32" height="9" rx="4.5" fill="#7C3AED" />
+          <rect x="194" y="122" width="32" height="9" rx="4.5" fill="#7C3AED" />
+          {/* Right Circle: 2/4 */}
+          <circle cx="310" cy="118" r="64" fill="#FFFFFF" stroke="#059669" strokeWidth="4.5" />
+          <path d="M310 54 A64 64 0 0 1 310 182 Z" fill="#34D399" stroke="#059669" strokeWidth="4" />
+          <line x1="246" y1="118" x2="374" y2="118" stroke="#059669" strokeWidth="4" />
+          <line x1="310" y1="54" x2="310" y2="182" stroke="#059669" strokeWidth="4" />
+          <text x="310" y="218" textAnchor="middle" fill="#064E3B" fontSize="24" fontWeight="900">2/4</text>
+        </svg>
+      );
+
+    case 'detective-kiki':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FFF1F2" />
+          {/* Open Book */}
+          <path d="M74 106 C116 88 174 92 210 112 L210 212 C172 194 116 190 74 206 Z" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="4.5" strokeLinejoin="round" />
+          <path d="M346 106 C304 88 246 92 210 112 L210 212 C248 194 304 190 346 206 Z" fill="#FAF5FF" stroke="#7C3AED" strokeWidth="4.5" strokeLinejoin="round" />
+          {/* Magnifying Glass */}
+          <circle cx="232" cy="108" r="46" fill="#E0F2FE" fillOpacity="0.85" stroke="#0284C7" strokeWidth="7" />
+          <line x1="266" y1="142" x2="306" y2="182" stroke="#CA8A04" strokeWidth="14" strokeLinecap="round" />
+          <text x="232" y="120" textAnchor="middle" fill="#7C3AED" fontSize="34" fontWeight="900">?</text>
+          {/* Sparkles */}
+          <circle cx="88" cy="54" r="8" fill="#FACC15" />
+          <circle cx="340" cy="60" r="7" fill="#FB7185" />
+        </svg>
+      );
+
+    case 'fable-forest':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#DCFCE7" />
+          {/* Sky & Sun */}
+          <circle cx="354" cy="56" r="28" fill="#FACC15" stroke="#EA580C" strokeWidth="3.5" />
+          {/* Hills */}
+          <path d="M0 202 Q110 144 220 198 Q320 156 420 192 V260 H0 Z" fill="#34D399" />
+          {/* Trees */}
+          <rect x="64" y="128" width="18" height="58" rx="4" fill="#92400E" />
+          <circle cx="73" cy="112" r="36" fill="#10B981" stroke="#047857" strokeWidth="4" />
+          {/* Cute Rabbit / Kancil silhouette badge */}
+          <circle cx="174" cy="176" r="26" fill="#FDBA74" stroke="#C2410C" strokeWidth="4" />
+          <ellipse cx="164" cy="144" rx="7" ry="18" fill="#FDBA74" stroke="#C2410C" strokeWidth="3.5" />
+          <ellipse cx="184" cy="144" rx="7" ry="18" fill="#FDBA74" stroke="#C2410C" strokeWidth="3.5" />
+          <circle cx="167" cy="172" r="3.5" fill="#2E1065" />
+          <circle cx="182" cy="172" r="3.5" fill="#2E1065" />
+          {/* Cute Turtle / Kura-kura */}
+          <path d="M254 196 C254 162 316 162 316 196 Z" fill="#059669" stroke="#064E3B" strokeWidth="4" />
+          <circle cx="326" cy="184" r="14" fill="#6EE7B7" stroke="#064E3B" strokeWidth="3.5" />
+          <circle cx="331" cy="181" r="3" fill="#064E3B" />
+        </svg>
+      );
+
+    case 'story-elements':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FAF5FF" />
+          {/* Card 1: Tokoh */}
+          <rect x="26" y="48" width="112" height="164" rx="22" fill="#FFE4E6" stroke="#FB7185" strokeWidth="4" />
+          <circle cx="82" cy="102" r="24" fill="#FB7185" />
+          <text x="82" y="162" textAnchor="middle" fill="#9F1239" fontSize="16" fontWeight="900">TOKOH</text>
+          <text x="82" y="182" textAnchor="middle" fill="#BE123C" fontSize="11" fontWeight="700">Siapa pelakunya?</text>
+          {/* Card 2: Latar */}
+          <rect x="154" y="48" width="112" height="164" rx="22" fill="#E0F2FE" stroke="#38BDF8" strokeWidth="4" />
+          <path d="M180 124 L204 82 L226 112 L242 94 L256 124 Z" fill="#0284C7" />
+          <text x="210" y="162" textAnchor="middle" fill="#0369A1" fontSize="16" fontWeight="900">LATAR</text>
+          <text x="210" y="182" textAnchor="middle" fill="#0284C7" fontSize="11" fontWeight="700">Di mana & kapan?</text>
+          {/* Card 3: Amanat */}
+          <rect x="282" y="48" width="112" height="164" rx="22" fill="#FEF9C3" stroke="#FACC15" strokeWidth="4" />
+          <path d="M338 78 L345 96 L364 98 L350 110 L354 128 L338 118 L322 128 L326 110 L312 98 L331 96 Z" fill="#CA8A04" />
+          <text x="338" y="162" textAnchor="middle" fill="#713F12" fontSize="16" fontWeight="900">AMANAT</text>
+          <text x="338" y="182" textAnchor="middle" fill="#854D0E" fontSize="11" fontWeight="700">Pesan baik cerita</text>
+        </svg>
+      );
+
+    case 'fable-moral':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FEF3C7" />
+          {/* Big Heart Badge */}
+          <path d="M210 198 C142 152 114 114 134 80 C150 54 186 58 210 86 C234 58 270 54 286 80 C306 114 278 152 210 198 Z" fill="#FB7185" stroke="#BE123C" strokeWidth="5" />
+          <text x="210" y="134" textAnchor="middle" fill="#FFFFFF" fontSize="22" fontWeight="900">BAIK HATI</text>
+          <circle cx="80" cy="70" r="10" fill="#FACC15" />
+          <circle cx="340" cy="76" r="10" fill="#34D399" />
+          <circle cx="96" cy="204" r="8" fill="#38BDF8" />
+          <circle cx="326" cy="204" r="8" fill="#7C3AED" />
+        </svg>
+      );
+
+    case 'morning-wakeup':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FEF9C3" />
+          {/* Sun through window */}
+          <rect x="46" y="42" width="136" height="136" rx="22" fill="#E0F2FE" stroke="#7C3AED" strokeWidth="5" />
+          <circle cx="114" cy="108" r="34" fill="#FACC15" stroke="#EA580C" strokeWidth="4" />
+          {/* Alarm Clock */}
+          <circle cx="292" cy="128" r="56" fill="#FB7185" stroke="#BE123C" strokeWidth="5" />
+          <circle cx="292" cy="128" r="42" fill="#FFFFFF" />
+          <line x1="292" y1="128" x2="292" y2="98" stroke="#2E1065" strokeWidth="5" strokeLinecap="round" />
+          <line x1="292" y1="128" x2="314" y2="128" stroke="#7C3AED" strokeWidth="5" strokeLinecap="round" />
+          <text x="210" y="226" textAnchor="middle" fill="#713F12" fontSize="22" fontWeight="900">Wake Up! (Bangun Tidur)</text>
+        </svg>
+      );
+
+    case 'brush-teeth':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#E0F2FE" />
+          {/* Toothbrush */}
+          <rect x="66" y="136" width="236" height="24" rx="12" fill="#38BDF8" stroke="#0284C7" strokeWidth="4" />
+          <rect x="246" y="106" width="52" height="30" rx="8" fill="#FFFFFF" stroke="#0284C7" strokeWidth="4" />
+          {/* Minty Toothpaste Swirl */}
+          <path d="M248 106 Q266 82 296 98 Q304 106 286 106 Z" fill="#34D399" stroke="#059669" strokeWidth="3.5" />
+          {/* Bubbles */}
+          <circle cx="128" cy="78" r="18" fill="#FFFFFF" stroke="#38BDF8" strokeWidth="3" />
+          <circle cx="166" cy="58" r="11" fill="#FFFFFF" stroke="#38BDF8" strokeWidth="3" />
+          <circle cx="338" cy="76" r="14" fill="#FFFFFF" stroke="#34D399" strokeWidth="3" />
+          <text x="210" y="222" textAnchor="middle" fill="#0369A1" fontSize="22" fontWeight="900">Brush Teeth! (Gosok Gigi)</text>
+        </svg>
+      );
+
+    case 'go-to-school':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#F3E8FF" />
+          {/* School Building */}
+          <path d="M90 112 L210 46 L330 112 Z" fill="#FB7185" stroke="#BE123C" strokeWidth="4.5" strokeLinejoin="round" />
+          <rect x="110" y="112" width="200" height="92" rx="10" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="4.5" />
+          <rect x="184" y="144" width="52" height="60" rx="8" fill="#FACC15" stroke="#CA8A04" strokeWidth="3.5" />
+          <rect x="132" y="136" width="32" height="32" rx="6" fill="#38BDF8" stroke="#0284C7" strokeWidth="3" />
+          <rect x="256" y="136" width="32" height="32" rx="6" fill="#38BDF8" stroke="#0284C7" strokeWidth="3" />
+          <text x="210" y="236" textAnchor="middle" fill="#5B21B6" fontSize="21" fontWeight="900">Go to School! (Pergi ke Sekolah)</text>
+        </svg>
+      );
+
+    case 'night-sleep':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#1E1B4B" />
+          {/* Crescent Moon */}
+          <path d="M132 62 C98 70 86 108 106 136 C126 164 166 162 184 136 C158 144 132 126 128 100 C125 84 128 72 132 62 Z" fill="#FACC15" stroke="#F59E0B" strokeWidth="3.5" />
+          {/* Stars & Zzz */}
+          <circle cx="290" cy="70" r="5" fill="#FACC15" />
+          <circle cx="340" cy="112" r="4" fill="#38BDF8" />
+          <circle cx="74" cy="176" r="4" fill="#FB7185" />
+          <text x="266" y="146" fill="#E0E7FF" fontSize="42" fontWeight="900">Zzz...</text>
+          <text x="210" y="224" textAnchor="middle" fill="#FDE047" fontSize="22" fontWeight="900">Sleep! (Tidur Malam)</text>
+        </svg>
+      );
+
+    case 'compass-rose':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#E0F2FE" />
+          <circle cx="210" cy="130" r="82" fill="#FFFFFF" stroke="#0284C7" strokeWidth="5" />
+          {/* North (Red) & South (Blue) pointers */}
+          <path d="M210 58 L228 130 L192 130 Z" fill="#FB7185" stroke="#BE123C" strokeWidth="3" strokeLinejoin="round" />
+          <path d="M210 202 L228 130 L192 130 Z" fill="#38BDF8" stroke="#0284C7" strokeWidth="3" strokeLinejoin="round" />
+          {/* East & West */}
+          <path d="M282 130 L210 144 L210 116 Z" fill="#FACC15" stroke="#CA8A04" strokeWidth="3" strokeLinejoin="round" />
+          <path d="M138 130 L210 144 L210 116 Z" fill="#34D399" stroke="#059669" strokeWidth="3" strokeLinejoin="round" />
+          <circle cx="210" cy="130" r="10" fill="#2E1065" />
+          {/* Cardinal Labels */}
+          <text x="210" y="36" textAnchor="middle" fill="#BE123C" fontSize="22" fontWeight="900">U (Utara)</text>
+          <text x="210" y="242" textAnchor="middle" fill="#0369A1" fontSize="20" fontWeight="900">S (Selatan)</text>
+          <text x="352" y="137" textAnchor="middle" fill="#854D0E" fontSize="19" fontWeight="900">T (Timur)</text>
+          <text x="68" y="137" textAnchor="middle" fill="#047857" fontSize="19" fontWeight="900">B (Barat)</text>
+        </svg>
+      );
+
+    case 'map-symbols':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FEF9C3" />
+          {/* 4 Legend Boxes */}
+          <rect x="34" y="34" width="166" height="86" rx="20" fill="#FFFFFF" stroke="#CA8A04" strokeWidth="3.5" />
+          <path d="M62 96 L84 54 L106 96 Z" fill="#EF4444" stroke="#991B1B" strokeWidth="3" strokeLinejoin="round" />
+          <text x="150" y="83" textAnchor="middle" fill="#2E1065" fontSize="16" fontWeight="900">Gunung</text>
+
+          <rect x="220" y="34" width="166" height="86" rx="20" fill="#FFFFFF" stroke="#0284C7" strokeWidth="3.5" />
+          <path d="M242 82 Q258 60 274 82 Q290 104 306 82" stroke="#38BDF8" strokeWidth="7" strokeLinecap="round" />
+          <text x="344" y="83" textAnchor="middle" fill="#2E1065" fontSize="16" fontWeight="900">Sungai</text>
+
+          <rect x="34" y="140" width="166" height="86" rx="20" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="3.5" />
+          <rect x="64" y="168" width="32" height="32" rx="6" fill="#FB7185" stroke="#BE123C" strokeWidth="3" />
+          <circle cx="80" cy="184" r="6" fill="#FFFFFF" />
+          <text x="148" y="189" textAnchor="middle" fill="#2E1065" fontSize="16" fontWeight="900">Ibu Kota</text>
+
+          <rect x="220" y="140" width="166" height="86" rx="20" fill="#FFFFFF" stroke="#059669" strokeWidth="3.5" />
+          <ellipse cx="268" cy="184" rx="26" ry="16" fill="#38BDF8" stroke="#0284C7" strokeWidth="3.5" />
+          <text x="340" y="189" textAnchor="middle" fill="#2E1065" fontSize="16" fontWeight="900">Danau</text>
+        </svg>
+      );
+
+    case 'land-and-water':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#E0F2FE" />
+          {/* Left: Land (Mountain & Hills) */}
+          <path d="M20 212 L106 78 L192 212 Z" fill="#10B981" stroke="#047857" strokeWidth="4.5" strokeLinejoin="round" />
+          <path d="M84 112 L106 78 L128 112 L114 104 L106 114 L98 104 Z" fill="#FFFFFF" />
+          <rect x="44" y="216" width="128" height="28" rx="12" fill="#047857" />
+          <text x="108" y="235" textAnchor="middle" fill="#FFFFFF" fontSize="14" fontWeight="900">DARATAN</text>
+          {/* Right: Water (Ocean & Waves) */}
+          <path d="M220 144 Q250 124 280 144 Q310 164 340 144 Q370 124 400 144 V212 H220 Z" fill="#38BDF8" stroke="#0284C7" strokeWidth="4" />
+          <path d="M240 176 Q270 162 300 176 Q330 190 360 176" stroke="#FFFFFF" strokeWidth="4" strokeLinecap="round" />
+          <rect x="246" y="216" width="128" height="28" rx="12" fill="#0284C7" />
+          <text x="310" y="235" textAnchor="middle" fill="#FFFFFF" fontSize="14" fontWeight="900">PERAIRAN</text>
+        </svg>
+      );
+
+    case 'matter-states':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#F3E8FF" />
+          {/* Solid Box */}
+          <rect x="24" y="42" width="114" height="176" rx="22" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="4" />
+          {[62, 82, 102].map((cx) =>
+            [80, 100, 120].map((cy) => (
+              <circle key={`s-${cx}-${cy}`} cx={cx} cy={cy} r="8" fill="#7C3AED" />
+            ))
+          )}
+          <text x="81" y="168" textAnchor="middle" fill="#5B21B6" fontSize="16" fontWeight="900">PADAT</text>
+          <text x="81" y="188" textAnchor="middle" fill="#6D28D9" fontSize="11" fontWeight="700">Partikel rapat</text>
+          {/* Liquid Box */}
+          <rect x="153" y="42" width="114" height="176" rx="22" fill="#FFFFFF" stroke="#0284C7" strokeWidth="4" />
+          <circle cx="182" cy="96" r="8" fill="#38BDF8" />
+          <circle cx="208" cy="84" r="8" fill="#38BDF8" />
+          <circle cx="234" cy="98" r="8" fill="#38BDF8" />
+          <circle cx="192" cy="118" r="8" fill="#38BDF8" />
+          <circle cx="220" cy="120" r="8" fill="#38BDF8" />
+          <circle cx="242" cy="118" r="8" fill="#38BDF8" />
+          <text x="210" y="168" textAnchor="middle" fill="#0369A1" fontSize="16" fontWeight="900">CAIR</text>
+          <text x="210" y="188" textAnchor="middle" fill="#0284C7" fontSize="11" fontWeight="700">Agak renggang</text>
+          {/* Gas Box */}
+          <rect x="282" y="42" width="114" height="176" rx="22" fill="#FFFFFF" stroke="#10B981" strokeWidth="4" />
+          <circle cx="308" cy="76" r="8" fill="#34D399" />
+          <circle cx="366" cy="84" r="8" fill="#34D399" />
+          <circle cx="332" cy="108" r="8" fill="#34D399" />
+          <circle cx="372" cy="130" r="8" fill="#34D399" />
+          <circle cx="304" cy="126" r="8" fill="#34D399" />
+          <text x="339" y="168" textAnchor="middle" fill="#047857" fontSize="16" fontWeight="900">GAS</text>
+          <text x="339" y="188" textAnchor="middle" fill="#059669" fontSize="11" fontWeight="700">Bergerak bebas</text>
+        </svg>
+      );
+
+    case 'phase-changes':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#ECFDF5" />
+          {/* Ice Cube */}
+          <rect x="34" y="88" width="76" height="76" rx="16" fill="#BAE6FD" stroke="#0284C7" strokeWidth="4" />
+          <text x="72" y="132" textAnchor="middle" fill="#0369A1" fontSize="15" fontWeight="900">ES</text>
+          <text x="72" y="192" textAnchor="middle" fill="#064E3B" fontSize="13" fontWeight="800">Padat</text>
+          {/* Arrow 1 */}
+          <path d="M120 126 H162" stroke="#F59E0B" strokeWidth="5" strokeLinecap="round" />
+          <path d="M154 116 L166 126 L154 136" stroke="#F59E0B" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+          <text x="142" y="106" textAnchor="middle" fill="#B45309" fontSize="11" fontWeight="900">Mencair</text>
+          {/* Water Drop */}
+          <path d="M210 78 C210 78 248 122 248 144 C248 164 231 178 210 178 C189 178 172 164 172 144 C172 122 210 78 210 78 Z" fill="#38BDF8" stroke="#0284C7" strokeWidth="4" />
+          <text x="210" y="148" textAnchor="middle" fill="#FFFFFF" fontSize="15" fontWeight="900">AIR</text>
+          <text x="210" y="206" textAnchor="middle" fill="#064E3B" fontSize="13" fontWeight="800">Cair</text>
+          {/* Arrow 2 */}
+          <path d="M258 126 H300" stroke="#FB7185" strokeWidth="5" strokeLinecap="round" />
+          <path d="M292 116 L304 126 L292 136" stroke="#FB7185" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+          <text x="280" y="106" textAnchor="middle" fill="#BE123C" fontSize="11" fontWeight="900">Menguap</text>
+          {/* Steam Cloud */}
+          <path d="M320 148 C308 148 302 136 310 126 C312 112 328 106 340 112 C352 104 374 110 376 126 C386 130 386 148 372 148 Z" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="4" />
+          <text x="346" y="136" textAnchor="middle" fill="#5B21B6" fontSize="14" fontWeight="900">UAP</text>
+          <text x="346" y="192" textAnchor="middle" fill="#064E3B" fontSize="13" fontWeight="800">Gas</text>
+        </svg>
+      );
+
+    case 'physical-vs-chemical':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FAF5FF" />
+          {/* Left: Physical Change */}
+          <rect x="24" y="34" width="176" height="192" rx="24" fill="#E0F2FE" stroke="#38BDF8" strokeWidth="4" />
+          <text x="112" y="68" textAnchor="middle" fill="#0369A1" fontSize="16" fontWeight="900">FISIKA</text>
+          <rect x="78" y="88" width="68" height="58" rx="12" fill="#FFFFFF" stroke="#0284C7" strokeWidth="3.5" />
+          <line x1="112" y1="88" x2="112" y2="146" stroke="#38BDF8" strokeWidth="3" strokeDasharray="5 4" />
+          <text x="112" y="176" textAnchor="middle" fill="#0C4A6E" fontSize="12" fontWeight="800">Tidak terbentuk</text>
+          <text x="112" y="194" textAnchor="middle" fill="#0C4A6E" fontSize="12" fontWeight="800">zat baru</text>
+          {/* Right: Chemical Change */}
+          <rect x="220" y="34" width="176" height="192" rx="24" fill="#FFE4E6" stroke="#FB7185" strokeWidth="4" />
+          <text x="308" y="68" textAnchor="middle" fill="#BE123C" fontSize="16" fontWeight="900">KIMIA</text>
+          <path d="M308 82 C328 106 332 130 308 148 C284 130 288 106 308 82 Z" fill="#F59E0B" stroke="#C2410C" strokeWidth="3.5" />
+          <path d="M308 104 C318 118 320 132 308 142 C296 132 298 118 308 104 Z" fill="#FACC15" />
+          <text x="308" y="176" textAnchor="middle" fill="#881337" fontSize="12" fontWeight="800">Terbentuk zat</text>
+          <text x="308" y="194" textAnchor="middle" fill="#881337" fontSize="12" fontWeight="800">baru (permanen)</text>
+        </svg>
+      );
+
+    case 'exponent-tower':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#EEF2FF" />
+          {/* Big a^n Card */}
+          <rect x="46" y="42" width="146" height="176" rx="28" fill="#4F46E5" stroke="#312E81" strokeWidth="5" />
+          <text x="102" y="158" textAnchor="middle" fill="#FFFFFF" fontSize="72" fontWeight="900">2</text>
+          <text x="148" y="102" textAnchor="middle" fill="#FACC15" fontSize="42" fontWeight="900">4</text>
+          {/* Breakdown */}
+          <rect x="214" y="54" width="166" height="58" rx="18" fill="#FEF9C3" stroke="#CA8A04" strokeWidth="3.5" />
+          <text x="297" y="80" textAnchor="middle" fill="#713F12" fontSize="15" fontWeight="900">EKSPONEN (4)</text>
+          <text x="297" y="99" textAnchor="middle" fill="#854D0E" fontSize="11" fontWeight="700">Banyak pengulangan kali</text>
+
+          <rect x="214" y="138" width="166" height="68" rx="18" fill="#FFFFFF" stroke="#4F46E5" strokeWidth="3.5" />
+          <text x="297" y="166" textAnchor="middle" fill="#312E81" fontSize="15" fontWeight="900">2 × 2 × 2 × 2</text>
+          <text x="297" y="190" textAnchor="middle" fill="#FB7185" fontSize="18" fontWeight="900">= 16</text>
+        </svg>
+      );
+
+    case 'exponential-growth':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#1E1B4B" />
+          {/* Grid lines */}
+          <line x1="56" y1="212" x2="378" y2="212" stroke="#6366F1" strokeWidth="3" />
+          <line x1="56" y1="40" x2="56" y2="212" stroke="#6366F1" strokeWidth="3" />
+          {/* Exponential Curve */}
+          <path d="M68 202 Q180 198 254 148 Q316 106 356 48" stroke="#FB7185" strokeWidth="6" strokeLinecap="round" fill="none" />
+          {/* Glowing Data Points */}
+          <circle cx="98" cy="198" r="8" fill="#FACC15" />
+          <circle cx="176" cy="182" r="9" fill="#38BDF8" />
+          <circle cx="254" cy="148" r="10" fill="#34D399" />
+          <circle cx="344" cy="64" r="12" fill="#FB7185" stroke="#FFFFFF" strokeWidth="3" />
+          <text x="344" y="42" textAnchor="middle" fill="#FACC15" fontSize="15" fontWeight="900">2ˣ Melaju Cepat!</text>
+          <text x="218" y="238" textAnchor="middle" fill="#C7D2FE" fontSize="13" fontWeight="800">Waktu / Tahap Pembelahan (x)</text>
+        </svg>
+      );
+
+    case 'exponent-rules':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FFF1F2" />
+          <rect x="34" y="34" width="352" height="54" rx="18" fill="#FFFFFF" stroke="#4F46E5" strokeWidth="3.5" />
+          <text x="210" y="68" textAnchor="middle" fill="#312E81" fontSize="22" fontWeight="900">aᵐ × aⁿ = aᵐ⁺ⁿ</text>
+
+          <rect x="34" y="103" width="352" height="54" rx="18" fill="#FFFFFF" stroke="#FB7185" strokeWidth="3.5" />
+          <text x="210" y="137" textAnchor="middle" fill="#9F1239" fontSize="22" fontWeight="900">aᵐ ÷ aⁿ = aᵐ⁻ⁿ</text>
+
+          <rect x="34" y="172" width="352" height="54" rx="18" fill="#FEF9C3" stroke="#CA8A04" strokeWidth="3.5" />
+          <text x="210" y="206" textAnchor="middle" fill="#713F12" fontSize="22" fontWeight="900">a⁰ = 1 (untuk a ≠ 0)</text>
+        </svg>
+      );
+
+    case 'algebra-mystery-box':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#F3E8FF" />
+          {/* Mystery Box x */}
+          <rect x="52" y="64" width="116" height="116" rx="24" fill="#7C3AED" stroke="#5B21B6" strokeWidth="5" />
+          <rect x="52" y="64" width="116" height="28" rx="12" fill="#9333EA" stroke="#5B21B6" strokeWidth="4" />
+          <text x="110" y="148" textAnchor="middle" fill="#FACC15" fontSize="54" fontWeight="900">x</text>
+          {/* Plus Sign */}
+          <text x="206" y="136" textAnchor="middle" fill="#2E1065" fontSize="42" fontWeight="900">+</text>
+          {/* Constant Coins */}
+          <circle cx="272" cy="100" r="24" fill="#FACC15" stroke="#CA8A04" strokeWidth="4" />
+          <circle cx="332" cy="100" r="24" fill="#FACC15" stroke="#CA8A04" strokeWidth="4" />
+          <circle cx="302" cy="152" r="24" fill="#FACC15" stroke="#CA8A04" strokeWidth="4" />
+          <text x="272" y="107" textAnchor="middle" fill="#713F12" fontSize="18" fontWeight="900">1</text>
+          <text x="332" y="107" textAnchor="middle" fill="#713F12" fontSize="18" fontWeight="900">1</text>
+          <text x="302" y="159" textAnchor="middle" fill="#713F12" fontSize="18" fontWeight="900">1</text>
+          <text x="210" y="228" textAnchor="middle" fill="#5B21B6" fontSize="22" fontWeight="900">Kotak Misteri = x + 3</text>
+        </svg>
+      );
+
+    case 'algebra-balance':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#ECFDF5" />
+          {/* Fulcrum */}
+          <path d="M180 214 L210 154 L240 214 Z" fill="#059669" stroke="#064E3B" strokeWidth="4" strokeLinejoin="round" />
+          {/* Beam */}
+          <rect x="64" y="144" width="292" height="14" rx="7" fill="#7C3AED" stroke="#5B21B6" strokeWidth="3.5" />
+          {/* Left Pan: 2x */}
+          <rect x="76" y="76" width="52" height="62" rx="14" fill="#FACC15" stroke="#CA8A04" strokeWidth="4" />
+          <text x="102" y="116" textAnchor="middle" fill="#2E1065" fontSize="28" fontWeight="900">x</text>
+          <rect x="134" y="76" width="52" height="62" rx="14" fill="#FACC15" stroke="#CA8A04" strokeWidth="4" />
+          <text x="160" y="116" textAnchor="middle" fill="#2E1065" fontSize="28" fontWeight="900">x</text>
+          {/* Right Pan: 10 */}
+          <rect x="256" y="84" width="88" height="54" rx="16" fill="#38BDF8" stroke="#0284C7" strokeWidth="4" />
+          <text x="300" y="120" textAnchor="middle" fill="#FFFFFF" fontSize="28" fontWeight="900">10</text>
+          <text x="210" y="244" textAnchor="middle" fill="#064E3B" fontSize="18" fontWeight="900">Seimbang: 2x = 10 → x = 5</text>
+        </svg>
+      );
+
+    case 'algebra-terms':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FAF5FF" />
+          {/* Big Expression 4x + 7 */}
+          <rect x="46" y="42" width="328" height="92" rx="24" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="4.5" />
+          <text x="128" y="106" textAnchor="middle" fill="#FB7185" fontSize="54" fontWeight="900">4</text>
+          <text x="172" y="106" textAnchor="middle" fill="#7C3AED" fontSize="54" fontWeight="900">x</text>
+          <text x="234" y="106" textAnchor="middle" fill="#2E1065" fontSize="46" fontWeight="900">+</text>
+          <text x="294" y="106" textAnchor="middle" fill="#059669" fontSize="54" fontWeight="900">7</text>
+          {/* 3 Term Badges */}
+          <rect x="26" y="164" width="116" height="60" rx="18" fill="#FFE4E6" stroke="#FB7185" strokeWidth="3.5" />
+          <text x="84" y="191" textAnchor="middle" fill="#9F1239" fontSize="14" fontWeight="900">KOEFISIEN</text>
+          <text x="84" y="210" textAnchor="middle" fill="#BE123C" fontSize="13" fontWeight="800">Angka 4</text>
+
+          <rect x="152" y="164" width="116" height="60" rx="18" fill="#F3E8FF" stroke="#7C3AED" strokeWidth="3.5" />
+          <text x="210" y="191" textAnchor="middle" fill="#5B21B6" fontSize="14" fontWeight="900">VARIABEL</text>
+          <text x="210" y="210" textAnchor="middle" fill="#7C3AED" fontSize="13" fontWeight="800">Huruf x</text>
+
+          <rect x="278" y="164" width="116" height="60" rx="18" fill="#D1FAE5" stroke="#34D399" strokeWidth="3.5" />
+          <text x="336" y="191" textAnchor="middle" fill="#064E3B" fontSize="14" fontWeight="900">KONSTANTA</text>
+          <text x="336" y="210" textAnchor="middle" fill="#047857" fontSize="13" fontWeight="800">Angka 7</text>
+        </svg>
+      );
+
+    case 'phase-triangle':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#EEF2FF" />
+          {/* Triangle Lines */}
+          <path d="M210 66 L104 196 H316 Z" stroke="#7C3AED" strokeWidth="4" strokeDasharray="8 6" fill="none" />
+          {/* Top: GAS */}
+          <rect x="158" y="28" width="104" height="46" rx="16" fill="#34D399" stroke="#059669" strokeWidth="3.5" />
+          <text x="210" y="57" textAnchor="middle" fill="#064E3B" fontSize="18" fontWeight="900">GAS</text>
+          {/* Bottom Left: PADAT */}
+          <rect x="40" y="182" width="112" height="46" rx="16" fill="#7C3AED" stroke="#5B21B6" strokeWidth="3.5" />
+          <text x="96" y="211" textAnchor="middle" fill="#FFFFFF" fontSize="18" fontWeight="900">PADAT</text>
+          {/* Bottom Right: CAIR */}
+          <rect x="268" y="182" width="112" height="46" rx="16" fill="#38BDF8" stroke="#0284C7" strokeWidth="3.5" />
+          <text x="324" y="211" textAnchor="middle" fill="#082F49" fontSize="18" fontWeight="900">CAIR</text>
+          {/* Side Labels */}
+          <text x="108" y="124" textAnchor="middle" fill="#5B21B6" fontSize="13" fontWeight="900">Menyublim</text>
+          <text x="314" y="124" textAnchor="middle" fill="#0369A1" fontSize="13" fontWeight="900">Menguap / Embun</text>
+          <text x="210" y="216" textAnchor="middle" fill="#B45309" fontSize="13" fontWeight="900">Mencair ⇄ Membeku</text>
+        </svg>
+      );
+
+    case 'culinary-spread':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FEF9C3" />
+          {/* Plate of Nasi Goreng */}
+          <circle cx="152" cy="134" r="74" fill="#FFFFFF" stroke="#CA8A04" strokeWidth="5" />
+          <circle cx="152" cy="134" r="54" fill="#FDBA74" />
+          {/* Fried Egg */}
+          <circle cx="156" cy="126" r="24" fill="#FFFFFF" stroke="#E2E8F0" strokeWidth="2" />
+          <circle cx="158" cy="126" r="11" fill="#FACC15" />
+          {/* Cucumber & Chili */}
+          <circle cx="114" cy="154" r="10" fill="#34D399" />
+          <circle cx="128" cy="166" r="10" fill="#34D399" />
+          <ellipse cx="184" cy="158" rx="10" ry="5" fill="#FB7185" />
+          {/* Speech Card */}
+          <rect x="248" y="64" width="144" height="132" rx="24" fill="#FFFFFF" stroke="#FB7185" strokeWidth="4" />
+          <text x="320" y="106" textAnchor="middle" fill="#BE123C" fontSize="19" fontWeight="900">Nasi Goreng</text>
+          <text x="320" y="136" textAnchor="middle" fill="#7C3AED" fontSize="15" fontWeight="800">Savory &amp; Spicy!</text>
+          <text x="320" y="166" textAnchor="middle" fill="#059669" fontSize="14" fontWeight="800">Crunchy Kerupuk</text>
+        </svg>
+      );
+
+    case 'taste-adjectives':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FFF1F2" />
+          <rect x="28" y="34" width="174" height="86" rx="22" fill="#FFE4E6" stroke="#FB7185" strokeWidth="4" />
+          <text x="115" y="74" textAnchor="middle" fill="#9F1239" fontSize="22" fontWeight="900">🌶️ SPICY</text>
+          <text x="115" y="98" textAnchor="middle" fill="#BE123C" fontSize="13" fontWeight="800">Pedas (Sambal)</text>
+
+          <rect x="218" y="34" width="174" height="86" rx="22" fill="#FEF9C3" stroke="#FACC15" strokeWidth="4" />
+          <text x="305" y="74" textAnchor="middle" fill="#713F12" fontSize="22" fontWeight="900">🍲 SAVORY</text>
+          <text x="305" y="98" textAnchor="middle" fill="#854D0E" fontSize="13" fontWeight="800">Gurih (Soto/Bakso)</text>
+
+          <rect x="28" y="140" width="174" height="86" rx="22" fill="#F3E8FF" stroke="#7C3AED" strokeWidth="4" />
+          <text x="115" y="180" textAnchor="middle" fill="#5B21B6" fontSize="22" fontWeight="900">🍰 SWEET</text>
+          <text x="115" y="204" textAnchor="middle" fill="#6D28D9" fontSize="13" fontWeight="800">Manis (Martabak)</text>
+
+          <rect x="218" y="140" width="174" height="86" rx="22" fill="#D1FAE5" stroke="#34D399" strokeWidth="4" />
+          <text x="305" y="180" textAnchor="middle" fill="#064E3B" fontSize="22" fontWeight="900">🍘 CRUNCHY</text>
+          <text x="305" y="204" textAnchor="middle" fill="#047857" fontSize="13" fontWeight="800">Renyah (Kerupuk)</text>
+        </svg>
+      );
+
+    case 'fried-rice-recipe':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#E0F2FE" />
+          {/* Wok Pan */}
+          <path d="M78 136 C78 188 122 204 176 204 C230 204 274 188 274 136 Z" fill="#334155" stroke="#0F172A" strokeWidth="5" />
+          <line x1="274" y1="142" x2="348" y2="120" stroke="#0F172A" strokeWidth="12" strokeLinecap="round" />
+          {/* Rice & Steam */}
+          <ellipse cx="176" cy="136" rx="88" ry="18" fill="#FDBA74" stroke="#EA580C" strokeWidth="3.5" />
+          <path d="M138 106 Q146 86 138 70 M176 100 Q184 80 176 64 M214 106 Q222 86 214 70" stroke="#38BDF8" strokeWidth="5" strokeLinecap="round" />
+          {/* Imperative Verbs Strip */}
+          <rect x="44" y="20" width="332" height="36" rx="14" fill="#FFFFFF" stroke="#0284C7" strokeWidth="3" />
+          <text x="210" y="44" textAnchor="middle" fill="#0369A1" fontSize="15" fontWeight="900">HEAT → ADD → STIR → SERVE!</text>
+        </svg>
+      );
+
+    case 'protractor-angles':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#EEF2FF" />
+          {/* Protractor Semi-Circle */}
+          <path d="M68 198 A142 142 0 0 1 352 198 Z" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="5" />
+          <line x1="68" y1="198" x2="352" y2="198" stroke="#2E1065" strokeWidth="5" strokeLinecap="round" />
+          {/* Angle Ray at ~65 deg */}
+          <line x1="210" y1="198" x2="296" y2="86" stroke="#FB7185" strokeWidth="6" strokeLinecap="round" />
+          {/* Right angle dashed guide */}
+          <line x1="210" y1="198" x2="210" y2="62" stroke="#CBD5E1" strokeWidth="3" strokeDasharray="6 6" />
+          {/* Angle Arcs */}
+          <path d="M254 198 A44 44 0 0 0 238 162" stroke="#FB7185" strokeWidth="5" fill="none" />
+          <text x="278" y="176" fill="#BE123C" fontSize="20" fontWeight="900">65°</text>
+          <text x="148" y="156" fill="#0284C7" fontSize="20" fontWeight="900">115°</text>
+          <text x="210" y="236" textAnchor="middle" fill="#5B21B6" fontSize="17" fontWeight="900">Sudut Berpelurus = 180°</text>
+        </svg>
+      );
+
+    case 'parallel-transversal':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FAF5FF" />
+          {/* Two Parallel Lines */}
+          <line x1="42" y1="90" x2="378" y2="90" stroke="#7C3AED" strokeWidth="6" strokeLinecap="round" />
+          <line x1="42" y1="176" x2="378" y2="176" stroke="#7C3AED" strokeWidth="6" strokeLinecap="round" />
+          {/* Transversal */}
+          <line x1="286" y1="26" x2="134" y2="234" stroke="#FB7185" strokeWidth="6" strokeLinecap="round" />
+          {/* Corresponding Angle Highlights */}
+          <circle cx="240" cy="90" r="18" fill="#FACC15" fillOpacity="0.6" stroke="#CA8A04" strokeWidth="3" />
+          <circle cx="176" cy="176" r="18" fill="#FACC15" fillOpacity="0.6" stroke="#CA8A04" strokeWidth="3" />
+          <text x="276" y="76" fill="#713F12" fontSize="18" fontWeight="900">∠A</text>
+          <text x="214" y="162" fill="#713F12" fontSize="18" fontWeight="900">∠B (Sehadap)</text>
+          <text x="210" y="244" textAnchor="middle" fill="#5B21B6" fontSize="16" fontWeight="900">Garis Sejajar: ∠A = ∠B</text>
+        </svg>
+      );
+
+    case 'ricefield-foodchain':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#DCFCE7" />
+          <text x="210" y="42" textAnchor="middle" fill="#064E3B" fontSize="18" fontWeight="900">Rantai Makanan Ekosistem Sawah</text>
+          {/* 5 Nodes */}
+          {[
+            { x: 48, emoji: '🌾', label: 'Padi', bg: '#FACC15' },
+            { x: 128, emoji: '🦗', label: 'Belalang', bg: '#34D399' },
+            { x: 210, emoji: '🐸', label: 'Katak', bg: '#38BDF8' },
+            { x: 292, emoji: '🐍', label: 'Ular', bg: '#A78BFA' },
+            { x: 372, emoji: '🦅', label: 'Elang', bg: '#FB7185' },
+          ].map((node, idx) => (
+            <g key={node.label}>
+              <circle cx={node.x} cy="130" r="30" fill={node.bg} stroke="#FFFFFF" strokeWidth="4" />
+              <text x={node.x} y="139" textAnchor="middle" fontSize="24">{node.emoji}</text>
+              <text x={node.x} y="182" textAnchor="middle" fill="#064E3B" fontSize="13" fontWeight="900">{node.label}</text>
+              {idx < 4 && (
+                <path d={`M${node.x + 32} 130 H${node.x + 46}`} stroke="#047857" strokeWidth="4" strokeLinecap="round" />
+              )}
+            </g>
+          ))}
+          <text x="210" y="226" textAnchor="middle" fill="#047857" fontSize="14" fontWeight="800">Aliran Energi: Produsen → Konsumen I–IV</text>
+        </svg>
+      );
+
+    case 'energy-pyramid':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#ECFDF5" />
+          {/* 4 Pyramid Tiers */}
+          <path d="M210 30 L262 84 H158 Z" fill="#FB7185" stroke="#BE123C" strokeWidth="3.5" strokeLinejoin="round" />
+          <text x="210" y="72" textAnchor="middle" fill="#FFFFFF" fontSize="12" fontWeight="900">Elang</text>
+
+          <path d="M154 88 H266 L296 132 H124 Z" fill="#FACC15" stroke="#CA8A04" strokeWidth="3.5" strokeLinejoin="round" />
+          <text x="210" y="116" textAnchor="middle" fill="#713F12" fontSize="14" fontWeight="900">Ular &amp; Katak</text>
+
+          <path d="M120 136 H300 L332 180 H88 Z" fill="#38BDF8" stroke="#0284C7" strokeWidth="3.5" strokeLinejoin="round" />
+          <text x="210" y="164" textAnchor="middle" fill="#082F49" fontSize="15" fontWeight="900">Konsumen I (Herbivora)</text>
+
+          <path d="M84 184 H336 L366 228 H54 Z" fill="#34D399" stroke="#059669" strokeWidth="3.5" strokeLinejoin="round" />
+          <text x="210" y="212" textAnchor="middle" fill="#064E3B" fontSize="16" fontWeight="900">Produsen (Tumbuhan Hijau)</text>
+        </svg>
+      );
+
+    case 'procedure-blueprint':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FFF1F2" />
+          {[
+            { y: 30, num: '1', title: 'TUJUAN', desc: 'Hasil akhir yang ingin dicapai', bg: '#F3E8FF', stroke: '#7C3AED' },
+            { y: 86, num: '2', title: 'ALAT & BAHAN', desc: 'Perlengkapan & takaran', bg: '#FEF9C3', stroke: '#CA8A04' },
+            { y: 142, num: '3', title: 'LANGKAH-LANGKAH', desc: 'Urutan kerja kalimat imperatif', bg: '#E0F2FE', stroke: '#0284C7' },
+            { y: 198, num: '4', title: 'PENUTUP', desc: 'Ucapan selamat / tips opsional', bg: '#D1FAE5', stroke: '#059669' },
+          ].map((row) => (
+            <g key={row.num}>
+              <rect x="40" y={row.y} width="340" height="44" rx="14" fill={row.bg} stroke={row.stroke} strokeWidth="3" />
+              <circle cx="68" cy={row.y + 22} r="13" fill={row.stroke} />
+              <text x="68" y={row.y + 27} textAnchor="middle" fill="#FFFFFF" fontSize="14" fontWeight="900">{row.num}</text>
+              <text x="94" y={row.y + 20} fill="#2E1065" fontSize="13" fontWeight="900">{row.title}</text>
+              <text x="94" y={row.y + 36} fill="#4C1D95" fontSize="11" fontWeight="700">{row.desc}</text>
+            </g>
+          ))}
+        </svg>
+      );
+
+    case 'compost-steps':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#D1FAE5" />
+          {/* Mini Compost Bin */}
+          <rect x="136" y="76" width="148" height="128" rx="20" fill="#7C3AED" stroke="#5B21B6" strokeWidth="5" />
+          <rect x="124" y="56" width="172" height="26" rx="10" fill="#FACC15" stroke="#CA8A04" strokeWidth="4" />
+          {/* Layers inside */}
+          <rect x="152" y="156" width="116" height="28" rx="8" fill="#92400E" />
+          <rect x="152" y="122" width="116" height="28" rx="8" fill="#34D399" />
+          <rect x="152" y="92" width="116" height="24" rx="8" fill="#FDBA74" />
+          <text x="210" y="234" textAnchor="middle" fill="#064E3B" fontSize="18" fontWeight="900">Proyek Kompos Mini Kelas 7 ♻️</text>
+        </svg>
+      );
+
+    case 'pythagoras-proof':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FAF5FF" />
+          {/* Square a^2 (left) */}
+          <rect x="86" y="92" width="60" height="60" fill="#38BDF8" fillOpacity="0.85" stroke="#0284C7" strokeWidth="3.5" />
+          <text x="116" y="128" textAnchor="middle" fill="#082F49" fontSize="18" fontWeight="900">a²</text>
+          {/* Square b^2 (bottom) */}
+          <rect x="146" y="152" width="80" height="80" fill="#34D399" fillOpacity="0.85" stroke="#059669" strokeWidth="3.5" />
+          <text x="186" y="198" textAnchor="middle" fill="#064E3B" fontSize="18" fontWeight="900">b²</text>
+          {/* Square c^2 (hypotenuse tilted) */}
+          <polygon points="146,92 226,152 286,72 206,12" fill="#FACC15" fillOpacity="0.9" stroke="#CA8A04" strokeWidth="3.5" strokeLinejoin="round" />
+          <text x="216" y="88" textAnchor="middle" fill="#713F12" fontSize="20" fontWeight="900">c²</text>
+          {/* Right Triangle */}
+          <polygon points="146,92 146,152 226,152" fill="#7C3AED" stroke="#2E1065" strokeWidth="4" strokeLinejoin="round" />
+          <rect x="146" y="138" width="14" height="14" stroke="#FFFFFF" strokeWidth="2.5" />
+          {/* Formula Badge */}
+          <rect x="274" y="170" width="122" height="54" rx="16" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="3.5" />
+          <text x="335" y="204" textAnchor="middle" fill="#5B21B6" fontSize="19" fontWeight="900">a² + b² = c²</text>
+        </svg>
+      );
+
+    case 'pythagoras-triples':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#EEF2FF" />
+          <text x="210" y="42" textAnchor="middle" fill="#312E81" fontSize="20" fontWeight="900">Tripel Pythagoras Populer ⚡</text>
+          {[
+            { x: 26, nums: '3 · 4 · 5', bg: '#FEF9C3', stroke: '#CA8A04', text: '#713F12' },
+            { x: 154, nums: '5 · 12 · 13', bg: '#D1FAE5', stroke: '#059669', text: '#064E3B' },
+            { x: 282, nums: '8 · 15 · 17', bg: '#FFE4E6', stroke: '#E11D48', text: '#881337' },
+          ].map((card) => (
+            <g key={card.nums}>
+              <rect x={card.x} y="68" width="112" height="148" rx="22" fill={card.bg} stroke={card.stroke} strokeWidth="4" />
+              <polygon
+                points={`${card.x + 28},154 ${card.x + 28},106 ${card.x + 84},154`}
+                fill="#FFFFFF"
+                stroke={card.stroke}
+                strokeWidth="3.5"
+                strokeLinejoin="round"
+              />
+              <text x={card.x + 56} y="194" textAnchor="middle" fill={card.text} fontSize="17" fontWeight="900">{card.nums}</text>
+            </g>
+          ))}
+        </svg>
+      );
+
+    case 'coordinate-distance':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#E0F2FE" />
+          {/* Grid */}
+          {[80, 140, 200, 260, 320].map((x) => (
+            <line key={`gx-${x}`} x1={x} y1="36" x2={x} y2="216" stroke="#BAE6FD" strokeWidth="2" />
+          ))}
+          {[56, 96, 136, 176, 216].map((y) => (
+            <line key={`gy-${y}`} x1="60" y1={y} x2="360" y2={y} stroke="#BAE6FD" strokeWidth="2" />
+          ))}
+          {/* Axes */}
+          <line x1="80" y1="32" x2="80" y2="220" stroke="#0369A1" strokeWidth="4" />
+          <line x1="56" y1="196" x2="364" y2="196" stroke="#0369A1" strokeWidth="4" />
+          {/* Right Triangle connecting A and B */}
+          <line x1="140" y1="176" x2="320" y2="176" stroke="#34D399" strokeWidth="4" strokeDasharray="6 4" />
+          <line x1="320" y1="176" x2="320" y2="76" stroke="#34D399" strokeWidth="4" strokeDasharray="6 4" />
+          <line x1="140" y1="176" x2="320" y2="76" stroke="#FB7185" strokeWidth="5.5" strokeLinecap="round" />
+          <circle cx="140" cy="176" r="9" fill="#7C3AED" stroke="#FFFFFF" strokeWidth="3" />
+          <circle cx="320" cy="76" r="9" fill="#FB7185" stroke="#FFFFFF" strokeWidth="3" />
+          <text x="128" y="164" fill="#5B21B6" fontSize="14" fontWeight="900">A(1,1)</text>
+          <text x="328" y="68" fill="#BE123C" fontSize="14" fontWeight="900">B(4,5)</text>
+          <text x="215" y="114" fill="#BE123C" fontSize="17" fontWeight="900">d = 5</text>
+        </svg>
+      );
+
+    case 'lever-types':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FEF9C3" />
+          {[
+            { y: 28, title: 'JENIS 1 (Gunting / Jungkat-jungkit)', labels: ['B', '▲ T', 'K'], bg: '#F3E8FF', stroke: '#7C3AED' },
+            { y: 102, title: 'JENIS 2 (Gerobak Dorong)', labels: ['▲ T', 'B', 'K'], bg: '#D1FAE5', stroke: '#059669' },
+            { y: 176, title: 'JENIS 3 (Pinset / Stapler)', labels: ['▲ T', 'K', 'B'], bg: '#FFE4E6', stroke: '#E11D48' },
+          ].map((row) => (
+            <g key={row.title}>
+              <rect x="28" y={row.y} width="364" height="62" rx="18" fill={row.bg} stroke={row.stroke} strokeWidth="3.5" />
+              <text x="210" y={row.y + 22} textAnchor="middle" fill="#2E1065" fontSize="13" fontWeight="900">{row.title}</text>
+              <line x1="74" y1={row.y + 44} x2="346" y2={row.y + 44} stroke={row.stroke} strokeWidth="5" strokeLinecap="round" />
+              <text x="92" y={row.y + 40} textAnchor="middle" fill="#2E1065" fontSize="14" fontWeight="900">{row.labels[0]}</text>
+              <text x="210" y={row.y + 40} textAnchor="middle" fill="#2E1065" fontSize="14" fontWeight="900">{row.labels[1]}</text>
+              <text x="328" y={row.y + 40} textAnchor="middle" fill="#2E1065" fontSize="14" fontWeight="900">{row.labels[2]}</text>
+            </g>
+          ))}
+        </svg>
+      );
+
+    case 'pulley-inclined':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#ECFDF5" />
+          {/* Left: Pulley */}
+          <rect x="26" y="28" width="174" height="204" rx="22" fill="#FFFFFF" stroke="#059669" strokeWidth="3.5" />
+          <line x1="113" y1="42" x2="113" y2="74" stroke="#064E3B" strokeWidth="5" />
+          <circle cx="113" cy="96" r="26" fill="#FACC15" stroke="#CA8A04" strokeWidth="5" />
+          <line x1="87" y1="96" x2="87" y2="162" stroke="#2E1065" strokeWidth="4" />
+          <line x1="139" y1="96" x2="139" y2="176" stroke="#2E1065" strokeWidth="4" />
+          <rect x="68" y="162" width="38" height="32" rx="8" fill="#FB7185" stroke="#BE123C" strokeWidth="3" />
+          <text x="113" y="218" textAnchor="middle" fill="#064E3B" fontSize="14" fontWeight="900">KATROL</text>
+          {/* Right: Inclined Plane */}
+          <rect x="220" y="28" width="174" height="204" rx="22" fill="#FFFFFF" stroke="#0284C7" strokeWidth="3.5" />
+          <polygon points="244,186 372,186 372,96" fill="#38BDF8" stroke="#0284C7" strokeWidth="4" strokeLinejoin="round" />
+          <rect x="284" y="114" width="34" height="26" rx="6" transform="rotate(-35 284 114)" fill="#FACC15" stroke="#CA8A04" strokeWidth="3" />
+          <text x="307" y="218" textAnchor="middle" fill="#0369A1" fontSize="14" fontWeight="900">BIDANG MIRING</text>
+        </svg>
+      );
+
+    case 'human-arm-lever':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FFF1F2" />
+          {/* Upper Arm */}
+          <rect x="78" y="42" width="42" height="128" rx="20" fill="#FDBA74" stroke="#C2410C" strokeWidth="4" />
+          {/* Forearm */}
+          <rect x="78" y="136" width="194" height="38" rx="18" fill="#FDBA74" stroke="#C2410C" strokeWidth="4" />
+          {/* Elbow Fulcrum */}
+          <circle cx="99" cy="155" r="14" fill="#7C3AED" stroke="#FFFFFF" strokeWidth="3" />
+          {/* Bicep Effort */}
+          <path d="M120 96 Q152 106 146 138" stroke="#FB7185" strokeWidth="8" strokeLinecap="round" />
+          {/* Weight Load */}
+          <circle cx="288" cy="146" r="28" fill="#38BDF8" stroke="#0284C7" strokeWidth="4" />
+          <text x="288" y="152" textAnchor="middle" fill="#FFFFFF" fontSize="14" fontWeight="900">BEBAN</text>
+          <text x="99" y="206" textAnchor="middle" fill="#5B21B6" fontSize="14" fontWeight="900">Tumpu (Siku)</text>
+          <text x="176" y="114" fill="#BE123C" fontSize="14" fontWeight="900">Kuasa (Otot)</text>
+          <text x="210" y="236" textAnchor="middle" fill="#881337" fontSize="16" fontWeight="900">Lengan Manusia = Tuas Jenis 3!</text>
+        </svg>
+      );
+
+    case 'geo-translation':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#F3E8FF" />
+          {[70, 140, 210, 280, 350].map((x) => (
+            <line key={`tx-${x}`} x1={x} y1="30" x2={x} y2="220" stroke="#DDD6FE" strokeWidth="2" />
+          ))}
+          {[50, 100, 150, 200].map((y) => (
+            <line key={`ty-${y}`} x1="40" y1={y} x2="380" y2={y} stroke="#DDD6FE" strokeWidth="2" />
+          ))}
+          {/* Original Triangle */}
+          <polygon points="84,186 154,186 119,126" fill="#7C3AED" stroke="#5B21B6" strokeWidth="4" strokeLinejoin="round" />
+          <text x="119" y="210" textAnchor="middle" fill="#5B21B6" fontSize="14" fontWeight="900">Asal (x, y)</text>
+          {/* Shift Arrow */}
+          <path d="M160 144 L244 96" stroke="#F59E0B" strokeWidth="5" strokeLinecap="round" strokeDasharray="8 6" />
+          {/* Translated Triangle */}
+          <polygon points="244,126 314,126 279,66" fill="#34D399" stroke="#059669" strokeWidth="4" strokeLinejoin="round" />
+          <text x="282" y="150" textAnchor="middle" fill="#064E3B" fontSize="14" fontWeight="900">Bayangan (x+a, y+b)</text>
+        </svg>
+      );
+
+    case 'geo-reflection-rotation':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#E0F2FE" />
+          {/* Mirror Line (Y-axis) */}
+          <line x1="210" y1="34" x2="210" y2="216" stroke="#FB7185" strokeWidth="5" strokeDasharray="8 6" />
+          {/* Left Flag */}
+          <polygon points="104,164 166,164 166,86" fill="#7C3AED" stroke="#5B21B6" strokeWidth="4" strokeLinejoin="round" />
+          {/* Mirrored Right Flag */}
+          <polygon points="316,164 254,164 254,86" fill="#FACC15" stroke="#CA8A04" strokeWidth="4" strokeLinejoin="round" />
+          <text x="210" y="240" textAnchor="middle" fill="#0369A1" fontSize="16" fontWeight="900">Refleksi Sumbu-Y: (x, y) → (-x, y)</text>
+        </svg>
+      );
+
+    case 'geo-dilation-batik':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FEF3C7" />
+          {/* Small Motif (k=1) */}
+          <polygon points="104,98 134,128 104,158 74,128" fill="#7C3AED" stroke="#5B21B6" strokeWidth="4" />
+          <text x="104" y="188" textAnchor="middle" fill="#5B21B6" fontSize="14" fontWeight="900">Asli (k = 1)</text>
+          {/* Arrow */}
+          <path d="M152 128 H200" stroke="#EA580C" strokeWidth="5" strokeLinecap="round" />
+          <text x="176" y="116" textAnchor="middle" fill="#C2410C" fontSize="14" fontWeight="900">×2</text>
+          {/* Dilated Motif (k=2) */}
+          <polygon points="296,56 368,128 296,200 224,128" fill="#FB7185" stroke="#BE123C" strokeWidth="4.5" />
+          <circle cx="296" cy="128" r="18" fill="#FACC15" stroke="#CA8A04" strokeWidth="3.5" />
+          <text x="296" y="230" textAnchor="middle" fill="#9F1239" fontSize="15" fontWeight="900">Dilatasi (k = 2) · Motif Batik</text>
+        </svg>
+      );
+
+    case 'electric-water-analogy':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#E0F2FE" />
+          {/* Pipe */}
+          <rect x="44" y="96" width="332" height="58" rx="26" fill="#38BDF8" stroke="#0284C7" strokeWidth="5" />
+          {/* Narrow constriction (Resistance R) */}
+          <path d="M180 96 Q210 124 240 96 M180 154 Q210 126 240 154" fill="#E0F2FE" stroke="#FB7185" strokeWidth="5" />
+          {/* Flow Arrows (Current I) */}
+          <path d="M74 125 H130 M290 125 H346" stroke="#FFFFFF" strokeWidth="6" strokeLinecap="round" />
+          {/* Badges */}
+          <rect x="34" y="34" width="112" height="44" rx="14" fill="#FEF9C3" stroke="#CA8A04" strokeWidth="3" />
+          <text x="90" y="62" textAnchor="middle" fill="#713F12" fontSize="14" fontWeight="900">V = Dorongan</text>
+          <rect x="154" y="176" width="112" height="44" rx="14" fill="#FFE4E6" stroke="#E11D48" strokeWidth="3" />
+          <text x="210" y="204" textAnchor="middle" fill="#9F1239" fontSize="14" fontWeight="900">R = Hambatan</text>
+          <rect x="274" y="34" width="112" height="44" rx="14" fill="#D1FAE5" stroke="#059669" strokeWidth="3" />
+          <text x="330" y="62" textAnchor="middle" fill="#064E3B" fontSize="14" fontWeight="900">I = Aliran Arus</text>
+        </svg>
+      );
+
+    case 'ohm-triangle':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FEF9C3" />
+          <polygon points="210,30 336,216 84,216" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="6" strokeLinejoin="round" />
+          <line x1="146" y1="126" x2="274" y2="126" stroke="#7C3AED" strokeWidth="5" />
+          <line x1="210" y1="126" x2="210" y2="216" stroke="#7C3AED" strokeWidth="5" />
+          <text x="210" y="106" textAnchor="middle" fill="#FB7185" fontSize="42" fontWeight="900">V</text>
+          <text x="164" y="192" textAnchor="middle" fill="#0284C7" fontSize="40" fontWeight="900">I</text>
+          <text x="256" y="192" textAnchor="middle" fill="#059669" fontSize="40" fontWeight="900">R</text>
+          <text x="210" y="246" textAnchor="middle" fill="#5B21B6" fontSize="16" fontWeight="900">Hukum Ohm: V = I × R</text>
+        </svg>
+      );
+
+    case 'series-vs-parallel':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#1E1B4B" />
+          {/* Left: Series */}
+          <rect x="24" y="34" width="176" height="192" rx="22" fill="#312E81" stroke="#818CF8" strokeWidth="3.5" />
+          <rect x="52" y="76" width="120" height="86" rx="14" stroke="#38BDF8" strokeWidth="4" />
+          <circle cx="90" cy="76" r="14" fill="#FACC15" stroke="#CA8A04" strokeWidth="3" />
+          <circle cx="134" cy="76" r="14" fill="#FACC15" stroke="#CA8A04" strokeWidth="3" />
+          <text x="112" y="194" textAnchor="middle" fill="#FFFFFF" fontSize="15" fontWeight="900">SERI (1 Jalur)</text>
+          <text x="112" y="212" textAnchor="middle" fill="#C7D2FE" fontSize="11" fontWeight="700">1 putus → semua padam</text>
+          {/* Right: Parallel */}
+          <rect x="220" y="34" width="176" height="192" rx="22" fill="#312E81" stroke="#34D399" strokeWidth="3.5" />
+          <rect x="248" y="68" width="120" height="94" rx="14" stroke="#34D399" strokeWidth="4" />
+          <line x1="248" y1="115" x2="368" y2="115" stroke="#34D399" strokeWidth="4" />
+          <circle cx="308" cy="68" r="14" fill="#FACC15" stroke="#CA8A04" strokeWidth="3" />
+          <circle cx="308" cy="115" r="14" fill="#FACC15" stroke="#CA8A04" strokeWidth="3" />
+          <text x="308" y="194" textAnchor="middle" fill="#FFFFFF" fontSize="15" fontWeight="900">PARALEL (Bercabang)</text>
+          <text x="308" y="212" textAnchor="middle" fill="#A7F3D0" fontSize="11" fontWeight="700">1 putus → lain tetap nyala</text>
+        </svg>
+      );
+
+    case 'density-float-sink':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#E0F2FE" />
+          {/* Water Tank */}
+          <rect x="44" y="88" width="332" height="136" rx="20" fill="#38BDF8" fillOpacity="0.45" stroke="#0284C7" strokeWidth="4" />
+          <text x="210" y="148" textAnchor="middle" fill="#0369A1" fontSize="14" fontWeight="900">Air (ρ = 1,0 g/cm³)</text>
+          {/* Floating Ship / Wood (rho < 1) */}
+          <path d="M74 92 H174 L160 112 H88 Z" fill="#FACC15" stroke="#CA8A04" strokeWidth="3.5" strokeLinejoin="round" />
+          <rect x="106" y="66" width="36" height="26" rx="6" fill="#FFFFFF" stroke="#CA8A04" strokeWidth="3" />
+          <text x="124" y="54" textAnchor="middle" fill="#064E3B" fontSize="13" fontWeight="900">Terapung (ρ &lt; 1)</text>
+          {/* Sinking Rock (rho > 1) */}
+          <ellipse cx="304" cy="196" rx="34" ry="20" fill="#64748B" stroke="#334155" strokeWidth="4" />
+          <text x="304" y="201" textAnchor="middle" fill="#FFFFFF" fontSize="12" fontWeight="900">Batu</text>
+          <text x="304" y="168" textAnchor="middle" fill="#9F1239" fontSize="13" fontWeight="900">Tenggelam (ρ &gt; 1)</text>
+          <text x="210" y="246" textAnchor="middle" fill="#0369A1" fontSize="16" fontWeight="900">Massa Jenis: ρ = m / V</text>
+        </svg>
+      );
+
+    case 'paper-fold-moon':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#1E1B4B" />
+          {/* Moon at top right */}
+          <circle cx="344" cy="64" r="34" fill="#FDE047" stroke="#CA8A04" strokeWidth="4" />
+          <circle cx="332" cy="56" r="7" fill="#FACC15" />
+          <circle cx="354" cy="74" r="5" fill="#FACC15" />
+          {/* Paper Stack Tower */}
+          <rect x="70" y="176" width="94" height="30" rx="8" fill="#FFFFFF" stroke="#6366F1" strokeWidth="3.5" />
+          <path d="M117 170 Q210 120 306 74" stroke="#FB7185" strokeWidth="5" strokeDasharray="8 6" strokeLinecap="round" />
+          <text x="117" y="196" textAnchor="middle" fill="#312E81" fontSize="14" fontWeight="900">2⁴² Lapis!</text>
+          <text x="210" y="236" textAnchor="middle" fill="#FACC15" fontSize="16" fontWeight="900">Lipat 42× → Tembus ke Bulan (384.000 km)!</text>
+        </svg>
+      );
+
+    case 'exponential-decay':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FFF1F2" />
+          <line x1="56" y1="208" x2="376" y2="208" stroke="#9F1239" strokeWidth="3.5" />
+          <line x1="56" y1="36" x2="56" y2="208" stroke="#9F1239" strokeWidth="3.5" />
+          {/* Decay Curve */}
+          <path d="M72 52 Q126 146 214 178 Q296 198 364 202" stroke="#4F46E5" strokeWidth="6" strokeLinecap="round" fill="none" />
+          <circle cx="72" cy="52" r="9" fill="#FB7185" />
+          <circle cx="154" cy="146" r="8" fill="#FACC15" />
+          <circle cx="256" cy="188" r="8" fill="#34D399" />
+          <text x="220" y="76" textAnchor="middle" fill="#312E81" fontSize="18" fontWeight="900">Peluruhan: P(t) = P₀(1 - r)ᵗ</text>
+          <text x="218" y="236" textAnchor="middle" fill="#9F1239" fontSize="13" fontWeight="800">Menurun cepat lalu melandai (0 &lt; b &lt; 1)</text>
+        </svg>
+      );
+
+    case 'bacteriophage-anatomy':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#ECFDF5" />
+          {/* Hexagonal Head (Capsid) */}
+          <polygon points="150,36 196,62 196,114 150,140 104,114 104,62" fill="#7C3AED" stroke="#5B21B6" strokeWidth="4.5" strokeLinejoin="round" />
+          {/* DNA coil inside */}
+          <path d="M132 74 Q150 62 168 74 Q150 88 132 100 Q150 114 168 100" stroke="#FACC15" strokeWidth="4.5" strokeLinecap="round" fill="none" />
+          {/* Tail Sheath */}
+          <rect x="138" y="140" width="24" height="58" rx="6" fill="#38BDF8" stroke="#0284C7" strokeWidth="3.5" />
+          {/* Tail Fibers */}
+          <path d="M138 196 L94 226 M142 196 L114 234 M162 196 L206 226 M158 196 L186 234" stroke="#059669" strokeWidth="4.5" strokeLinecap="round" />
+          {/* Labels */}
+          <text x="224" y="66" fill="#5B21B6" fontSize="14" fontWeight="900">← Kapsid (Protein)</text>
+          <text x="224" y="96" fill="#B45309" fontSize="14" fontWeight="900">← Materi Genetik (DNA)</text>
+          <text x="224" y="168" fill="#0369A1" fontSize="14" fontWeight="900">← Selubung Ekor</text>
+          <text x="224" y="218" fill="#047857" fontSize="14" fontWeight="900">← Serabut Ekor (Menempel)</text>
+        </svg>
+      );
+
+    case 'lytic-vs-lysogenic':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FAF5FF" />
+          {/* Left: Lytic */}
+          <rect x="24" y="30" width="176" height="200" rx="22" fill="#FFE4E6" stroke="#FB7185" strokeWidth="4" />
+          <text x="112" y="62" textAnchor="middle" fill="#9F1239" fontSize="16" fontWeight="900">SIKLUS LITIK</text>
+          <circle cx="112" cy="128" r="38" fill="#FFFFFF" stroke="#E11D48" strokeWidth="4" strokeDasharray="10 6" />
+          <text x="112" y="134" textAnchor="middle" fill="#BE123C" fontSize="14" fontWeight="900">SEL PECAH!</text>
+          <text x="112" y="192" textAnchor="middle" fill="#881337" fontSize="12" fontWeight="800">5 Tahap: Adsorpsi →</text>
+          <text x="112" y="208" textAnchor="middle" fill="#881337" fontSize="12" fontWeight="800">Injeksi → Sintesis → Lisis</text>
+          {/* Right: Lysogenic */}
+          <rect x="220" y="30" width="176" height="200" rx="22" fill="#E0F2FE" stroke="#38BDF8" strokeWidth="4" />
+          <text x="308" y="62" textAnchor="middle" fill="#0369A1" fontSize="16" fontWeight="900">SIKLUS LISOGENIK</text>
+          <circle cx="308" cy="128" r="38" fill="#FFFFFF" stroke="#0284C7" strokeWidth="4" />
+          <text x="308" y="134" textAnchor="middle" fill="#0369A1" fontSize="14" fontWeight="900">PROFAG</text>
+          <text x="308" y="192" textAnchor="middle" fill="#0C4A6E" fontSize="12" fontWeight="800">DNA virus menyisip,</text>
+          <text x="308" y="208" textAnchor="middle" fill="#0C4A6E" fontSize="12" fontWeight="800">sel inang tetap hidup</text>
+        </svg>
+      );
+
+    case 'vaccine-immunity':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#D1FAE5" />
+          {/* Shield */}
+          <path d="M210 38 L286 68 V130 C286 178 250 206 210 222 C170 206 134 178 134 130 V68 Z" fill="#34D399" stroke="#059669" strokeWidth="5" strokeLinejoin="round" />
+          <path d="M182 128 L202 148 L242 104" stroke="#FFFFFF" strokeWidth="10" strokeLinecap="round" strokeLinejoin="round" />
+          <text x="210" y="246" textAnchor="middle" fill="#064E3B" fontSize="16" fontWeight="900">Vaksin Melatih Sel Memori Imun!</text>
+        </svg>
+      );
+
+    case 'inflation-bakso':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FEF9C3" />
+          {/* Left: Old Price */}
+          <rect x="28" y="54" width="146" height="148" rx="22" fill="#FFFFFF" stroke="#CA8A04" strokeWidth="4" />
+          <text x="101" y="96" textAnchor="middle" fontSize="34">🍜</text>
+          <text x="101" y="136" textAnchor="middle" fill="#713F12" fontSize="15" fontWeight="900">Dulu (1998)</text>
+          <text x="101" y="170" textAnchor="middle" fill="#059669" fontSize="22" fontWeight="900">Rp1.000</text>
+          {/* Rising Arrow */}
+          <path d="M188 128 H232" stroke="#FB7185" strokeWidth="6" strokeLinecap="round" />
+          <text x="210" y="114" textAnchor="middle" fill="#BE123C" fontSize="13" fontWeight="900">INFLASI</text>
+          {/* Right: Now Price */}
+          <rect x="246" y="54" width="146" height="148" rx="22" fill="#FFE4E6" stroke="#FB7185" strokeWidth="4" />
+          <text x="319" y="96" textAnchor="middle" fontSize="34">🍜</text>
+          <text x="319" y="136" textAnchor="middle" fill="#9F1239" fontSize="15" fontWeight="900">Sekarang</text>
+          <text x="319" y="170" textAnchor="middle" fill="#BE123C" fontSize="22" fontWeight="900">Rp15.000</text>
+          <text x="210" y="234" textAnchor="middle" fill="#713F12" fontSize="15" fontWeight="900">Harga Umum Naik Terus-Menerus = Inflasi</text>
+        </svg>
+      );
+
+    case 'demand-pull-cost-push':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#EEF2FF" />
+          {/* Left: Demand-Pull */}
+          <rect x="24" y="34" width="176" height="192" rx="22" fill="#FFFFFF" stroke="#4F46E5" strokeWidth="3.5" />
+          <text x="112" y="64" textAnchor="middle" fill="#312E81" fontSize="14" fontWeight="900">DEMAND-PULL</text>
+          <line x1="54" y1="168" x2="170" y2="168" stroke="#64748B" strokeWidth="3" />
+          <line x1="54" y1="84" x2="54" y2="168" stroke="#64748B" strokeWidth="3" />
+          <line x1="68" y1="98" x2="132" y2="156" stroke="#94A3B8" strokeWidth="3.5" />
+          <line x1="94" y1="88" x2="158" y2="146" stroke="#FB7185" strokeWidth="4.5" />
+          <text x="112" y="198" textAnchor="middle" fill="#4338CA" fontSize="12" fontWeight="800">Permintaan Melonjak!</text>
+          {/* Right: Cost-Push */}
+          <rect x="220" y="34" width="176" height="192" rx="22" fill="#FFFFFF" stroke="#FB7185" strokeWidth="3.5" />
+          <text x="308" y="64" textAnchor="middle" fill="#9F1239" fontSize="14" fontWeight="900">COST-PUSH</text>
+          <line x1="250" y1="168" x2="366" y2="168" stroke="#64748B" strokeWidth="3" />
+          <line x1="250" y1="84" x2="250" y2="168" stroke="#64748B" strokeWidth="3" />
+          <line x1="286" y1="156" x2="352" y2="96" stroke="#94A3B8" strokeWidth="3.5" />
+          <line x1="262" y1="142" x2="328" y2="86" stroke="#4F46E5" strokeWidth="4.5" />
+          <text x="308" y="198" textAnchor="middle" fill="#BE123C" fontSize="12" fontWeight="800">Biaya Produksi/BBM Naik!</text>
+        </svg>
+      );
+
+    case 'monetary-vs-fiscal':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FAF5FF" />
+          <rect x="24" y="34" width="176" height="192" rx="22" fill="#EEF2FF" stroke="#4F46E5" strokeWidth="4" />
+          <text x="112" y="72" textAnchor="middle" fontSize="30">🏦</text>
+          <text x="112" y="106" textAnchor="middle" fill="#312E81" fontSize="16" fontWeight="900">MONETER</text>
+          <text x="112" y="128" textAnchor="middle" fill="#4338CA" fontSize="12" fontWeight="800">Bank Indonesia (BI)</text>
+          <text x="112" y="164" textAnchor="middle" fill="#1E1B4B" fontSize="12" fontWeight="700">BI Rate · GWM · OPT</text>
+
+          <rect x="220" y="34" width="176" height="192" rx="22" fill="#FFE4E6" stroke="#FB7185" strokeWidth="4" />
+          <text x="308" y="72" textAnchor="middle" fontSize="30">🏛️</text>
+          <text x="308" y="106" textAnchor="middle" fill="#9F1239" fontSize="16" fontWeight="900">FISKAL</text>
+          <text x="308" y="128" textAnchor="middle" fill="#BE123C" fontSize="12" fontWeight="800">Pemerintah (APBN)</text>
+          <text x="308" y="164" textAnchor="middle" fill="#881337" fontSize="12" fontWeight="700">Pajak · Belanja Negara</text>
+        </svg>
+      );
+
+    case 'pin-filling-slots':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#1E1B4B" />
+          <text x="210" y="54" textAnchor="middle" fill="#FACC15" fontSize="19" fontWeight="900">🔒 Keamanan PIN ATM 6 Digit</text>
+          {[40, 100, 160, 220, 280, 340].map((x, idx) => (
+            <g key={x}>
+              <rect x={x} y="84" width="46" height="68" rx="14" fill="#312E81" stroke="#38BDF8" strokeWidth="3.5" />
+              <text x={x + 23} y="128" textAnchor="middle" fill="#FFFFFF" fontSize="24" fontWeight="900">10</text>
+              {idx < 5 && (
+                <text x={x + 53} y="124" textAnchor="middle" fill="#FACC15" fontSize="16" fontWeight="900">×</text>
+              )}
+            </g>
+          ))}
+          <text x="210" y="198" textAnchor="middle" fill="#34D399" fontSize="20" fontWeight="900">= 1.000.000 Kemungkinan PIN!</text>
+          <text x="210" y="228" textAnchor="middle" fill="#C7D2FE" fontSize="13" fontWeight="700">Aturan Perkalian (Filling Slots)</text>
+        </svg>
+      );
+
+    case 'perm-vs-comb':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FAF5FF" />
+          {/* Left: Permutation */}
+          <rect x="24" y="34" width="176" height="192" rx="22" fill="#F3E8FF" stroke="#7C3AED" strokeWidth="4" />
+          <text x="112" y="68" textAnchor="middle" fill="#5B21B6" fontSize="16" fontWeight="900">PERMUTASI P(n,r)</text>
+          <text x="112" y="114" textAnchor="middle" fontSize="34">🏆</text>
+          <text x="112" y="152" textAnchor="middle" fill="#2E1065" fontSize="13" fontWeight="900">URUTAN PENTING!</text>
+          <text x="112" y="176" textAnchor="middle" fill="#6D28D9" fontSize="12" fontWeight="800">Juara 1–2–3 · Jabatan</text>
+          <text x="112" y="198" textAnchor="middle" fill="#5B21B6" fontSize="13" fontWeight="900">AB ≠ BA</text>
+          {/* Right: Combination */}
+          <rect x="220" y="34" width="176" height="192" rx="22" fill="#D1FAE5" stroke="#10B981" strokeWidth="4" />
+          <text x="308" y="68" textAnchor="middle" fill="#064E3B" fontSize="16" fontWeight="900">KOMBINASI C(n,r)</text>
+          <text x="308" y="114" textAnchor="middle" fontSize="34">🤝</text>
+          <text x="308" y="152" textAnchor="middle" fill="#064E3B" fontSize="13" fontWeight="900">URUTAN BEBAS!</text>
+          <text x="308" y="176" textAnchor="middle" fill="#047857" fontSize="12" fontWeight="800">Tim · Jabat Tangan</text>
+          <text x="308" y="198" textAnchor="middle" fill="#064E3B" fontSize="13" fontWeight="900">AB = BA</text>
+        </svg>
+      );
+
+    case 'counting-fruits':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FEF9C3" />
+          <text x="210" y="44" textAnchor="middle" fill="#713F12" fontSize="20" fontWeight="900">Ayo Berhitung 1 – 10! 🍎🎈</text>
+          {[76, 134, 192, 250, 308].map((x, idx) => (
+            <g key={`ap-${x}`}>
+              <circle cx={x} cy="108" r="22" fill="#FB7185" stroke="#BE123C" strokeWidth="3.5" />
+              <path d={`M${x} 86 Q${x + 8} 74 ${x + 14} 82`} stroke="#10B981" strokeWidth="4" strokeLinecap="round" />
+              <text x={x} y="115" textAnchor="middle" fill="#FFFFFF" fontSize="17" fontWeight="900">{idx + 1}</text>
+            </g>
+          ))}
+          {[105, 175, 245, 315].map((x, idx) => (
+            <g key={`bl-${x}`}>
+              <ellipse cx={x} cy="184" rx="20" ry="24" fill={['#38BDF8', '#7C3AED', '#34D399', '#FACC15'][idx]} stroke="#2E1065" strokeWidth="3" />
+              <text x={x} y="190" textAnchor="middle" fill="#FFFFFF" fontSize="16" fontWeight="900">{idx + 6}</text>
+            </g>
+          ))}
+        </svg>
+      );
+
+    case 'basic-shapes':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#F3E8FF" />
+          {/* Circle */}
+          <circle cx="80" cy="96" r="34" fill="#FB7185" stroke="#BE123C" strokeWidth="4" />
+          <text x="80" y="154" textAnchor="middle" fill="#9F1239" fontSize="14" fontWeight="900">Lingkaran</text>
+          {/* Triangle */}
+          <polygon points="184,62 222,130 146,130" fill="#FACC15" stroke="#CA8A04" strokeWidth="4" strokeLinejoin="round" />
+          <text x="184" y="154" textAnchor="middle" fill="#713F12" fontSize="14" fontWeight="900">Segitiga</text>
+          {/* Square */}
+          <rect x="248" y="64" width="64" height="64" rx="8" fill="#34D399" stroke="#059669" strokeWidth="4" />
+          <text x="280" y="154" textAnchor="middle" fill="#064E3B" fontSize="14" fontWeight="900">Persegi</text>
+          {/* Rectangle */}
+          <rect x="114" y="176" width="192" height="52" rx="10" fill="#38BDF8" stroke="#0284C7" strokeWidth="4" />
+          <text x="210" y="208" textAnchor="middle" fill="#FFFFFF" fontSize="16" fontWeight="900">Persegi Panjang (Buku)</text>
+        </svg>
+      );
+
+    case 'punctuation-badges':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FFF1F2" />
+          {[
+            { x: 26, sym: 'A', label: 'Kapital', bg: '#F3E8FF', stroke: '#7C3AED', text: '#5B21B6' },
+            { x: 122, sym: '.', label: 'Titik', bg: '#D1FAE5', stroke: '#059669', text: '#064E3B' },
+            { x: 218, sym: '?', label: 'Tanya', bg: '#E0F2FE', stroke: '#0284C7', text: '#0369A1' },
+            { x: 314, sym: '!', label: 'Seru', bg: '#FEF9C3', stroke: '#CA8A04', text: '#713F12' },
+          ].map((b) => (
+            <g key={b.label}>
+              <rect x={b.x} y="56" width="80" height="148" rx="22" fill={b.bg} stroke={b.stroke} strokeWidth="4" />
+              <text x={b.x + 40} y="138" textAnchor="middle" fill={b.text} fontSize="54" fontWeight="900">{b.sym}</text>
+              <text x={b.x + 40} y="182" textAnchor="middle" fill={b.text} fontSize="14" fontWeight="900">{b.label}</text>
+            </g>
+          ))}
+        </svg>
+      );
+
+    case 'plant-anatomy':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#DCFCE7" />
+          {/* Soil */}
+          <rect x="0" y="196" width="420" height="64" rx="18" fill="#B45309" />
+          {/* Roots */}
+          <path d="M168 196 L142 232 M168 196 L168 240 M168 196 L196 232" stroke="#FEF08A" strokeWidth="5" strokeLinecap="round" />
+          {/* Stem */}
+          <rect x="162" y="92" width="12" height="106" rx="6" fill="#059669" />
+          {/* Leaves */}
+          <ellipse cx="132" cy="146" rx="30" ry="15" transform="rotate(-22 132 146)" fill="#34D399" stroke="#047857" strokeWidth="3.5" />
+          <ellipse cx="204" cy="134" rx="30" ry="15" transform="rotate(22 204 134)" fill="#34D399" stroke="#047857" strokeWidth="3.5" />
+          {/* Flower */}
+          <circle cx="168" cy="70" r="24" fill="#FB7185" stroke="#BE123C" strokeWidth="4" />
+          <circle cx="168" cy="70" r="10" fill="#FACC15" />
+          {/* Labels */}
+          <text x="256" y="72" fill="#BE123C" fontSize="15" fontWeight="900">🌸 Bunga (Alat Perkembangbiakan)</text>
+          <text x="256" y="124" fill="#047857" fontSize="15" fontWeight="900">🍃 Daun (Dapur Fotosintesis)</text>
+          <text x="256" y="168" fill="#064E3B" fontSize="15" fontWeight="900">🌿 Batang (Pengangkut Air)</text>
+          <text x="256" y="226" fill="#FEF9C3" fontSize="15" fontWeight="900">🌱 Akar (Penyerap Air &amp; Mineral)</text>
+        </svg>
+      );
+
+    case 'photosynthesis-kitchen':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#ECFDF5" />
+          {/* Sun */}
+          <circle cx="72" cy="64" r="30" fill="#FACC15" stroke="#EA580C" strokeWidth="4" />
+          <text x="72" y="114" textAnchor="middle" fill="#B45309" fontSize="13" fontWeight="900">Cahaya + CO₂ + Air</text>
+          {/* Arrow In */}
+          <path d="M126 98 L164 120" stroke="#F59E0B" strokeWidth="5" strokeLinecap="round" />
+          {/* Big Leaf Kitchen */}
+          <ellipse cx="210" cy="134" rx="58" ry="38" fill="#34D399" stroke="#059669" strokeWidth="5" />
+          <text x="210" y="132" textAnchor="middle" fill="#064E3B" fontSize="15" fontWeight="900">DAUN</text>
+          <text x="210" y="150" textAnchor="middle" fill="#064E3B" fontSize="12" fontWeight="800">(Klorofil)</text>
+          {/* Arrow Out */}
+          <path d="M274 134 H304" stroke="#0284C7" strokeWidth="5" strokeLinecap="round" />
+          {/* Output Box */}
+          <rect x="308" y="88" width="94" height="92" rx="18" fill="#FFFFFF" stroke="#0284C7" strokeWidth="3.5" />
+          <text x="355" y="124" textAnchor="middle" fill="#0369A1" fontSize="14" fontWeight="900">💨 Oksigen</text>
+          <text x="355" y="154" textAnchor="middle" fill="#7C3AED" fontSize="14" fontWeight="900">🍬 Gula</text>
+          <text x="210" y="232" textAnchor="middle" fill="#064E3B" fontSize="16" fontWeight="900">Proses Fotosintesis di Daun Hijau!</text>
+        </svg>
+      );
+
+    case 'bee-pollination':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FEF9C3" />
+          {/* Flower */}
+          <circle cx="288" cy="154" r="46" fill="#FB7185" stroke="#BE123C" strokeWidth="4" />
+          <circle cx="288" cy="154" r="20" fill="#FACC15" />
+          {/* Cute Bee */}
+          <ellipse cx="132" cy="108" rx="34" ry="22" fill="#FACC15" stroke="#2E1065" strokeWidth="4" />
+          <line x1="122" y1="88" x2="122" y2="128" stroke="#2E1065" strokeWidth="6" />
+          <line x1="142" y1="88" x2="142" y2="128" stroke="#2E1065" strokeWidth="6" />
+          <ellipse cx="128" cy="78" rx="14" ry="18" fill="#E0F2FE" stroke="#38BDF8" strokeWidth="3" />
+          {/* Pollen Trail */}
+          <path d="M174 114 Q220 112 246 138" stroke="#EA580C" strokeWidth="4" strokeDasharray="6 6" strokeLinecap="round" />
+          <text x="210" y="232" textAnchor="middle" fill="#713F12" fontSize="17" fontWeight="900">Lebah Membantu Penyerbukan Bunga! 🐝🌸</text>
+        </svg>
+      );
+
+    case 'fraction-percent':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FAF5FF" />
+          <text x="210" y="42" textAnchor="middle" fill="#5B21B6" fontSize="19" fontWeight="900">Pecahan ⇄ Desimal ⇄ Persen (%)</text>
+          {[
+            { y: 66, a: '1/2', b: '0,5', c: '50%', bg: '#FEF9C3', stroke: '#CA8A04' },
+            { y: 128, a: '1/4', b: '0,25', c: '25%', bg: '#D1FAE5', stroke: '#059669' },
+            { y: 190, a: '3/4', b: '0,75', c: '75%', bg: '#E0F2FE', stroke: '#0284C7' },
+          ].map((row) => (
+            <g key={row.a}>
+              <rect x="36" y={row.y} width="348" height="48" rx="16" fill={row.bg} stroke={row.stroke} strokeWidth="3.5" />
+              <text x="104" y={row.y + 31} textAnchor="middle" fill="#2E1065" fontSize="22" fontWeight="900">{row.a}</text>
+              <text x="158" y={row.y + 30} textAnchor="middle" fill="#7C3AED" fontSize="20" fontWeight="900">=</text>
+              <text x="210" y={row.y + 31} textAnchor="middle" fill="#2E1065" fontSize="22" fontWeight="900">{row.b}</text>
+              <text x="262" y={row.y + 30} textAnchor="middle" fill="#7C3AED" fontSize="20" fontWeight="900">=</text>
+              <text x="322" y={row.y + 31} textAnchor="middle" fill="#BE123C" fontSize="22" fontWeight="900">{row.c}</text>
+            </g>
+          ))}
+        </svg>
+      );
+
+    case 'eclipse-and-rotation':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#1E1B4B" />
+          {/* Sun */}
+          <circle cx="76" cy="126" r="40" fill="#FACC15" stroke="#F59E0B" strokeWidth="4" />
+          {/* Moon in middle (Solar Eclipse) */}
+          <circle cx="206" cy="126" r="18" fill="#CBD5E1" stroke="#94A3B8" strokeWidth="3" />
+          {/* Earth with Day/Night halves */}
+          <circle cx="332" cy="126" r="36" fill="#38BDF8" stroke="#0284C7" strokeWidth="4" />
+          <path d="M332 90 A36 36 0 0 1 332 162 Z" fill="#1E293B" fillOpacity="0.65" />
+          {/* Alignment Dashed Line */}
+          <line x1="120" y1="126" x2="292" y2="126" stroke="#FDE047" strokeWidth="3" strokeDasharray="6 6" />
+          <text x="210" y="220" textAnchor="middle" fill="#FDE047" fontSize="16" fontWeight="900">Rotasi (Siang-Malam) &amp; Gerhana Matahari</text>
+        </svg>
+      );
+  }
+};

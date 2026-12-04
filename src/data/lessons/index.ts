@@ -1,0 +1,97 @@
+import type { GradeLevel, Lesson, Subject } from '../../types/lesson';
+import { sd1MtkS1BilanganLesson } from './sd/sd1-mtk-s1-bilangan';
+import { sd2InggrisS2DailyLesson } from './sd/sd2-inggris-s2-daily';
+import { sd3BindoS1CeritaLesson } from './sd/sd3-bindo-s1-cerita';
+import { sd4IpasS1TumbuhanLesson } from './sd/sd4-ipas-s1-tumbuhan';
+import { sd5MtkS1PecahanLesson } from './sd/sd5-mtk-s1-pecahan';
+import { sd6IpasS1TataSuryaLesson } from './sd/sd6-ipas-s1-tatasurya';
+import { smp7MtkS1AljabarLesson } from './smp7/smp7-mtk-s1-aljabar';
+import { smp7IpaS1ZatLesson } from './smp7/smp7-ipa-s1-zat';
+import { smp7InggrisS1CulinaryLesson } from './smp7/smp7-inggris-s1-culinary';
+import { smp7MtkS2SudutLesson } from './smp7/smp7-mtk-s2-sudut';
+import { smp7IpaS2EkologiLesson } from './smp7/smp7-ipa-s2-ekologi';
+import { smp7BindoS2ProsedurLesson } from './smp7/smp7-bindo-s2-prosedur';
+import { smp8MtkS1PythagorasLesson } from './smp8/smp8-mtk-s1-pythagoras';
+import { smp8IpaS2PesawatSederhanaLesson } from './smp8/smp8-ipa-s2-pesawat-sederhana';
+import { smp9MtkS2TransformasiLesson } from './smp9/smp9-mtk-s2-transformasi';
+import { smp9IpaS2ListrikDinamisLesson } from './smp9/smp9-ipa-s2-listrik-dinamis';
+import { sma10MtkS1EksponenLesson } from './sma10/sma10-mtk-s1-eksponen';
+import { sma10IpaS1VirusLesson } from './sma10/sma10-ipa-s1-virus';
+import { sma11EkoS2InflasiLesson } from './sma11/sma11-eko-s2-inflasi';
+import { sma12MtkS1KombinatorikaLesson } from './sma12/sma12-mtk-s1-kombinatorika';
+import { buildSyllabusPreviewLessons } from '../curriculumMap';
+
+export const SUBJECTS: Subject[] = [
+  'Matematika',
+  'IPA',
+  'IPAS',
+  'IPS',
+  'Bahasa Indonesia',
+  'Bahasa Inggris',
+  'Biologi',
+  'Fisika',
+  'Kimia',
+  'Ekonomi',
+  'Sejarah',
+];
+
+export const GRADES: GradeLevel[] = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
+
+export const FULL_LESSONS: Lesson[] = [
+  // SD Kelas 1–6 (6 materi lengkap 18 scene · 4 babak)
+  sd1MtkS1BilanganLesson,
+  sd2InggrisS2DailyLesson,
+  sd3BindoS1CeritaLesson,
+  sd4IpasS1TumbuhanLesson,
+  sd5MtkS1PecahanLesson,
+  sd6IpasS1TataSuryaLesson,
+  // SMP Kelas 7 (6 materi lengkap: 2× 18 scene + 4× 8 scene)
+  smp7MtkS1AljabarLesson,
+  smp7IpaS1ZatLesson,
+  smp7InggrisS1CulinaryLesson,
+  smp7MtkS2SudutLesson,
+  smp7IpaS2EkologiLesson,
+  smp7BindoS2ProsedurLesson,
+  // SMP Kelas 8 (2 materi lengkap 18 scene · 4 babak)
+  smp8MtkS1PythagorasLesson,
+  smp8IpaS2PesawatSederhanaLesson,
+  // SMP Kelas 9 (2 materi lengkap 18 scene · 4 babak)
+  smp9MtkS2TransformasiLesson,
+  smp9IpaS2ListrikDinamisLesson,
+  // SMA Kelas 10, 11, 12 (4 materi lengkap 18 scene · 4 babak)
+  sma10MtkS1EksponenLesson,
+  sma10IpaS1VirusLesson,
+  sma11EkoS2InflasiLesson,
+  sma12MtkS1KombinatorikaLesson,
+];
+
+export const SYLLABUS_PREVIEW_LESSONS: Lesson[] = buildSyllabusPreviewLessons();
+
+export const LESSONS: Lesson[] = [...FULL_LESSONS, ...SYLLABUS_PREVIEW_LESSONS];
+
+export function getLessonById(idOrSlug: string): Lesson | undefined {
+  return LESSONS.find((l) => l.id === idOrSlug || l.slug === idOrSlug);
+}
+
+export {
+  sd1MtkS1BilanganLesson,
+  sd2InggrisS2DailyLesson,
+  sd3BindoS1CeritaLesson,
+  sd4IpasS1TumbuhanLesson,
+  sd5MtkS1PecahanLesson,
+  sd6IpasS1TataSuryaLesson,
+  smp7MtkS1AljabarLesson,
+  smp7IpaS1ZatLesson,
+  smp7InggrisS1CulinaryLesson,
+  smp7MtkS2SudutLesson,
+  smp7IpaS2EkologiLesson,
+  smp7BindoS2ProsedurLesson,
+  smp8MtkS1PythagorasLesson,
+  smp8IpaS2PesawatSederhanaLesson,
+  smp9MtkS2TransformasiLesson,
+  smp9IpaS2ListrikDinamisLesson,
+  sma10MtkS1EksponenLesson,
+  sma10IpaS1VirusLesson,
+  sma11EkoS2InflasiLesson,
+  sma12MtkS1KombinatorikaLesson,
+};
