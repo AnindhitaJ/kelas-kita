@@ -402,21 +402,68 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
       return (
         <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
           <rect width="420" height="260" rx="28" fill="#FAF5FF" />
-          {/* Card 1: Tokoh */}
-          <rect x="26" y="48" width="112" height="164" rx="22" fill="#FFE4E6" stroke="#FB7185" strokeWidth="4" />
-          <circle cx="82" cy="102" r="24" fill="#FB7185" />
-          <text x="82" y="162" textAnchor="middle" fill="#9F1239" fontSize="16" fontWeight="900">TOKOH</text>
-          <text x="82" y="182" textAnchor="middle" fill="#BE123C" fontSize="11" fontWeight="700">Siapa pelakunya?</text>
-          {/* Card 2: Latar */}
-          <rect x="154" y="48" width="112" height="164" rx="22" fill="#E0F2FE" stroke="#38BDF8" strokeWidth="4" />
-          <path d="M180 124 L204 82 L226 112 L242 94 L256 124 Z" fill="#0284C7" />
-          <text x="210" y="162" textAnchor="middle" fill="#0369A1" fontSize="16" fontWeight="900">LATAR</text>
-          <text x="210" y="182" textAnchor="middle" fill="#0284C7" fontSize="11" fontWeight="700">Di mana & kapan?</text>
-          {/* Card 3: Amanat */}
-          <rect x="282" y="48" width="112" height="164" rx="22" fill="#FEF9C3" stroke="#FACC15" strokeWidth="4" />
-          <path d="M338 78 L345 96 L364 98 L350 110 L354 128 L338 118 L322 128 L326 110 L312 98 L331 96 Z" fill="#CA8A04" />
-          <text x="338" y="162" textAnchor="middle" fill="#713F12" fontSize="16" fontWeight="900">AMANAT</text>
-          <text x="338" y="182" textAnchor="middle" fill="#854D0E" fontSize="11" fontWeight="700">Pesan baik cerita</text>
+
+          {/* Card 1: Tokoh (Cute Illustrated Character Avatar) */}
+          <rect x="24" y="48" width="114" height="168" rx="22" fill="#FFF1F2" stroke="#FB7185" strokeWidth="3.5" />
+          <g transform="translate(81, 102)">
+            <circle cx="0" cy="0" r="30" fill="#FFE4E6" stroke="#FB7185" strokeWidth="2.5" />
+            {/* Shoulders */}
+            <path d="M -18 22 C -16 10 16 10 18 22" fill="#FB7185" />
+            {/* Hair Back */}
+            <circle cx="0" cy="-5" r="15" fill="#4C1D95" />
+            {/* Face */}
+            <circle cx="0" cy="-2" r="12.5" fill="#FED7AA" stroke="#C2410C" strokeWidth="1.8" />
+            {/* Hair Bangs */}
+            <path d="M -12 -6 C -8 -16 8 -16 12 -6 C 6 -10 -6 -10 -12 -6 Z" fill="#4C1D95" />
+            {/* Eyes & Smile */}
+            <circle cx="-4.5" cy="-2" r="1.8" fill="#1E293B" />
+            <circle cx="4.5" cy="-2" r="1.8" fill="#1E293B" />
+            <circle cx="-8" cy="1.5" r="2.2" fill="#FDA4AF" opacity="0.8" />
+            <circle cx="8" cy="1.5" r="2.2" fill="#FDA4AF" opacity="0.8" />
+            <path d="M -3.5 3.5 Q 0 6.5 3.5 3.5" stroke="#9A3412" strokeWidth="1.8" strokeLinecap="round" />
+          </g>
+          <rect x="44" y="144" width="74" height="24" rx="12" fill="#FB7185" />
+          <text x="81" y="160.5" textAnchor="middle" fill="#FFFFFF" fontSize="13" fontWeight="900">TOKOH</text>
+          <text x="81" y="190" textAnchor="middle" fill="#BE123C" fontSize="11" fontWeight="800">Siapa pelakunya?</text>
+
+          {/* Card 2: Latar (Scenic Mini Landscape Window) */}
+          <rect x="153" y="48" width="114" height="168" rx="22" fill="#F0F9FF" stroke="#38BDF8" strokeWidth="3.5" />
+          <g transform="translate(210, 102)">
+            <rect x="-32" y="-30" width="64" height="60" rx="14" fill="#BAE6FD" stroke="#0284C7" strokeWidth="2.5" />
+            {/* Sun & Cloud */}
+            <circle cx="-15" cy="-14" r="7" fill="#FDE047" stroke="#F59E0B" strokeWidth="1.6" />
+            <ellipse cx="14" cy="-16" rx="10" ry="5" fill="#FFFFFF" opacity="0.9" />
+            {/* Mountains */}
+            <polygon points="-28,18 -6,-10 14,18" fill="#0284C7" />
+            <polygon points="-6,-10 -12,-2 0,-2" fill="#FFFFFF" />
+            <polygon points="-2,18 16,-2 30,18" fill="#0369A1" />
+            {/* Rolling Green Meadow */}
+            <path d="M -31 15 Q 0 8 31 15 L 31 20 C 31 26 26 29 20 29 L -20 29 C -26 29 -31 26 -31 20 Z" fill="#4ADE80" />
+          </g>
+          <rect x="173" y="144" width="74" height="24" rx="12" fill="#0284C7" />
+          <text x="210" y="160.5" textAnchor="middle" fill="#FFFFFF" fontSize="13" fontWeight="900">LATAR</text>
+          <text x="210" y="190" textAnchor="middle" fill="#0369A1" fontSize="11" fontWeight="800">Di mana &amp; kapan?</text>
+
+          {/* Card 3: Amanat (Glowing Wisdom Lightbulb with Heart) */}
+          <rect x="282" y="48" width="114" height="168" rx="22" fill="#FEFCE8" stroke="#FACC15" strokeWidth="3.5" />
+          <g transform="translate(339, 102)">
+            {/* Sparkle Rays */}
+            <line x1="0" y1="-34" x2="0" y2="-28" stroke="#EAB308" strokeWidth="2.6" strokeLinecap="round" />
+            <line x1="-26" y1="-16" x2="-20" y2="-13" stroke="#EAB308" strokeWidth="2.6" strokeLinecap="round" />
+            <line x1="26" y1="-16" x2="20" y2="-13" stroke="#EAB308" strokeWidth="2.6" strokeLinecap="round" />
+            <line x1="-22" y1="-28" x2="-17" y2="-23" stroke="#FACC15" strokeWidth="2.4" strokeLinecap="round" />
+            <line x1="22" y1="-28" x2="17" y2="-23" stroke="#FACC15" strokeWidth="2.4" strokeLinecap="round" />
+            {/* Bulb Glass */}
+            <path d="M -16 -6 A 17 17 0 1 1 16 -6 C 14 4 10 8 9 14 L -9 14 C -10 8 -14 4 -16 -6 Z" fill="#FDE047" stroke="#CA8A04" strokeWidth="2.6" strokeLinejoin="round" />
+            {/* Mini Heart inside Bulb */}
+            <path d="M 0 3 C -8 -2 -10 -8 -6 -11 C -3 -13 0 -10 0 -8 C 0 -10 3 -13 6 -11 C 10 -8 8 -2 0 3 Z" fill="#FB7185" />
+            {/* Bulb Base */}
+            <rect x="-8" y="14" width="16" height="6" rx="2" fill="#94A3B8" stroke="#475569" strokeWidth="1.8" />
+            <rect x="-6" y="20" width="12" height="5" rx="2.5" fill="#64748B" />
+          </g>
+          <rect x="299" y="144" width="80" height="24" rx="12" fill="#CA8A04" />
+          <text x="339" y="160.5" textAnchor="middle" fill="#FFFFFF" fontSize="13" fontWeight="900">AMANAT</text>
+          <text x="339" y="190" textAnchor="middle" fill="#854D0E" fontSize="11" fontWeight="800">Pesan baik cerita</text>
         </svg>
       );
 
@@ -882,25 +929,95 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
       return (
         <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
           <rect width="420" height="260" rx="28" fill="#DCFCE7" />
-          <text x="210" y="42" textAnchor="middle" fill="#064E3B" fontSize="18" fontWeight="900">Rantai Makanan Ekosistem Sawah</text>
-          {/* 5 Nodes */}
-          {[
-            { x: 48, emoji: '🌾', label: 'Padi', bg: '#FACC15' },
-            { x: 128, emoji: '🦗', label: 'Belalang', bg: '#34D399' },
-            { x: 210, emoji: '🐸', label: 'Katak', bg: '#38BDF8' },
-            { x: 292, emoji: '🐍', label: 'Ular', bg: '#A78BFA' },
-            { x: 372, emoji: '🦅', label: 'Elang', bg: '#FB7185' },
-          ].map((node, idx) => (
-            <g key={node.label}>
-              <circle cx={node.x} cy="130" r="30" fill={node.bg} stroke="#FFFFFF" strokeWidth="4" />
-              <text x={node.x} y="139" textAnchor="middle" fontSize="24" fill="#1E293B">{node.emoji}</text>
-              <text x={node.x} y="182" textAnchor="middle" fill="#064E3B" fontSize="13" fontWeight="900">{node.label}</text>
-              {idx < 4 && (
-                <path d={`M${node.x + 32} 130 H${node.x + 46}`} stroke="#047857" strokeWidth="4" strokeLinecap="round" />
-              )}
+          {/* Soft Rolling Field Accent */}
+          <path d="M 0 198 Q 120 178 240 196 T 420 186 L 420 260 L 0 260 Z" fill="#BBF7D0" opacity="0.7" />
+
+          {/* Connecting Arrows */}
+          {[80, 161, 243, 324].map((ax) => (
+            <g key={ax}>
+              <line x1={ax} y1="122" x2={ax + 14} y2="122" stroke="#047857" strokeWidth="3.5" strokeLinecap="round" />
+              <polyline points={`${ax + 9},117 ${ax + 15},122 ${ax + 9},127`} stroke="#047857" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
             </g>
           ))}
-          <text x="210" y="226" textAnchor="middle" fill="#047857" fontSize="14" fontWeight="800">Aliran Energi: Produsen → Konsumen I–IV</text>
+
+          {/* 1. Padi (Golden Rice Stalk) */}
+          <g transform="translate(48, 122)">
+            <circle cx="0" cy="0" r="30" fill="#FEF08A" stroke="#FFFFFF" strokeWidth="4" />
+            <path d="M -2 20 Q -4 4 6 -16" stroke="#15803D" strokeWidth="3.2" strokeLinecap="round" />
+            <path d="M -2 12 Q -14 6 -16 -4" stroke="#22C55E" strokeWidth="2.8" strokeLinecap="round" />
+            <ellipse cx="4" cy="-14" rx="4" ry="6.5" transform="rotate(24 4 -14)" fill="#EAB308" stroke="#A16207" strokeWidth="1.5" />
+            <ellipse cx="-3" cy="-8" rx="4" ry="6" transform="rotate(-24 -3 -8)" fill="#FACC15" stroke="#A16207" strokeWidth="1.5" />
+            <ellipse cx="7" cy="-4" rx="4" ry="6" transform="rotate(28 7 -4)" fill="#FACC15" stroke="#A16207" strokeWidth="1.5" />
+            <ellipse cx="-2" cy="2" rx="3.8" ry="5.5" transform="rotate(-26 -2 2)" fill="#EAB308" stroke="#A16207" strokeWidth="1.5" />
+            <text x="0" y="48" textAnchor="middle" fill="#064E3B" fontSize="13" fontWeight="900">Padi</text>
+          </g>
+
+          {/* 2. Belalang (Cute Green Grasshopper) */}
+          <g transform="translate(128, 122)">
+            <circle cx="0" cy="0" r="30" fill="#6EE7B7" stroke="#FFFFFF" strokeWidth="4" />
+            {/* Bent Hopping Leg */}
+            <polyline points="-4,6 -12,-10 -18,12" stroke="#065F46" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" />
+            {/* Body & Wing */}
+            <ellipse cx="-2" cy="4" rx="14" ry="7" fill="#10B981" stroke="#065F46" strokeWidth="2.2" />
+            {/* Head */}
+            <circle cx="13" cy="1" r="7" fill="#34D399" stroke="#065F46" strokeWidth="2.2" />
+            <circle cx="15" cy="-1" r="2" fill="#0F172A" />
+            {/* Antennae */}
+            <path d="M 16 -5 Q 20 -15 24 -14" stroke="#065F46" strokeWidth="2" strokeLinecap="round" />
+            <path d="M 12 -6 Q 14 -14 18 -16" stroke="#065F46" strokeWidth="2" strokeLinecap="round" />
+            <text x="0" y="48" textAnchor="middle" fill="#064E3B" fontSize="13" fontWeight="900">Belalang</text>
+          </g>
+
+          {/* 3. Katak (Cute Smiling Frog) */}
+          <g transform="translate(210, 122)">
+            <circle cx="0" cy="0" r="30" fill="#7DD3FC" stroke="#FFFFFF" strokeWidth="4" />
+            {/* Pop-up Eyes */}
+            <circle cx="-10" cy="-12" r="7" fill="#22C55E" stroke="#15803D" strokeWidth="2.2" />
+            <circle cx="10" cy="-12" r="7" fill="#22C55E" stroke="#15803D" strokeWidth="2.2" />
+            <circle cx="-10" cy="-12" r="4" fill="#FFFFFF" />
+            <circle cx="10" cy="-12" r="4" fill="#FFFFFF" />
+            <circle cx="-10" cy="-12" r="2" fill="#0F172A" />
+            <circle cx="10" cy="-12" r="2" fill="#0F172A" />
+            {/* Frog Face */}
+            <ellipse cx="0" cy="2" rx="18" ry="13" fill="#4ADE80" stroke="#15803D" strokeWidth="2.4" />
+            <circle cx="-11" cy="4" r="3" fill="#FDA4AF" opacity="0.85" />
+            <circle cx="11" cy="4" r="3" fill="#FDA4AF" opacity="0.85" />
+            <path d="M -7 5 Q 0 11 7 5" stroke="#14532D" strokeWidth="2.4" strokeLinecap="round" />
+            <text x="0" y="48" textAnchor="middle" fill="#064E3B" fontSize="13" fontWeight="900">Katak</text>
+          </g>
+
+          {/* 4. Ular (Cute Coiled Snake) */}
+          <g transform="translate(292, 122)">
+            <circle cx="0" cy="0" r="30" fill="#DDD6FE" stroke="#FFFFFF" strokeWidth="4" />
+            {/* Coiled S Body */}
+            <path d="M -14 14 C -20 4 14 10 10 -2 C 6 -12 -14 -4 -8 -14 C -4 -19 8 -16 12 -12" stroke="#7C3AED" strokeWidth="7.5" strokeLinecap="round" fill="none" />
+            <path d="M -14 14 C -20 4 14 10 10 -2 C 6 -12 -14 -4 -8 -14 C -4 -19 8 -16 12 -12" stroke="#A78BFA" strokeWidth="3.2" strokeLinecap="round" strokeDasharray="3 5" fill="none" />
+            {/* Snake Head & Tongue */}
+            <ellipse cx="13" cy="-11" rx="7" ry="5.5" fill="#7C3AED" stroke="#4C1D95" strokeWidth="1.8" />
+            <circle cx="14.5" cy="-12.5" r="1.8" fill="#FEF08A" />
+            <path d="M 20 -10 L 25 -10 L 27 -12 M 25 -10 L 27 -8" stroke="#EF4444" strokeWidth="1.8" strokeLinecap="round" />
+            <text x="0" y="48" textAnchor="middle" fill="#064E3B" fontSize="13" fontWeight="900">Ular</text>
+          </g>
+
+          {/* 5. Elang (Soaring Eagle) */}
+          <g transform="translate(372, 122)">
+            <circle cx="0" cy="0" r="30" fill="#FECDD3" stroke="#FFFFFF" strokeWidth="4" />
+            {/* Spread Wings */}
+            <path d="M 0 0 Q -12 -18 -22 -6 Q -14 2 -4 4 Z" fill="#92400E" stroke="#451A03" strokeWidth="2" strokeLinejoin="round" />
+            <path d="M 0 0 Q 12 -18 22 -6 Q 14 2 4 4 Z" fill="#92400E" stroke="#451A03" strokeWidth="2" strokeLinejoin="round" />
+            {/* Body & Tail */}
+            <ellipse cx="0" cy="6" rx="7" ry="10" fill="#78350F" stroke="#451A03" strokeWidth="2" />
+            {/* White Eagle Head & Yellow Beak */}
+            <circle cx="0" cy="-6" r="7" fill="#FFFFFF" stroke="#451A03" strokeWidth="2" />
+            <polygon points="-3,-4 3,-4 0,2" fill="#FACC15" stroke="#B45309" strokeWidth="1.4" strokeLinejoin="round" />
+            <circle cx="-2.8" cy="-7.5" r="1.4" fill="#0F172A" />
+            <circle cx="2.8" cy="-7.5" r="1.4" fill="#0F172A" />
+            <text x="0" y="48" textAnchor="middle" fill="#064E3B" fontSize="13" fontWeight="900">Elang</text>
+          </g>
+
+          {/* Bottom Clean Pill */}
+          <rect x="44" y="206" width="332" height="28" rx="14" fill="#FFFFFF" stroke="#10B981" strokeWidth="2" />
+          <text x="210" y="224.5" textAnchor="middle" fill="#047857" fontSize="13" fontWeight="900">Rantai Makanan Sawah: Produsen → Konsumen I–IV</text>
         </svg>
       );
 

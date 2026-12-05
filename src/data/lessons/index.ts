@@ -48,11 +48,29 @@ import { sd6BindoS2BiografiArgumentasiLesson } from './sd/sd6-bindo-s2-biografi-
 import { sd6InggrisS1PastTenseLesson } from './sd/sd6-inggris-s1-past-tense';
 import { sd6InggrisS2FutureDreamsLesson } from './sd/sd6-inggris-s2-future-dreams';
 import { smp7MtkS1AljabarLesson } from './smp7/smp7-mtk-s1-aljabar';
+import { smp7MtkS1BilanganLesson } from './smp7/smp7-mtk-s1-bilangan';
+import { smp7MtkS1PlsvLesson } from './smp7/smp7-mtk-s1-plsv';
 import { smp7IpaS1ZatLesson } from './smp7/smp7-ipa-s1-zat';
+import { smp7IpaS1SainsLesson } from './smp7/smp7-ipa-s1-sains';
+import { smp7IpaS1SuhuLesson } from './smp7/smp7-ipa-s1-suhu';
+import { smp7IpsS1KeluargaLesson } from './smp7/smp7-ips-s1-keluarga';
+import { smp7IpsS1InteraksiLesson } from './smp7/smp7-ips-s1-interaksi';
+import { smp7BindoS1DeskripsiLesson } from './smp7/smp7-bindo-s1-deskripsi';
+import { smp7BindoS1FantasiLesson } from './smp7/smp7-bindo-s1-fantasi';
 import { smp7InggrisS1CulinaryLesson } from './smp7/smp7-inggris-s1-culinary';
+import { smp7BingS1AboutMeLesson } from './smp7/smp7-bing-s1-aboutme';
 import { smp7MtkS2SudutLesson } from './smp7/smp7-mtk-s2-sudut';
+import { smp7MtkS2PerbandinganLesson } from './smp7/smp7-mtk-s2-perbandingan';
+import { smp7MtkS2DataLesson } from './smp7/smp7-mtk-s2-data';
 import { smp7IpaS2EkologiLesson } from './smp7/smp7-ipa-s2-ekologi';
+import { smp7IpaS2GerakLesson } from './smp7/smp7-ipa-s2-gerak';
+import { smp7IpaS2KlasifikasiLesson } from './smp7/smp7-ipa-s2-klasifikasi';
+import { smp7IpaS2TataSuryaLesson } from './smp7/smp7-ipa-s2-tatasurya';
+import { smp7IpsS2SdaLesson } from './smp7/smp7-ips-s2-sda';
+import { smp7IpsS2FinansialLesson } from './smp7/smp7-ips-s2-finansial';
 import { smp7BindoS2ProsedurLesson } from './smp7/smp7-bindo-s2-prosedur';
+import { smp7BindoS2BeritaLesson } from './smp7/smp7-bindo-s2-berita';
+import { smp7BingS2HomeSchoolLesson } from './smp7/smp7-bing-s2-homeschool';
 import { smp8MtkS1PythagorasLesson } from './smp8/smp8-mtk-s1-pythagoras';
 import { smp8IpaS2PesawatSederhanaLesson } from './smp8/smp8-ipa-s2-pesawat-sederhana';
 import { smp9MtkS2TransformasiLesson } from './smp9/smp9-mtk-s2-transformasi';
@@ -143,13 +161,31 @@ export const FULL_LESSONS: Lesson[] = [
   sd6BindoS2BiografiArgumentasiLesson,
   sd6InggrisS1PastTenseLesson,
   sd6InggrisS2FutureDreamsLesson,
-  // SMP Kelas 7 (6 materi lengkap: 2× 18 scene + 4× 8 scene)
+  // SMP Kelas 7 (24 materi lengkap — 0 Preview Silabus!)
   smp7MtkS1AljabarLesson,
+  smp7MtkS1BilanganLesson,
+  smp7MtkS1PlsvLesson,
   smp7IpaS1ZatLesson,
+  smp7IpaS1SainsLesson,
+  smp7IpaS1SuhuLesson,
+  smp7IpsS1KeluargaLesson,
+  smp7IpsS1InteraksiLesson,
+  smp7BindoS1DeskripsiLesson,
+  smp7BindoS1FantasiLesson,
   smp7InggrisS1CulinaryLesson,
+  smp7BingS1AboutMeLesson,
   smp7MtkS2SudutLesson,
+  smp7MtkS2PerbandinganLesson,
+  smp7MtkS2DataLesson,
   smp7IpaS2EkologiLesson,
+  smp7IpaS2GerakLesson,
+  smp7IpaS2KlasifikasiLesson,
+  smp7IpaS2TataSuryaLesson,
+  smp7IpsS2SdaLesson,
+  smp7IpsS2FinansialLesson,
   smp7BindoS2ProsedurLesson,
+  smp7BindoS2BeritaLesson,
+  smp7BingS2HomeSchoolLesson,
   // SMP Kelas 8 (2 materi lengkap 18 scene · 4 babak)
   smp8MtkS1PythagorasLesson,
   smp8IpaS2PesawatSederhanaLesson,
@@ -227,11 +263,29 @@ export {
   sd6InggrisS1PastTenseLesson,
   sd6InggrisS2FutureDreamsLesson,
   smp7MtkS1AljabarLesson,
+  smp7MtkS1BilanganLesson,
+  smp7MtkS1PlsvLesson,
   smp7IpaS1ZatLesson,
+  smp7IpaS1SainsLesson,
+  smp7IpaS1SuhuLesson,
+  smp7IpsS1KeluargaLesson,
+  smp7IpsS1InteraksiLesson,
+  smp7BindoS1DeskripsiLesson,
+  smp7BindoS1FantasiLesson,
   smp7InggrisS1CulinaryLesson,
+  smp7BingS1AboutMeLesson,
   smp7MtkS2SudutLesson,
+  smp7MtkS2PerbandinganLesson,
+  smp7MtkS2DataLesson,
   smp7IpaS2EkologiLesson,
+  smp7IpaS2GerakLesson,
+  smp7IpaS2KlasifikasiLesson,
+  smp7IpaS2TataSuryaLesson,
+  smp7IpsS2SdaLesson,
+  smp7IpsS2FinansialLesson,
   smp7BindoS2ProsedurLesson,
+  smp7BindoS2BeritaLesson,
+  smp7BingS2HomeSchoolLesson,
   smp8MtkS1PythagorasLesson,
   smp8IpaS2PesawatSederhanaLesson,
   smp9MtkS2TransformasiLesson,

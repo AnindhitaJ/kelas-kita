@@ -775,6 +775,7 @@ export const CURRICULUM_MAP: CurriculumEntry[] = [
     topics: ['Operasi Bilangan Bulat', 'Bilangan Rasional & Desimal', 'Faktorisasi Prima & KPK/FPB'],
     coverTheme: 'yellow',
     coverIllustration: 'math-fractions',
+    linkedFullLessonId: 'smp7-mtk-s1-bilangan',
   },
   {
     id: 'sil-smp7-s1-mtk-aljabar',
@@ -802,6 +803,7 @@ export const CURRICULUM_MAP: CurriculumEntry[] = [
     topics: ['Kalimat Terbuka & Tertutup', 'Menyelesaikan PLSV', 'Pertidaksamaan Linear'],
     coverTheme: 'purple',
     coverIllustration: 'algebra-balance',
+    linkedFullLessonId: 'smp7-mtk-s1-plsv',
   },
   {
     id: 'sil-smp7-s1-ipa-sains',
@@ -815,6 +817,7 @@ export const CURRICULUM_MAP: CurriculumEntry[] = [
     topics: ['Metode Ilmiah & Lab IPA', 'Besaran Pokok & Satuan SI', 'Jangka Sorong & Mikrometer'],
     coverTheme: 'cyan',
     coverIllustration: 'detective-kiki',
+    linkedFullLessonId: 'smp7-ipa-s1-sains',
   },
   {
     id: 'sil-smp7-s1-ipa-zat',
@@ -842,6 +845,7 @@ export const CURRICULUM_MAP: CurriculumEntry[] = [
     topics: ['Skala Celcius–Fahrenheit–Kelvin', 'Konduksi, Konveksi, Radiasi', 'Pemuaian Panjang & Volume'],
     coverTheme: 'coral',
     coverIllustration: 'phase-changes',
+    linkedFullLessonId: 'smp7-ipa-s1-suhu',
   },
   {
     id: 'sil-smp7-s1-ips-keluarga',
@@ -855,6 +859,7 @@ export const CURRICULUM_MAP: CurriculumEntry[] = [
     topics: ['Peran Keluarga & Sosialisasi', 'Letak Geografis Indonesia', 'Membaca Skala & Legenda Peta'],
     coverTheme: 'mint',
     coverIllustration: 'compass-rose',
+    linkedFullLessonId: 'smp7-ips-s1-keluarga',
   },
   {
     id: 'sil-smp7-s1-ips-interaksi',
@@ -868,6 +873,7 @@ export const CURRICULUM_MAP: CurriculumEntry[] = [
     topics: ['Kontak & Komunikasi Sosial', 'Kerja Sama & Konflik', 'Lembaga Keluarga & Pendidikan'],
     coverTheme: 'mint',
     coverIllustration: 'indonesia-map',
+    linkedFullLessonId: 'smp7-ips-s1-interaksi',
   },
   {
     id: 'sil-smp7-s1-bindo-deskripsi',
@@ -881,6 +887,7 @@ export const CURRICULUM_MAP: CurriculumEntry[] = [
     topics: ['Identifikasi & Deskripsi Bagian', 'Majas Personifikasi', 'Kata Konkret & Kalimat Perincian'],
     coverTheme: 'coral',
     coverIllustration: 'story-book',
+    linkedFullLessonId: 'smp7-bindo-s1-deskripsi',
   },
   {
     id: 'sil-smp7-s1-bindo-fantasi',
@@ -894,6 +901,7 @@ export const CURRICULUM_MAP: CurriculumEntry[] = [
     topics: ['Pantun, Gurindam & Syair', 'Unsur Intrinsik Cerita Fantasi', 'Menulis Cerita Imajinasi'],
     coverTheme: 'purple',
     coverIllustration: 'story-elements',
+    linkedFullLessonId: 'smp7-bindo-s1-fantasi',
   },
   {
     id: 'sil-smp7-s1-bing-aboutme',
@@ -907,6 +915,7 @@ export const CURRICULUM_MAP: CurriculumEntry[] = [
     topics: ['Self Introduction', 'Talking About Hobbies', 'Pronouns & Simple Present'],
     coverTheme: 'cyan',
     coverIllustration: 'english-greetings',
+    linkedFullLessonId: 'smp7-bing-s1-aboutme',
   },
   {
     id: 'sil-smp7-s1-bing-culinary',
@@ -936,6 +945,7 @@ export const CURRICULUM_MAP: CurriculumEntry[] = [
     topics: ['Rasio & Laju Perubahan', 'Perbandingan Senilai', 'Perbandingan Berbalik Nilai & Skala'],
     coverTheme: 'yellow',
     coverIllustration: 'fraction-anatomy',
+    linkedFullLessonId: 'smp7-mtk-s2-perbandingan',
   },
   {
     id: 'sil-smp7-s2-mtk-sudut',
@@ -963,6 +973,7 @@ export const CURRICULUM_MAP: CurriculumEntry[] = [
     topics: ['Data Kategorik & Numerik', 'Diagram Batang & Garis', 'Diagram Lingkaran & Persentase'],
     coverTheme: 'purple',
     coverIllustration: 'exponential-growth',
+    linkedFullLessonId: 'smp7-mtk-s2-data',
   },
   {
     id: 'sil-smp7-s2-ipa-gerak',
@@ -976,6 +987,7 @@ export const CURRICULUM_MAP: CurriculumEntry[] = [
     topics: ['Jarak, Perpindahan & Kelajuan', 'Resultan Gaya & Gaya Gesek', 'Hukum I, II, III Newton'],
     coverTheme: 'cyan',
     coverIllustration: 'algebra-balance',
+    linkedFullLessonId: 'smp7-ipa-s2-gerak',
   },
   {
     id: 'sil-smp7-s2-ipa-klasifikasi',
@@ -989,6 +1001,7 @@ export const CURRICULUM_MAP: CurriculumEntry[] = [
     topics: ['Ciri Makhluk Hidup', 'Kunci Determinasi & Dikotomi', '5 Kingdom Makhluk Hidup'],
     coverTheme: 'mint',
     coverIllustration: 'fable-forest',
+    linkedFullLessonId: 'smp7-ipa-s2-klasifikasi',
   },
   {
     id: 'sil-smp7-s2-ipa-ekologi',
@@ -1016,6 +1029,7 @@ export const CURRICULUM_MAP: CurriculumEntry[] = [
     topics: ['Sistem Tata Surya & Asteroid', 'Dampak Rotasi & Revolusi Bumi', 'Fase Bulan & Gerhana'],
     coverTheme: 'purple',
     coverIllustration: 'solar-system-overview',
+    linkedFullLessonId: 'smp7-ipa-s2-tatasurya',
   },
   {
     id: 'sil-smp7-s2-ips-sda',
@@ -1029,6 +1043,7 @@ export const CURRICULUM_MAP: CurriculumEntry[] = [
     topics: ['SDA Hutan, Tambang & Kemaritiman', 'Kegiatan Ekonomi', 'Permintaan, Penawaran & Pasar'],
     coverTheme: 'mint',
     coverIllustration: 'land-and-water',
+    linkedFullLessonId: 'smp7-ips-s2-sda',
   },
   {
     id: 'sil-smp7-s2-ips-finansial',
@@ -1042,6 +1057,7 @@ export const CURRICULUM_MAP: CurriculumEntry[] = [
     topics: ['Pengelolaan Keuangan Pribadi', 'Tabungan & Investasi Pemula', 'Pemberdayaan Komunitas'],
     coverTheme: 'yellow',
     coverIllustration: 'map-symbols',
+    linkedFullLessonId: 'smp7-ips-s2-finansial',
   },
   {
     id: 'sil-smp7-s2-bindo-prosedur',
@@ -1069,6 +1085,7 @@ export const CURRICULUM_MAP: CurriculumEntry[] = [
     topics: ['Unsur Berita ADIKSIMBA', 'Cek Fakta & Anti-Hoaks', 'Surat Pribadi vs Surat Resmi'],
     coverTheme: 'cyan',
     coverIllustration: 'detective-kiki',
+    linkedFullLessonId: 'smp7-bindo-s2-berita',
   },
   {
     id: 'sil-smp7-s2-bing-homeschool',
@@ -1082,6 +1099,7 @@ export const CURRICULUM_MAP: CurriculumEntry[] = [
     topics: ['Rooms in a House & Prepositions', 'Class Schedule & Time', 'Extracurricular Activities'],
     coverTheme: 'cyan',
     coverIllustration: 'go-to-school',
+    linkedFullLessonId: 'smp7-bing-s2-homeschool',
   },
 
   // ==================== SMP KELAS 8 — SEMESTER 1 (9 TOPIK, FASE D) ====================
