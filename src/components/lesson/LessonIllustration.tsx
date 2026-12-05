@@ -1900,5 +1900,162 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
           <text x="303" y="214" textAnchor="middle" fill="#6D28D9" fontSize="12" fontWeight="800">Father, Mother, Sister</text>
         </svg>
       );
+
+    case 'sd2-place-value':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FEF9C3" />
+          {/* Left: Place Value Blocks (34) */}
+          <rect x="24" y="48" width="186" height="148" rx="20" fill="#FFFFFF" stroke="#CA8A04" strokeWidth="3.5" />
+          {[46, 72, 98].map((x) => (
+            <rect key={x} x={x} y="74" width="18" height="82" rx="6" fill="#A855F7" stroke="#5B21B6" strokeWidth="2.5" />
+          ))}
+          {[142, 166].map((x) => (
+            <g key={x}>
+              <rect x={x} y="114" width="18" height="18" rx="5" fill="#38BDF8" stroke="#0284C7" strokeWidth="2.5" />
+              <rect x={x} y="138" width="18" height="18" rx="5" fill="#38BDF8" stroke="#0284C7" strokeWidth="2.5" />
+            </g>
+          ))}
+          <text x="117" y="182" textAnchor="middle" fill="#713F12" fontSize="13.5" fontWeight="900">3 Puluhan + 4 Satuan = 34</text>
+
+          {/* Right: Column Addition */}
+          <rect x="226" y="48" width="170" height="148" rx="20" fill="#FAF5FF" stroke="#7C3AED" strokeWidth="3.5" />
+          <text x="320" y="96" textAnchor="end" fill="#5B21B6" fontSize="28" fontWeight="900">34</text>
+          <text x="320" y="130" textAnchor="end" fill="#0284C7" fontSize="28" fontWeight="900">25</text>
+          <text x="266" y="130" textAnchor="middle" fill="#FB7185" fontSize="26" fontWeight="900">+</text>
+          <line x1="252" y1="142" x2="346" y2="142" stroke="#2E1065" strokeWidth="4" strokeLinecap="round" />
+          <text x="320" y="176" textAnchor="end" fill="#059669" fontSize="30" fontWeight="900">59</text>
+          <text x="210" y="232" textAnchor="middle" fill="#713F12" fontSize="17" fontWeight="900">Puluhan &amp; Hitung Bersusun! 🧮</text>
+        </svg>
+      );
+
+    case 'sd2-multiply-divide':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#ECFDF5" />
+          {/* 3 Groups of 4 Stars */}
+          {[28, 152, 276].map((x, idx) => (
+            <g key={x}>
+              <rect x={x} y="56" width="116" height="114" rx="20" fill="#FFFFFF" stroke="#10B981" strokeWidth="3.5" />
+              <text x={x + 58} y="84" textAnchor="middle" fill="#065F46" fontSize="13" fontWeight="900">Kotak {idx + 1}</text>
+              <text x={x + 58} y="122" textAnchor="middle" fontSize="22">⭐ ⭐</text>
+              <text x={x + 58} y="152" textAnchor="middle" fontSize="22">⭐ ⭐</text>
+            </g>
+          ))}
+          <rect x="44" y="190" width="332" height="46" rx="16" fill="#059669" />
+          <text x="210" y="219" textAnchor="middle" fill="#FFFFFF" fontSize="18" fontWeight="900">3 × 4 = 4 + 4 + 4 = 12 Bintang!</text>
+        </svg>
+      );
+
+    case 'sd2-rupiah-fraction':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FEF3C7" />
+          {/* Left: Half & Quarter Pizza */}
+          <circle cx="106" cy="122" r="56" fill="#FDE047" stroke="#CA8A04" strokeWidth="4" />
+          <path d="M106 66 A56 56 0 0 1 106 178 Z" fill="#FB7185" stroke="#BE123C" strokeWidth="3" />
+          <line x1="106" y1="66" x2="106" y2="178" stroke="#FFFFFF" strokeWidth="3.5" />
+          <text x="106" y="206" textAnchor="middle" fill="#92400E" fontSize="15" fontWeight="900">Pecahan 1/2</text>
+
+          {/* Right: Rupiah Notes & Coins */}
+          <rect x="206" y="64" width="186" height="62" rx="14" fill="#34D399" stroke="#047857" strokeWidth="3.5" />
+          <text x="299" y="102" textAnchor="middle" fill="#FFFFFF" fontSize="22" fontWeight="900">Rp2.000</text>
+          <circle cx="256" cy="166" r="26" fill="#FACC15" stroke="#CA8A04" strokeWidth="3.5" />
+          <text x="256" y="172" textAnchor="middle" fill="#713F12" fontSize="13" fontWeight="900">Rp500</text>
+          <circle cx="332" cy="166" r="26" fill="#E2E8F0" stroke="#64748B" strokeWidth="3.5" />
+          <text x="332" y="172" textAnchor="middle" fill="#1E293B" fontSize="12" fontWeight="900">Rp1.000</text>
+          <text x="299" y="216" textAnchor="middle" fill="#065F46" fontSize="14.5" fontWeight="900">Mengenal Uang Rupiah</text>
+        </svg>
+      );
+
+    case 'sd2-shapes-ruler':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#E0F2FE" />
+          {/* Cube */}
+          <rect x="44" y="76" width="66" height="66" rx="8" fill="#38BDF8" stroke="#0284C7" strokeWidth="3.5" />
+          <polygon points="44,76 66,56 132,56 110,76" fill="#7DD3FC" stroke="#0284C7" strokeWidth="3.5" strokeLinejoin="round" />
+          <polygon points="110,76 132,56 132,122 110,142" fill="#0EA5E9" stroke="#0284C7" strokeWidth="3.5" strokeLinejoin="round" />
+          <text x="86" y="166" textAnchor="middle" fill="#0369A1" fontSize="14" fontWeight="900">Kubus</text>
+
+          {/* Cylinder */}
+          <rect x="176" y="70" width="68" height="72" fill="#34D399" stroke="#059669" strokeWidth="3.5" />
+          <ellipse cx="210" cy="70" rx="34" ry="12" fill="#6EE7B7" stroke="#059669" strokeWidth="3.5" />
+          <ellipse cx="210" cy="142" rx="34" ry="12" fill="#34D399" stroke="#059669" strokeWidth="3.5" />
+          <text x="210" y="174" textAnchor="middle" fill="#065F46" fontSize="14" fontWeight="900">Tabung</text>
+
+          {/* Sphere */}
+          <circle cx="332" cy="106" r="38" fill="#FB7185" stroke="#BE123C" strokeWidth="3.5" />
+          <ellipse cx="320" cy="92" rx="10" ry="6" transform="rotate(-28 320 92)" fill="#FDA4AF" />
+          <text x="332" y="166" textAnchor="middle" fill="#9F1239" fontSize="14" fontWeight="900">Bola</text>
+
+          {/* Ruler at bottom */}
+          <rect x="44" y="194" width="332" height="36" rx="10" fill="#FACC15" stroke="#CA8A04" strokeWidth="3" />
+          {[68, 108, 148, 188, 228, 268, 308, 348].map((x, idx) => (
+            <g key={x}>
+              <line x1={x} y1="194" x2={x} y2="208" stroke="#713F12" strokeWidth="2.5" />
+              <text x={x} y="222" textAnchor="middle" fill="#713F12" fontSize="11" fontWeight="900">{idx} cm</text>
+            </g>
+          ))}
+        </svg>
+      );
+
+    case 'sd2-feelings':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FFF1F2" />
+          {[
+            { cx: 82, bg: '#FEF08A', stroke: '#CA8A04', emoji: '😊', label: 'Senang' },
+            { cx: 168, bg: '#E0F2FE', stroke: '#0284C7', emoji: '😢', label: 'Sedih' },
+            { cx: 254, bg: '#FFE4E6', stroke: '#E11D48', emoji: '😠', label: 'Marah' },
+            { cx: 340, bg: '#F3E8FF', stroke: '#7C3AED', emoji: '😮', label: 'Kaget' },
+          ].map((f) => (
+            <g key={f.label}>
+              <circle cx={f.cx} cy="116" r="36" fill={f.bg} stroke={f.stroke} strokeWidth="4" />
+              <text x={f.cx} y="128" textAnchor="middle" fontSize="34">{f.emoji}</text>
+              <text x={f.cx} y="176" textAnchor="middle" fill="#2E1065" fontSize="14.5" fontWeight="900">{f.label}</text>
+            </g>
+          ))}
+          <text x="210" y="228" textAnchor="middle" fill="#9F1239" fontSize="17" fontWeight="900">Mengenal Perasaan &amp; Kalimat Tanya! 💬</text>
+        </svg>
+      );
+
+    case 'sd2-eco-fable':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#D1FAE5" />
+          {/* Organic & Inorganic Bins */}
+          <rect x="44" y="76" width="144" height="122" rx="20" fill="#34D399" stroke="#047857" strokeWidth="4" />
+          <text x="116" y="122" textAnchor="middle" fontSize="34">🍌🍃</text>
+          <text x="116" y="156" textAnchor="middle" fill="#FFFFFF" fontSize="16" fontWeight="900">ORGANIK</text>
+          <text x="116" y="176" textAnchor="middle" fill="#ECFDF5" fontSize="12" fontWeight="800">Daun &amp; Sisa Buah</text>
+
+          <rect x="232" y="76" width="144" height="122" rx="20" fill="#FACC15" stroke="#CA8A04" strokeWidth="4" />
+          <text x="304" y="122" textAnchor="middle" fontSize="34">🧴🥫</text>
+          <text x="304" y="156" textAnchor="middle" fill="#713F12" fontSize="16" fontWeight="900">ANORGANIK</text>
+          <text x="304" y="176" textAnchor="middle" fill="#854D0E" fontSize="12" fontWeight="800">Botol &amp; Kaleng</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#065F46" fontSize="17" fontWeight="900">Fabel Bijak &amp; Pilah Sampah! ♻️🌱</text>
+        </svg>
+      );
+
+    case 'sd2-animals-home':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#E0F2FE" />
+          {/* Cute House */}
+          <polygon points="34,112 126,52 218,112" fill="#FB7185" stroke="#BE123C" strokeWidth="4" strokeLinejoin="round" />
+          <rect x="54" y="112" width="144" height="86" rx="10" fill="#FFFFFF" stroke="#0284C7" strokeWidth="4" />
+          <rect x="108" y="146" width="36" height="52" rx="6" fill="#FACC15" stroke="#CA8A04" strokeWidth="3" />
+          <rect x="68" y="128" width="28" height="24" rx="5" fill="#BAE6FD" stroke="#0284C7" strokeWidth="2.5" />
+          <rect x="156" y="128" width="28" height="24" rx="5" fill="#BAE6FD" stroke="#0284C7" strokeWidth="2.5" />
+          {/* Animals Card */}
+          <rect x="236" y="64" width="156" height="134" rx="20" fill="#FEF9C3" stroke="#CA8A04" strokeWidth="3.5" />
+          <text x="314" y="106" textAnchor="middle" fontSize="28">🐱 🐶</text>
+          <text x="314" y="144" textAnchor="middle" fontSize="28">🐇 🐦</text>
+          <text x="314" y="180" textAnchor="middle" fill="#713F12" fontSize="13.5" fontWeight="900">In · On · Under</text>
+          <text x="210" y="232" textAnchor="middle" fill="#0369A1" fontSize="17" fontWeight="900">Animals &amp; Rooms at Home! 🏠🐾</text>
+        </svg>
+      );
   }
 };

@@ -134,7 +134,14 @@ export type IllustrationKey =
   | 'sd1-syllables'
   | 'sd1-short-story'
   | 'sd1-en-greetings'
-  | 'sd1-en-colors-family';
+  | 'sd1-en-colors-family'
+  | 'sd2-place-value'
+  | 'sd2-multiply-divide'
+  | 'sd2-rupiah-fraction'
+  | 'sd2-shapes-ruler'
+  | 'sd2-feelings'
+  | 'sd2-eco-fable'
+  | 'sd2-animals-home';
 
 export interface MultipleChoiceOption {
   id: string;
