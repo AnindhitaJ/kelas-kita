@@ -39,7 +39,14 @@ import { sd5BindoS1SinonimMajasLesson } from './sd/sd5-bindo-s1-sinonim-majas';
 import { sd5BindoS2SurelPidatoLesson } from './sd/sd5-bindo-s2-surel-pidato';
 import { sd5InggrisS1TastePricesLesson } from './sd/sd5-inggris-s1-taste-prices';
 import { sd5InggrisS2HealthCompareLesson } from './sd/sd5-inggris-s2-health-compare';
+import { sd6MtkS1PecahanRasioLesson } from './sd/sd6-mtk-s1-pecahan-rasio';
+import { sd6MtkS2KubusPeluangLesson } from './sd/sd6-mtk-s2-kubus-peluang';
 import { sd6IpasS1TataSuryaLesson } from './sd/sd6-ipas-s1-tatasurya';
+import { sd6IpasS2EnergiRangkaLesson } from './sd/sd6-ipas-s2-energi-rangka';
+import { sd6BindoS1FormulirEksplanasiLesson } from './sd/sd6-bindo-s1-formulir-eksplanasi';
+import { sd6BindoS2BiografiArgumentasiLesson } from './sd/sd6-bindo-s2-biografi-argumentasi';
+import { sd6InggrisS1PastTenseLesson } from './sd/sd6-inggris-s1-past-tense';
+import { sd6InggrisS2FutureDreamsLesson } from './sd/sd6-inggris-s2-future-dreams';
 import { smp7MtkS1AljabarLesson } from './smp7/smp7-mtk-s1-aljabar';
 import { smp7IpaS1ZatLesson } from './smp7/smp7-ipa-s1-zat';
 import { smp7InggrisS1CulinaryLesson } from './smp7/smp7-inggris-s1-culinary';
@@ -118,8 +125,15 @@ export const FULL_LESSONS: Lesson[] = [
   sd5BindoS2SurelPidatoLesson,
   sd5InggrisS1TastePricesLesson,
   sd5InggrisS2HealthCompareLesson,
-  // SD Kelas 6 (1 materi lengkap 18 scene · 4 babak)
+  // SD Kelas 6 (8 materi lengkap 18 halaman · 4 babak — 0 Preview Silabus)
+  sd6MtkS1PecahanRasioLesson,
+  sd6MtkS2KubusPeluangLesson,
   sd6IpasS1TataSuryaLesson,
+  sd6IpasS2EnergiRangkaLesson,
+  sd6BindoS1FormulirEksplanasiLesson,
+  sd6BindoS2BiografiArgumentasiLesson,
+  sd6InggrisS1PastTenseLesson,
+  sd6InggrisS2FutureDreamsLesson,
   // SMP Kelas 7 (6 materi lengkap: 2× 18 scene + 4× 8 scene)
   smp7MtkS1AljabarLesson,
   smp7IpaS1ZatLesson,
@@ -189,7 +203,14 @@ export {
   sd5BindoS2SurelPidatoLesson,
   sd5InggrisS1TastePricesLesson,
   sd5InggrisS2HealthCompareLesson,
+  sd6MtkS1PecahanRasioLesson,
+  sd6MtkS2KubusPeluangLesson,
   sd6IpasS1TataSuryaLesson,
+  sd6IpasS2EnergiRangkaLesson,
+  sd6BindoS1FormulirEksplanasiLesson,
+  sd6BindoS2BiografiArgumentasiLesson,
+  sd6InggrisS1PastTenseLesson,
+  sd6InggrisS2FutureDreamsLesson,
   smp7MtkS1AljabarLesson,
   smp7IpaS1ZatLesson,
   smp7InggrisS1CulinaryLesson,

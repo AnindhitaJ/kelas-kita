@@ -306,11 +306,11 @@ export const LearningPage: React.FC = () => {
 
   return (
     <div
-      className={`min-h-screen overflow-x-hidden bg-gradient-to-br ${themeBgMap[currentScene.backgroundTheme]} flex flex-col`}
+      className={`min-h-screen lg:h-screen lg:overflow-hidden overflow-x-hidden bg-gradient-to-br ${themeBgMap[currentScene.backgroundTheme]} flex flex-col`}
     >
       {/* Compact Student Header: Personal Greeting + Colorful Progress Bar + Real-Time XP */}
-      <header className="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b-2 border-[#EDE9FE] shadow-xs">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 py-3 space-y-2.5">
+      <header className="sticky top-0 z-30 shrink-0 bg-white/95 backdrop-blur-md border-b-2 border-[#EDE9FE] shadow-xs">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 py-2 space-y-1.5">
           <div className="flex items-center justify-between gap-3">
             {/* Exit & Greeting */}
             <div className="flex items-center gap-2.5 min-w-0">
@@ -387,26 +387,26 @@ export const LearningPage: React.FC = () => {
         </div>
       </header>
 
-      {/* Main Dora-Style Storybook Stage */}
-      <main className="flex-1 max-w-4xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8 flex flex-col justify-center">
+      {/* Main Single-Screen Storybook Stage */}
+      <main className="flex-1 min-h-0 max-w-5xl w-full mx-auto px-4 sm:px-6 py-3 flex flex-col">
         <AnimatePresence mode="wait">
           <motion.div
             key={currentScene.id}
-            initial={{ opacity: 0, y: 18 }}
+            initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -18 }}
-            transition={{ duration: 0.28 }}
-            className="space-y-5"
+            exit={{ opacity: 0, y: -12 }}
+            transition={{ duration: 0.24 }}
+            className="flex-1 min-h-0 flex flex-col gap-3"
           >
-            {/* Central Visual & Content Card */}
-            <StoryCard accentColor="purple" className="p-5 sm:p-8 space-y-6">
+            {/* Central Visual & Content Card (2-column on desktop so everything fits 1 screen) */}
+            <StoryCard accentColor="purple" className="flex-1 min-h-0 flex flex-col p-4 sm:p-5 overflow-y-auto">
               {/* Top Scene Badge + Reward Pill */}
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <div className="flex items-center gap-2">
+              <div className="flex flex-wrap items-center justify-between gap-2 pb-3 shrink-0 border-b border-[#FAF5FF]">
+                <div className="flex items-center gap-2 min-w-0">
                   <Badge color={hasInteraction ? 'yellow' : 'purple'}>
                     {sceneTypeBadge[currentScene.type]}
                   </Badge>
-                  <span className="text-xs sm:text-sm font-extrabold text-[#6D28D9]/80">
+                  <span className="text-xs sm:text-sm font-extrabold text-[#6D28D9]/80 truncate">
                     {currentScene.title}
                   </span>
                 </div>
@@ -419,287 +419,295 @@ export const LearningPage: React.FC = () => {
                 )}
               </div>
 
-              {/* Main Visual Illustration Centered */}
-              <div className="max-w-md mx-auto w-full rounded-3xl overflow-hidden border-4 border-[#F3E8FF] shadow-sm">
-                <LessonIllustration illustration={currentScene.visualIllustration} />
-              </div>
-
-              {/* Heading & Narrative Content */}
-              <div className="space-y-3 text-center sm:text-left">
-                <h1 className="font-display font-bold text-2xl sm:text-3xl text-[#2E1065] leading-tight">
-                  {currentScene.mainContent.heading}
-                </h1>
-                {currentScene.mainContent.subheading && (
-                  <p className="text-sm sm:text-base font-extrabold text-[#7C3AED]">
-                    {currentScene.mainContent.subheading}
-                  </p>
-                )}
-                {currentScene.mainContent.body && (
-                  <p className="text-base sm:text-lg font-semibold text-[#2E1065]/85 leading-relaxed">
-                    {currentScene.mainContent.body}
-                  </p>
-                )}
-              </div>
-
-              {/* Bullet Points */}
-              {currentScene.mainContent.bulletPoints && (
-                <ul className="space-y-2.5">
-                  {currentScene.mainContent.bulletPoints.map((point, idx) => (
-                    <li
-                      key={idx}
-                      className="flex items-start gap-3 p-3.5 rounded-2xl bg-[#FAF5FF] border border-[#EDE9FE] text-sm sm:text-base font-bold text-[#2E1065]"
-                    >
-                      <CheckCircle2 className="w-5 h-5 text-[#7C3AED] shrink-0 mt-0.5" />
-                      <span>{point}</span>
-                    </li>
-                  ))}
-                </ul>
-              )}
-
-              {/* Key Takeaway Card */}
-              {currentScene.keyTakeaway && (
-                <KeyTakeawayCard
-                  text={currentScene.keyTakeaway}
-                  tone={currentScene.type === 'deep-dive' ? 'cyan' : 'yellow'}
-                />
-              )}
-
-              {/* Highlight Fact */}
-              {currentScene.mainContent.highlightFact && (
-                <div className="flex items-start gap-3 p-4 rounded-2xl bg-[#FEF9C3] border-2 border-[#FACC15] text-[#713F12] font-bold text-sm sm:text-base">
-                  <Sparkles className="w-5 h-5 shrink-0 text-[#CA8A04] mt-0.5" />
-                  <span>{currentScene.mainContent.highlightFact}</span>
+              {/* 2-Column Stage Body on md+ */}
+              <div className="flex-1 min-h-0 grid grid-cols-1 md:grid-cols-12 gap-4 sm:gap-5 items-center pt-3">
+                {/* Left: Main Visual Illustration */}
+                <div className="md:col-span-5 flex items-center justify-center">
+                  <div className="w-full max-w-sm rounded-2xl overflow-hidden border-3 border-[#F3E8FF] shadow-sm">
+                    <LessonIllustration illustration={currentScene.visualIllustration} />
+                  </div>
                 </div>
-              )}
 
-              {/* Interactive MVP Components */}
-              {currentScene.interaction && (
-                <div className="pt-2 border-t-2 border-[#FAF5FF]">
-                  {currentScene.interaction.type === 'multiple-choice' && (
-                    <MultipleChoice
-                      key={currentScene.id}
-                      interaction={currentScene.interaction}
-                      isSolved={isCurrentSolved}
-                      onAttempt={handleAttempt}
-                    />
-                  )}
-                  {currentScene.interaction.type === 'true-false' && (
-                    <TrueFalse
-                      key={currentScene.id}
-                      interaction={currentScene.interaction}
-                      isSolved={isCurrentSolved}
-                      onAttempt={handleAttempt}
-                    />
-                  )}
-                  {currentScene.interaction.type === 'drag-drop' && (
-                    <DragDrop
-                      key={currentScene.id}
-                      interaction={currentScene.interaction}
-                      isSolved={isCurrentSolved}
-                      onAttempt={handleAttempt}
-                    />
-                  )}
-                  {currentScene.interaction.type === 'fill-blank' && (
-                    <FillBlank
-                      key={currentScene.id}
-                      interaction={currentScene.interaction}
-                      isSolved={isCurrentSolved}
-                      onAttempt={handleAttempt}
-                    />
-                  )}
-                </div>
-              )}
-
-              {/* Instant Validation Feedback Banner */}
-              <AnimatePresence>
-                {currentScene.interaction && (isCurrentSolved || feedbackState === 'wrong') && (
-                  <motion.div
-                    initial={{ opacity: 0, y: 10, scale: 0.97 }}
-                    animate={{ opacity: 1, y: 0, scale: 1 }}
-                    exit={{ opacity: 0, y: -8 }}
-                    className={
-                      isCurrentSolved
-                        ? 'p-4 sm:p-5 rounded-3xl bg-[#D1FAE5] border-2 border-[#34D399] border-b-4 border-b-[#059669] text-[#064E3B] space-y-1.5'
-                        : 'p-4 sm:p-5 rounded-3xl bg-[#FFF1F2] border-2 border-[#FB7185] border-b-4 border-b-[#E11D48] text-[#9F1239] space-y-2'
-                    }
-                  >
-                    {isCurrentSolved ? (
-                      <>
-                        <div className="flex items-center justify-between gap-2">
-                          <span className="font-display font-bold text-lg flex items-center gap-2">
-                            <CheckCircle2 className="w-6 h-6 text-[#059669]" />
-                            Benar sekali, {displayName}! Hebat! 🎉
-                          </span>
-                          <span className="px-2.5 py-0.5 rounded-full bg-white text-[#047857] text-xs font-extrabold">
-                            +{getSceneXpReward(currentScene)} XP
-                          </span>
-                        </div>
-                        <p className="text-sm sm:text-base font-bold leading-relaxed">
-                          {currentScene.interaction.feedbackCorrect}
-                        </p>
-                      </>
-                    ) : (
-                      <>
-                        <p className="font-display font-bold text-base sm:text-lg">
-                          Hampir tepat, {displayName}! Yuk coba lagi ya, XP-mu tidak berkurang kok 😊
-                        </p>
-                        <p className="text-sm sm:text-base font-semibold">
-                          {currentScene.interaction.feedbackIncorrect}
-                        </p>
-                        {currentScene.interaction.hint && (
-                          <div className="flex items-start gap-2 p-3 rounded-2xl bg-white/85 border border-[#FECDD3] text-[#881337] text-xs sm:text-sm font-bold">
-                            <Lightbulb className="w-4 h-4 shrink-0 text-[#F59E0B] mt-0.5" />
-                            <span>
-                              <strong>Petunjuk Bubu:</strong> {currentScene.interaction.hint}
-                            </span>
-                          </div>
-                        )}
-                      </>
+                {/* Right: Heading, Content, Bullets, Key Takeaway & Interactive Quiz */}
+                <div className="md:col-span-7 space-y-3">
+                  <div className="space-y-1.5 text-center md:text-left">
+                    <h1 className="font-display font-bold text-xl sm:text-2xl text-[#2E1065] leading-snug">
+                      {currentScene.mainContent.heading}
+                    </h1>
+                    {currentScene.mainContent.subheading && (
+                      <p className="text-xs sm:text-sm font-extrabold text-[#7C3AED]">
+                        {currentScene.mainContent.subheading}
+                      </p>
                     )}
-                  </motion.div>
-                )}
-              </AnimatePresence>
-            </StoryCard>
+                    {currentScene.mainContent.body && (
+                      <p className="text-sm sm:text-base font-semibold text-[#2E1065]/85 leading-relaxed">
+                        {currentScene.mainContent.body}
+                      </p>
+                    )}
+                  </div>
 
-            {/* Bubu Mascot + Dialogue Bubble */}
-            <div className="flex items-end sm:items-center gap-3.5">
-              <motion.div
-                key={`kiki-bounce-${kikiBounceKey}`}
-                animate={
-                  kikiBounceKey > 0
-                    ? { y: [0, -18, 0, -10, 0], scale: [1, 1.1, 1] }
-                    : undefined
-                }
-                transition={{ duration: 0.6 }}
-                className="shrink-0"
-              >
-                <KikiMascot
-                  expression={kikiExpression}
-                  size="md"
-                  className="!w-20 !h-20 sm:!w-24 sm:!h-24"
-                />
-              </motion.div>
+                  {/* Bullet Points */}
+                  {currentScene.mainContent.bulletPoints && (
+                    <ul className="space-y-1.5">
+                      {currentScene.mainContent.bulletPoints.map((point, idx) => (
+                        <li
+                          key={idx}
+                          className="flex items-start gap-2.5 p-2.5 rounded-xl bg-[#FAF5FF] border border-[#EDE9FE] text-xs sm:text-sm font-bold text-[#2E1065]"
+                        >
+                          <CheckCircle2 className="w-4 h-4 text-[#7C3AED] shrink-0 mt-0.5" />
+                          <span>{point}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
 
-              <div className="flex-1 bg-white rounded-3xl rounded-bl-md border-2 border-[#DDD6FE] border-b-4 border-b-[#C4B5FD] p-4 sm:p-5 shadow-pop-soft space-y-3">
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <span className="inline-block text-xs font-extrabold uppercase tracking-wider text-[#7C3AED]">
-                    Bubu si Pemandu
-                  </span>
+                  {/* Key Takeaway Card */}
+                  {currentScene.keyTakeaway && (
+                    <KeyTakeawayCard
+                      text={currentScene.keyTakeaway}
+                      tone={currentScene.type === 'deep-dive' ? 'cyan' : 'yellow'}
+                    />
+                  )}
 
-                  {speechAvailable && (
-                    <div className="flex flex-wrap items-center gap-1.5">
-                      {lesson.subject === 'Bahasa Inggris' && (
-                        <>
-                          <button
-                            type="button"
-                            onClick={() =>
-                              setNarrationLang((prev) => (prev === 'en-US' ? 'id-ID' : 'en-US'))
-                            }
-                            className="px-2.5 py-1 rounded-xl bg-[#E0F2FE] border border-[#7DD3FC] text-[#0369A1] text-[11px] font-extrabold cursor-pointer touch-manipulation"
-                            title="Ganti bahasa suara Bubu (EN / ID)"
-                          >
-                            {narrationLang === 'en-US' ? '🇬🇧 EN' : '🇮🇩 ID'}
-                          </button>
+                  {/* Highlight Fact */}
+                  {currentScene.mainContent.highlightFact && (
+                    <div className="flex items-start gap-2.5 p-3 rounded-xl bg-[#FEF9C3] border-2 border-[#FACC15] text-[#713F12] font-bold text-xs sm:text-sm">
+                      <Sparkles className="w-4 h-4 shrink-0 text-[#CA8A04] mt-0.5" />
+                      <span>{currentScene.mainContent.highlightFact}</span>
+                    </div>
+                  )}
 
-                          <div
-                            className="inline-flex items-center bg-[#FAF5FF] border border-[#DDD6FE] rounded-xl p-0.5"
-                            title="Atur kecepatan suara Bahasa Inggris"
-                          >
-                            {(
-                              [
-                                { id: 'slow', label: '🐢 Pelan' },
-                                { id: 'normal', label: 'Normal' },
-                                { id: 'fast', label: '⚡ Cepat' },
-                              ] as const
-                            ).map((opt) => (
-                              <button
-                                key={opt.id}
-                                type="button"
-                                onClick={() => handleChangeSpeechSpeed(opt.id)}
-                                className={`px-2 py-0.5 rounded-lg text-[11px] font-extrabold cursor-pointer transition-colors touch-manipulation ${
-                                  speechSpeed === opt.id
-                                    ? 'bg-[#7C3AED] text-white'
-                                    : 'text-[#6D28D9]/80 hover:bg-[#EDE9FE]'
-                                }`}
-                              >
-                                {opt.label}
-                              </button>
-                            ))}
-                          </div>
-                        </>
+                  {/* Interactive MVP Components */}
+                  {currentScene.interaction && (
+                    <div className="pt-1.5 border-t border-[#FAF5FF]">
+                      {currentScene.interaction.type === 'multiple-choice' && (
+                        <MultipleChoice
+                          key={currentScene.id}
+                          interaction={currentScene.interaction}
+                          isSolved={isCurrentSolved}
+                          onAttempt={handleAttempt}
+                        />
                       )}
+                      {currentScene.interaction.type === 'true-false' && (
+                        <TrueFalse
+                          key={currentScene.id}
+                          interaction={currentScene.interaction}
+                          isSolved={isCurrentSolved}
+                          onAttempt={handleAttempt}
+                        />
+                      )}
+                      {currentScene.interaction.type === 'drag-drop' && (
+                        <DragDrop
+                          key={currentScene.id}
+                          interaction={currentScene.interaction}
+                          isSolved={isCurrentSolved}
+                          onAttempt={handleAttempt}
+                        />
+                      )}
+                      {currentScene.interaction.type === 'fill-blank' && (
+                        <FillBlank
+                          key={currentScene.id}
+                          interaction={currentScene.interaction}
+                          isSolved={isCurrentSolved}
+                          onAttempt={handleAttempt}
+                        />
+                      )}
+                    </div>
+                  )}
 
-                      <button
-                        type="button"
-                        onClick={handleSpeakDialogue}
-                        className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-xl border-2 text-xs font-extrabold cursor-pointer transition-colors touch-manipulation ${
-                          isSpeaking
-                            ? 'bg-[#FB7185] border-[#E11D48] text-white'
-                            : 'bg-[#F3E8FF] border-[#DDD6FE] text-[#6D28D9] hover:bg-[#EDE9FE]'
-                        }`}
+                  {/* Instant Validation Feedback Banner */}
+                  <AnimatePresence>
+                    {currentScene.interaction && (isCurrentSolved || feedbackState === 'wrong') && (
+                      <motion.div
+                        initial={{ opacity: 0, y: 8, scale: 0.98 }}
+                        animate={{ opacity: 1, y: 0, scale: 1 }}
+                        exit={{ opacity: 0, y: -6 }}
+                        className={
+                          isCurrentSolved
+                            ? 'p-3 sm:p-3.5 rounded-2xl bg-[#D1FAE5] border-2 border-[#34D399] border-b-4 border-b-[#059669] text-[#064E3B] space-y-1'
+                            : 'p-3 sm:p-3.5 rounded-2xl bg-[#FFF1F2] border-2 border-[#FB7185] border-b-4 border-b-[#E11D48] text-[#9F1239] space-y-1.5'
+                        }
                       >
-                        {isSpeaking ? (
+                        {isCurrentSolved ? (
                           <>
-                            <Square className="w-3.5 h-3.5 fill-current" />
-                            Hentikan
+                            <div className="flex items-center justify-between gap-2">
+                              <span className="font-display font-bold text-sm sm:text-base flex items-center gap-1.5">
+                                <CheckCircle2 className="w-5 h-5 text-[#059669]" />
+                                Benar sekali, {displayName}! Hebat! 🎉
+                              </span>
+                              <span className="px-2 py-0.5 rounded-full bg-white text-[#047857] text-[11px] font-extrabold">
+                                +{getSceneXpReward(currentScene)} XP
+                              </span>
+                            </div>
+                            <p className="text-xs sm:text-sm font-bold leading-snug">
+                              {currentScene.interaction.feedbackCorrect}
+                            </p>
                           </>
                         ) : (
                           <>
-                            <Volume2 className="w-3.5 h-3.5" />
-                            Dengarkan Bubu 🔊
+                            <p className="font-display font-bold text-sm sm:text-base">
+                              Hampir tepat, {displayName}! Yuk coba lagi ya 😊
+                            </p>
+                            <p className="text-xs sm:text-sm font-semibold">
+                              {currentScene.interaction.feedbackIncorrect}
+                            </p>
+                            {currentScene.interaction.hint && (
+                              <div className="flex items-start gap-2 p-2 rounded-xl bg-white/85 border border-[#FECDD3] text-[#881337] text-xs font-bold">
+                                <Lightbulb className="w-3.5 h-3.5 shrink-0 text-[#F59E0B] mt-0.5" />
+                                <span>
+                                  <strong>Petunjuk Bubu:</strong> {currentScene.interaction.hint}
+                                </span>
+                              </div>
+                            )}
                           </>
                         )}
-                      </button>
-
-                      <button
-                        type="button"
-                        onClick={() => setAutoRead((prev) => !prev)}
-                        className={`px-2.5 py-1 rounded-xl border-2 text-[11px] font-extrabold cursor-pointer transition-colors touch-manipulation ${
-                          autoRead
-                            ? 'bg-[#D1FAE5] border-[#34D399] text-[#064E3B]'
-                            : 'bg-white border-[#EDE9FE] text-[#6B21A8]/70 hover:bg-[#FAF5FF]'
-                        }`}
-                        title="Bacakan otomatis setiap berpindah halaman"
-                      >
-                        Auto-Read: {autoRead ? 'ON' : 'OFF'}
-                      </button>
-                    </div>
-                  )}
+                      </motion.div>
+                    )}
+                  </AnimatePresence>
                 </div>
-
-                <p className="text-sm sm:text-base font-bold text-[#2E1065] leading-relaxed">
-                  “{activeDialogueText}”
-                </p>
               </div>
-            </div>
+            </StoryCard>
 
-            {/* Bottom Action Bar (Dora-Style Lock until Interaction Solved) */}
-            <div className="pt-2 flex flex-col items-center">
-              {isNextLocked ? (
-                <div className="inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-white/85 border-2 border-dashed border-[#C4B5FD] text-sm font-extrabold text-[#6D28D9]">
-                  <Lock className="w-4 h-4" />
-                  {displayName}, selesaikan tantangan di atas dulu untuk lanjut ya!
-                </div>
-              ) : (
+            {/* Bottom Dock: Bubu Dialogue + Next Action Button in 1 Compact Row */}
+            <div className="shrink-0 flex flex-col lg:flex-row lg:items-center gap-3">
+              {/* Bubu Mascot + Dialogue Bubble */}
+              <div className="flex-1 flex items-center gap-3 min-w-0">
                 <motion.div
-                  initial={{ opacity: 0, scale: 0.92 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  className="w-full sm:w-auto"
+                  key={`kiki-bounce-${kikiBounceKey}`}
+                  animate={
+                    kikiBounceKey > 0
+                      ? { y: [0, -14, 0, -8, 0], scale: [1, 1.08, 1] }
+                      : undefined
+                  }
+                  transition={{ duration: 0.55 }}
+                  className="shrink-0"
                 >
-                  <TactileButton
-                    size="xl"
-                    variant={isLastScene ? 'mint' : 'primary'}
-                    fullWidth
-                    onClick={handleNext}
-                    leftIcon={isLastScene ? <Award className="w-6 h-6" /> : undefined}
-                    rightIcon={<ArrowRight className="w-6 h-6" />}
-                  >
-                    {isLastScene
-                      ? 'Selesai & Ambil Sertifikat (+20 XP)'
-                      : 'Lanjut ➔'}
-                  </TactileButton>
+                  <KikiMascot
+                    expression={kikiExpression}
+                    size="sm"
+                    className="!w-14 !h-14 sm:!w-16 sm:!h-16"
+                  />
                 </motion.div>
-              )}
+
+                <div className="flex-1 min-w-0 bg-white rounded-2xl rounded-bl-sm border-2 border-[#DDD6FE] border-b-4 border-b-[#C4B5FD] px-4 py-2.5 shadow-pop-soft space-y-1.5">
+                  <div className="flex flex-wrap items-center justify-between gap-1.5">
+                    <span className="inline-block text-[11px] font-extrabold uppercase tracking-wider text-[#7C3AED]">
+                      Bubu si Pemandu
+                    </span>
+
+                    {speechAvailable && (
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        {lesson.subject === 'Bahasa Inggris' && (
+                          <>
+                            <button
+                              type="button"
+                              onClick={() =>
+                                setNarrationLang((prev) => (prev === 'en-US' ? 'id-ID' : 'en-US'))
+                              }
+                              className="px-2 py-0.5 rounded-lg bg-[#E0F2FE] border border-[#7DD3FC] text-[#0369A1] text-[11px] font-extrabold cursor-pointer touch-manipulation"
+                              title="Ganti bahasa suara Bubu (EN / ID)"
+                            >
+                              {narrationLang === 'en-US' ? '🇬🇧 EN' : '🇮🇩 ID'}
+                            </button>
+
+                            <div
+                              className="inline-flex items-center bg-[#FAF5FF] border border-[#DDD6FE] rounded-lg p-0.5"
+                              title="Atur kecepatan suara Bahasa Inggris"
+                            >
+                              {(
+                                [
+                                  { id: 'slow', label: '🐢 Pelan' },
+                                  { id: 'normal', label: 'Normal' },
+                                  { id: 'fast', label: '⚡ Cepat' },
+                                ] as const
+                              ).map((opt) => (
+                                <button
+                                  key={opt.id}
+                                  type="button"
+                                  onClick={() => handleChangeSpeechSpeed(opt.id)}
+                                  className={`px-1.5 py-0.5 rounded-md text-[10px] sm:text-[11px] font-extrabold cursor-pointer transition-colors touch-manipulation ${
+                                    speechSpeed === opt.id
+                                      ? 'bg-[#7C3AED] text-white'
+                                      : 'text-[#6D28D9]/80 hover:bg-[#EDE9FE]'
+                                  }`}
+                                >
+                                  {opt.label}
+                                </button>
+                              ))}
+                            </div>
+                          </>
+                        )}
+
+                        <button
+                          type="button"
+                          onClick={handleSpeakDialogue}
+                          className={`inline-flex items-center gap-1 px-2.5 py-0.5 rounded-lg border-2 text-[11px] font-extrabold cursor-pointer transition-colors touch-manipulation ${
+                            isSpeaking
+                              ? 'bg-[#FB7185] border-[#E11D48] text-white'
+                              : 'bg-[#F3E8FF] border-[#DDD6FE] text-[#6D28D9] hover:bg-[#EDE9FE]'
+                          }`}
+                        >
+                          {isSpeaking ? (
+                            <>
+                              <Square className="w-3 h-3 fill-current" />
+                              Hentikan
+                            </>
+                          ) : (
+                            <>
+                              <Volume2 className="w-3 h-3" />
+                              Dengarkan Bubu 🔊
+                            </>
+                          )}
+                        </button>
+
+                        <button
+                          type="button"
+                          onClick={() => setAutoRead((prev) => !prev)}
+                          className={`px-2 py-0.5 rounded-lg border text-[11px] font-extrabold cursor-pointer transition-colors touch-manipulation ${
+                            autoRead
+                              ? 'bg-[#D1FAE5] border-[#34D399] text-[#064E3B]'
+                              : 'bg-white border-[#EDE9FE] text-[#6B21A8]/70 hover:bg-[#FAF5FF]'
+                          }`}
+                          title="Bacakan otomatis setiap berpindah halaman"
+                        >
+                          Auto-Read: {autoRead ? 'ON' : 'OFF'}
+                        </button>
+                      </div>
+                    )}
+                  </div>
+
+                  <p className="text-xs sm:text-sm font-bold text-[#2E1065] leading-snug">
+                    “{activeDialogueText}”
+                  </p>
+                </div>
+              </div>
+
+              {/* Next / Lock Button Right Beside Dialogue */}
+              <div className="shrink-0 flex justify-center lg:justify-end">
+                {isNextLocked ? (
+                  <div className="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-white/90 border-2 border-dashed border-[#C4B5FD] text-xs sm:text-sm font-extrabold text-[#6D28D9]">
+                    <Lock className="w-4 h-4 shrink-0" />
+                    <span>Selesaikan tantangan dulu ya!</span>
+                  </div>
+                ) : (
+                  <motion.div
+                    initial={{ opacity: 0, scale: 0.94 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    className="w-full sm:w-auto"
+                  >
+                    <TactileButton
+                      size="lg"
+                      variant={isLastScene ? 'mint' : 'primary'}
+                      fullWidth
+                      onClick={handleNext}
+                      leftIcon={isLastScene ? <Award className="w-5 h-5" /> : undefined}
+                      rightIcon={<ArrowRight className="w-5 h-5" />}
+                    >
+                      {isLastScene ? 'Ambil Sertifikat (+20 XP)' : 'Lanjut'}
+                    </TactileButton>
+                  </motion.div>
+                )}
+              </div>
             </div>
           </motion.div>
         </AnimatePresence>
