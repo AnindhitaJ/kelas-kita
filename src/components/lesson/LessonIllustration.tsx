@@ -2647,5 +2647,280 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
           <text x="210" y="230" textAnchor="middle" fill="#34D399" fontSize="16.5" fontWeight="900">My Future Dreams &amp; Simple Future! 🌟</text>
         </svg>
       );
+
+    case 'sd5-tri-trap':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#EEF2FF" />
+          {/* Left: Triangle Area */}
+          <rect x="24" y="50" width="180" height="148" rx="20" fill="#FFFFFF" stroke="#4F46E5" strokeWidth="3.5" />
+          <polygon points="56,154 174,154 115,74" fill="#A5B4FC" stroke="#4338CA" strokeWidth="3.5" strokeLinejoin="round" />
+          <line x1="115" y1="74" x2="115" y2="154" stroke="#E11D48" strokeWidth="3" strokeDasharray="4 4" />
+          <text x="114" y="180" textAnchor="middle" fill="#312E81" fontSize="13" fontWeight="900">L = 1/2 × alas × tinggi</text>
+
+          {/* Right: Bar Chart */}
+          <rect x="216" y="50" width="180" height="148" rx="20" fill="#FFFFFF" stroke="#10B981" strokeWidth="3.5" />
+          <rect x="244" y="114" width="24" height="50" rx="6" fill="#38BDF8" />
+          <rect x="280" y="84" width="24" height="80" rx="6" fill="#34D399" />
+          <rect x="316" y="100" width="24" height="64" rx="6" fill="#FACC15" />
+          <rect x="352" y="128" width="24" height="36" rx="6" fill="#FB7185" />
+          <line x1="234" y1="164" x2="384" y2="164" stroke="#334155" strokeWidth="3" />
+          <text x="306" y="184" textAnchor="middle" fill="#065F46" fontSize="12.5" fontWeight="900">Diagram Batang &amp; Sudut</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#312E81" fontSize="16.5" fontWeight="900">Luas Segitiga, Sudut &amp; Diagram Batang! 📐📊</text>
+        </svg>
+      );
+
+    case 'sd5-light-foodchain':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#ECFDF5" />
+          {/* Left: Light Prism Rainbow */}
+          <rect x="24" y="50" width="180" height="148" rx="20" fill="#1E1B4B" stroke="#7C3AED" strokeWidth="3.5" />
+          <line x1="36" y1="120" x2="96" y2="120" stroke="#FFFFFF" strokeWidth="5" />
+          <polygon points="96,86 142,150 76,150" fill="#E0F2FE" fillOpacity="0.35" stroke="#38BDF8" strokeWidth="3" />
+          <line x1="126" y1="114" x2="188" y2="96" stroke="#FB7185" strokeWidth="4" />
+          <line x1="130" y1="122" x2="188" y2="122" stroke="#FACC15" strokeWidth="4" />
+          <line x1="134" y1="130" x2="188" y2="148" stroke="#38BDF8" strokeWidth="4" />
+          <text x="114" y="182" textAnchor="middle" fill="#FEF08A" fontSize="12.5" fontWeight="900">Cahaya &amp; Bunyi</text>
+
+          {/* Right: Food Chain */}
+          <rect x="216" y="50" width="180" height="148" rx="20" fill="#FFFFFF" stroke="#10B981" strokeWidth="3.5" />
+          <text x="306" y="106" textAnchor="middle" fontSize="26">🌾 → 🐭 → 🐍</text>
+          <text x="306" y="144" textAnchor="middle" fontSize="24">→ 🦅 → 🍄</text>
+          <text x="306" y="180" textAnchor="middle" fill="#065F46" fontSize="12.5" fontWeight="900">Rantai Makanan</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#065F46" fontSize="16.5" fontWeight="900">Sifat Cahaya, Bunyi &amp; Ekosistem! 🌈🌾</text>
+        </svg>
+      );
+
+    case 'sd5-organs-map':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FFF1F2" />
+          {/* Left: Lungs & Breathing */}
+          <rect x="24" y="50" width="180" height="148" rx="20" fill="#FFFFFF" stroke="#FB7185" strokeWidth="3.5" />
+          <rect x="108" y="68" width="12" height="34" rx="5" fill="#94A3B8" />
+          <ellipse cx="86" cy="126" rx="24" ry="34" fill="#FDA4AF" stroke="#E11D48" strokeWidth="3.5" />
+          <ellipse cx="142" cy="126" rx="24" ry="34" fill="#FDA4AF" stroke="#E11D48" strokeWidth="3.5" />
+          <text x="114" y="182" textAnchor="middle" fill="#9F1239" fontSize="12.5" fontWeight="900">Paru-Paru &amp; Pencernaan</text>
+
+          {/* Right: Indonesia Archipelago Badge */}
+          <rect x="216" y="50" width="180" height="148" rx="20" fill="#E0F2FE" stroke="#0284C7" strokeWidth="3.5" />
+          <text x="306" y="108" textAnchor="middle" fontSize="34">🗺️ 🇮🇩</text>
+          <text x="306" y="146" textAnchor="middle" fill="#0369A1" fontSize="13.5" fontWeight="900">Maritim &amp; Agraris</text>
+          <text x="306" y="174" textAnchor="middle" fill="#0C4A6E" fontSize="11.5" fontWeight="800">Peta &amp; Legenda</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#9F1239" fontSize="16.5" fontWeight="900">Organ Tubuh Manusia &amp; Peta Indonesia! 🫁🗺️</text>
+        </svg>
+      );
+
+    case 'sd5-majas-nonfiksi':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FAF5FF" />
+          <rect x="24" y="52" width="180" height="146" rx="20" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="3.5" />
+          <text x="114" y="88" textAnchor="middle" fill="#5B21B6" fontSize="14.5" fontWeight="900">Sinonim = Sama</text>
+          <text x="114" y="114" textAnchor="middle" fill="#6D28D9" fontSize="12.5" fontWeight="800">Pintar = Cerdas</text>
+          <line x1="48" y1="130" x2="180" y2="130" stroke="#DDD6FE" strokeWidth="2.5" />
+          <text x="114" y="156" textAnchor="middle" fill="#BE123C" fontSize="14.5" fontWeight="900">Antonim = Lawan</text>
+          <text x="114" y="180" textAnchor="middle" fill="#9F1239" fontSize="12.5" fontWeight="800">Rajin × Malas</text>
+
+          <rect x="216" y="52" width="180" height="146" rx="20" fill="#FEF9C3" stroke="#CA8A04" strokeWidth="3.5" />
+          <text x="306" y="96" textAnchor="middle" fontSize="30">✨ 📚</text>
+          <text x="306" y="136" textAnchor="middle" fill="#854D0E" fontSize="14" fontWeight="900">Metafora &amp; Hiperbola</text>
+          <text x="306" y="164" textAnchor="middle" fill="#713F12" fontSize="12" fontWeight="800">+ Fiksi vs Nonfiksi</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#5B21B6" fontSize="16.5" fontWeight="900">Sinonim, Majas &amp; Buku Nonfiksi! 📖✨</text>
+        </svg>
+      );
+
+    case 'sd5-email-speech':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#E0F2FE" />
+          {/* Left: Email Envelope */}
+          <rect x="24" y="54" width="180" height="142" rx="20" fill="#FFFFFF" stroke="#0284C7" strokeWidth="3.5" />
+          <rect x="58" y="78" width="112" height="72" rx="10" fill="#BAE6FD" stroke="#0284C7" strokeWidth="3" />
+          <path d="M58 84 L114 122 L170 84" stroke="#0369A1" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" />
+          <text x="114" y="176" textAnchor="middle" fill="#0369A1" fontSize="13.5" fontWeight="900">Surel (Email) &amp; Akronim</text>
+
+          {/* Right: Speech Mic */}
+          <rect x="216" y="54" width="180" height="142" rx="20" fill="#FFF1F2" stroke="#FB7185" strokeWidth="3.5" />
+          <text x="306" y="114" textAnchor="middle" fontSize="38">🎤</text>
+          <text x="306" y="152" textAnchor="middle" fill="#9F1239" fontSize="14" fontWeight="900">Pidato Persuasi</text>
+          <text x="306" y="174" textAnchor="middle" fill="#BE123C" fontSize="11.5" fontWeight="800">Pembuka · Isi · Penutup</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#0C4A6E" fontSize="16.5" fontWeight="900">Singkatan, Surel &amp; Pidato Hebat! 📧🎤</text>
+        </svg>
+      );
+
+    case 'sd5-taste-price':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FEF3C7" />
+          <rect x="24" y="52" width="180" height="146" rx="20" fill="#FFFFFF" stroke="#F59E0B" strokeWidth="3.5" />
+          <text x="114" y="96" textAnchor="middle" fontSize="34">🍜 🍋</text>
+          <text x="114" y="138" textAnchor="middle" fill="#92400E" fontSize="13.5" fontWeight="900">Sweet · Sour · Salty</text>
+          <text x="114" y="164" textAnchor="middle" fill="#B45309" fontSize="12.5" fontWeight="800">Spicy · Bitter</text>
+
+          <rect x="216" y="52" width="180" height="146" rx="20" fill="#D1FAE5" stroke="#059669" strokeWidth="3.5" />
+          <text x="306" y="96" textAnchor="middle" fontSize="30">🏷️ 💰</text>
+          <text x="306" y="136" textAnchor="middle" fill="#065F46" fontSize="14.5" fontWeight="900">How much is it?</text>
+          <text x="306" y="164" textAnchor="middle" fill="#047857" fontSize="12.5" fontWeight="800">A bowl of bakso!</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#78350F" fontSize="16.5" fontWeight="900">Tastes, Quantifiers &amp; Prices! 🍜💰</text>
+        </svg>
+      );
+
+    case 'sd5-health-compare':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#D1FAE5" />
+          <rect x="24" y="52" width="180" height="146" rx="20" fill="#FFFFFF" stroke="#10B981" strokeWidth="3.5" />
+          <text x="114" y="102" textAnchor="middle" fontSize="34">🩺 🤒</text>
+          <text x="114" y="142" textAnchor="middle" fill="#065F46" fontSize="13.5" fontWeight="900">Body &amp; Health</text>
+          <text x="114" y="166" textAnchor="middle" fill="#047857" fontSize="12" fontWeight="800">Headache · Toothache</text>
+
+          <rect x="216" y="52" width="180" height="146" rx="20" fill="#F3E8FF" stroke="#7C3AED" strokeWidth="3.5" />
+          <text x="306" y="102" textAnchor="middle" fontSize="34">🦒 &gt; 🐇</text>
+          <text x="306" y="142" textAnchor="middle" fill="#5B21B6" fontSize="13.5" fontWeight="900">Taller · Bigger</text>
+          <text x="306" y="166" textAnchor="middle" fill="#6D28D9" fontSize="12" fontWeight="800">Fastest · Tallest!</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#065F46" fontSize="16.5" fontWeight="900">Health &amp; Comparative Adjectives! 🩺🦒</text>
+        </svg>
+      );
+
+    case 'sd6-ratio-fraction':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FEF9C3" />
+          <rect x="24" y="52" width="180" height="146" rx="20" fill="#FFFFFF" stroke="#CA8A04" strokeWidth="3.5" />
+          <text x="114" y="96" textAnchor="middle" fontSize="26">🍎 🍎 : 🍊 🍊 🍊</text>
+          <text x="114" y="142" textAnchor="middle" fill="#713F12" fontSize="26" fontWeight="900">2 : 3</text>
+          <text x="114" y="176" textAnchor="middle" fill="#854D0E" fontSize="12.5" fontWeight="800">Rasio &amp; Proporsi</text>
+
+          <rect x="216" y="52" width="180" height="146" rx="20" fill="#F3E8FF" stroke="#7C3AED" strokeWidth="3.5" />
+          <text x="306" y="106" textAnchor="middle" fill="#5B21B6" fontSize="22" fontWeight="900">2/3 × 3/4</text>
+          <text x="306" y="144" textAnchor="middle" fill="#059669" fontSize="22" fontWeight="900">= 6/12 = 1/2</text>
+          <text x="306" y="176" textAnchor="middle" fill="#6D28D9" fontSize="12.5" fontWeight="800">Kali &amp; Bagi Pecahan</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#713F12" fontSize="16.5" fontWeight="900">Rasio, Proporsi &amp; Pecahan Kelas 6! ⚖️🍕</text>
+        </svg>
+      );
+
+    case 'sd6-volume-prob':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#E0F2FE" />
+          {/* Left: Cuboid Volume */}
+          <rect x="24" y="50" width="180" height="148" rx="20" fill="#FFFFFF" stroke="#0284C7" strokeWidth="3.5" />
+          <rect x="60" y="88" width="84" height="58" rx="6" fill="#38BDF8" stroke="#0369A1" strokeWidth="3" />
+          <polygon points="60,88 86,68 170,68 144,88" fill="#7DD3FC" stroke="#0369A1" strokeWidth="3" strokeLinejoin="round" />
+          <polygon points="144,88 170,68 170,126 144,146" fill="#0EA5E9" stroke="#0369A1" strokeWidth="3" strokeLinejoin="round" />
+          <text x="114" y="178" textAnchor="middle" fill="#0369A1" fontSize="13" fontWeight="900">V = p × l × t</text>
+
+          {/* Right: Dice Probability */}
+          <rect x="216" y="50" width="180" height="148" rx="20" fill="#FAF5FF" stroke="#7C3AED" strokeWidth="3.5" />
+          <rect x="276" y="74" width="60" height="60" rx="14" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="4" />
+          <circle cx="294" cy="92" r="5" fill="#7C3AED" />
+          <circle cx="318" cy="92" r="5" fill="#7C3AED" />
+          <circle cx="306" cy="104" r="5" fill="#FB7185" />
+          <circle cx="294" cy="116" r="5" fill="#7C3AED" />
+          <circle cx="318" cy="116" r="5" fill="#7C3AED" />
+          <text x="306" y="176" textAnchor="middle" fill="#5B21B6" fontSize="13" fontWeight="900">Peluang &amp; Skala</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#0C4A6E" fontSize="16.5" fontWeight="900">Volume Kubus-Balok &amp; Peluang! 📦🎲</text>
+        </svg>
+      );
+
+    case 'sd6-renewable-proklamasi':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#ECFDF5" />
+          {/* Left: Solar & Wind */}
+          <rect x="24" y="50" width="180" height="148" rx="20" fill="#FFFFFF" stroke="#10B981" strokeWidth="3.5" />
+          <text x="114" y="106" textAnchor="middle" fontSize="34">☀️ 🌬️</text>
+          <text x="114" y="144" textAnchor="middle" fill="#065F46" fontSize="13.5" fontWeight="900">Energi Terbarukan</text>
+          <text x="114" y="170" textAnchor="middle" fill="#047857" fontSize="11.5" fontWeight="800">Panel Surya &amp; PLTA</text>
+
+          {/* Right: 17 Agustus 1945 */}
+          <rect x="216" y="50" width="180" height="148" rx="20" fill="#FFF1F2" stroke="#E11D48" strokeWidth="3.5" />
+          <rect x="256" y="72" width="100" height="32" rx="4" fill="#EF4444" />
+          <rect x="256" y="104" width="100" height="32" rx="4" fill="#FFFFFF" stroke="#CBD5E1" strokeWidth="2" />
+          <text x="306" y="164" textAnchor="middle" fill="#9F1239" fontSize="13.5" fontWeight="900">17 Agustus 1945</text>
+          <text x="306" y="184" textAnchor="middle" fill="#BE123C" fontSize="11.5" fontWeight="800">Proklamasi RI</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#065F46" fontSize="16" fontWeight="900">Energi Terbarukan &amp; Proklamasi RI! 🌱🇮🇩</text>
+        </svg>
+      );
+
+    case 'sd6-form-interview':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#E0F2FE" />
+          <rect x="24" y="52" width="180" height="146" rx="20" fill="#FFFFFF" stroke="#0284C7" strokeWidth="3.5" />
+          <text x="114" y="82" textAnchor="middle" fill="#0369A1" fontSize="14" fontWeight="900">📝 FORMULIR</text>
+          <rect x="44" y="96" width="140" height="16" rx="6" fill="#E0F2FE" />
+          <rect x="44" y="122" width="140" height="16" rx="6" fill="#E0F2FE" />
+          <rect x="44" y="148" width="100" height="16" rx="6" fill="#BAE6FD" />
+          <text x="114" y="184" textAnchor="middle" fill="#0C4A6E" fontSize="11.5" fontWeight="800">Nama · Alamat · TTD</text>
+
+          <rect x="216" y="52" width="180" height="146" rx="20" fill="#FEF9C3" stroke="#CA8A04" strokeWidth="3.5" />
+          <text x="306" y="106" textAnchor="middle" fontSize="34">🎙️ 📋</text>
+          <text x="306" y="144" textAnchor="middle" fill="#854D0E" fontSize="14" fontWeight="900">Wawancara</text>
+          <text x="306" y="170" textAnchor="middle" fill="#713F12" fontSize="11.5" fontWeight="800">&amp; Teks Eksplanasi</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#0369A1" fontSize="16.5" fontWeight="900">Formulir, Eksplanasi &amp; Wawancara! 📝🎙️</text>
+        </svg>
+      );
+
+    case 'sd6-proverb-review':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FAF5FF" />
+          <rect x="24" y="52" width="180" height="146" rx="20" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="3.5" />
+          <text x="114" y="96" textAnchor="middle" fontSize="32">💬 ⚖️</text>
+          <text x="114" y="136" textAnchor="middle" fill="#5B21B6" fontSize="14" fontWeight="900">Argumentasi</text>
+          <text x="114" y="164" textAnchor="middle" fill="#6D28D9" fontSize="11.5" fontWeight="800">Opini + Alasan + Bukti</text>
+
+          <rect x="216" y="52" width="180" height="146" rx="20" fill="#FFF1F2" stroke="#FB7185" strokeWidth="3.5" />
+          <text x="306" y="96" textAnchor="middle" fontSize="32">📖 ⭐</text>
+          <text x="306" y="136" textAnchor="middle" fill="#9F1239" fontSize="14" fontWeight="900">Peribahasa &amp; Resensi</text>
+          <text x="306" y="164" textAnchor="middle" fill="#BE123C" fontSize="11.5" fontWeight="800">Ulasan Buku Cerdas</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#5B21B6" fontSize="16.5" fontWeight="900">Argumentasi, Peribahasa &amp; Resensi! 📖⭐</text>
+        </svg>
+      );
+
+    case 'sd6-past-tense':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#EEF2FF" />
+          <rect x="30" y="52" width="360" height="144" rx="22" fill="#FFFFFF" stroke="#4F46E5" strokeWidth="4" />
+          <text x="210" y="88" textAnchor="middle" fill="#312E81" fontSize="18" fontWeight="900">⏪ Yesterday · Last Week (Verb-2)</text>
+          <rect x="52" y="108" width="146" height="66" rx="14" fill="#E0F2FE" stroke="#0284C7" strokeWidth="2.5" />
+          <text x="125" y="136" textAnchor="middle" fill="#0369A1" fontSize="14" fontWeight="900">Regular (+ed)</text>
+          <text x="125" y="158" textAnchor="middle" fill="#0C4A6E" fontSize="12.5" fontWeight="800">play → played</text>
+
+          <rect x="222" y="108" width="146" height="66" rx="14" fill="#FEF9C3" stroke="#CA8A04" strokeWidth="2.5" />
+          <text x="295" y="136" textAnchor="middle" fill="#854D0E" fontSize="14" fontWeight="900">Irregular</text>
+          <text x="295" y="158" textAnchor="middle" fill="#713F12" fontSize="12.5" fontWeight="800">go → went · eat → ate</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#312E81" fontSize="16.5" fontWeight="900">Simple Past Tense (What Did You Do?) ⏪</text>
+        </svg>
+      );
+
+    case 'sd6-future-dreams':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#1E1B4B" />
+          <text x="210" y="96" textAnchor="middle" fontSize="38">🚀 👩‍⚕️ 👨‍🏫</text>
+          <rect x="44" y="118" width="332" height="72" rx="18" fill="#312E81" stroke="#FACC15" strokeWidth="3.5" />
+          <text x="210" y="150" textAnchor="middle" fill="#FACC15" fontSize="18" fontWeight="900">I WILL + Verb-1 (Tomorrow / Future)</text>
+          <text x="210" y="176" textAnchor="middle" fill="#E0E7FF" fontSize="13.5" fontWeight="800">I want to be a doctor / astronaut!</text>
+          <text x="210" y="230" textAnchor="middle" fill="#34D399" fontSize="16.5" fontWeight="900">My Future Dreams &amp; Simple Future! 🌟</text>
+        </svg>
+      );
   }
 };
