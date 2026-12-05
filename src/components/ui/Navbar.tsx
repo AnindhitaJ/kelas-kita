@@ -36,18 +36,18 @@ export const Navbar: React.FC = () => {
             <>
               <Link
                 to="/katalog"
-                className={`hidden md:inline-flex items-center gap-1.5 px-4 py-2 rounded-xl font-bold text-sm transition-colors ${
+                className={`hidden md:inline-flex items-center justify-center gap-1.5 h-11 px-4 rounded-xl border-2 font-bold text-sm transition-colors ${
                   location.pathname.startsWith('/katalog')
-                    ? 'bg-[#F3E8FF] text-[#7C3AED]'
-                    : 'text-[#2E1065]/75 hover:bg-[#FAF5FF]'
+                    ? 'bg-[#F3E8FF] border-[#DDD6FE] text-[#7C3AED]'
+                    : 'bg-transparent border-transparent text-[#2E1065]/75 hover:bg-[#FAF5FF] hover:border-[#EDE9FE]'
                 }`}
               >
-                <BookOpen className="w-4 h-4" />
+                <BookOpen className="w-4 h-4 shrink-0" />
                 Katalog Materi
               </Link>
 
               <div
-                className={`flex items-center gap-2 px-3 py-1.5 rounded-2xl border-2 ${
+                className={`h-11 flex items-center gap-2 px-3.5 rounded-xl border-2 ${
                   userRole === 'teacher'
                     ? 'bg-[#F3E8FF] border-[#DDD6FE] text-[#6D28D9]'
                     : 'bg-[#E0F2FE] border-[#BAE6FD] text-[#0369A1]'
@@ -58,8 +58,8 @@ export const Navbar: React.FC = () => {
                 ) : (
                   <User className="w-4 h-4 shrink-0" />
                 )}
-                <div className="text-xs sm:text-sm leading-tight">
-                  <span className="font-extrabold block max-w-[110px] sm:max-w-[160px] truncate">
+                <div className="flex flex-col justify-center leading-none gap-0.5">
+                  <span className="font-extrabold text-xs sm:text-sm max-w-[110px] sm:max-w-[160px] truncate">
                     {userName}
                   </span>
                   <span className="text-[10px] font-bold uppercase tracking-wider opacity-80">
@@ -72,9 +72,9 @@ export const Navbar: React.FC = () => {
                 type="button"
                 onClick={() => navigate('/identitas')}
                 title="Ganti Nama atau Peran"
-                className="p-2 sm:px-3 sm:py-2 rounded-xl bg-[#FAF5FF] hover:bg-[#F3E8FF] text-[#7C3AED] border-2 border-[#EDE9FE] font-bold text-xs flex items-center gap-1.5 cursor-pointer transition-colors"
+                className="h-11 px-3 sm:px-3.5 rounded-xl bg-[#FAF5FF] hover:bg-[#F3E8FF] text-[#7C3AED] border-2 border-[#EDE9FE] font-bold text-xs sm:text-sm inline-flex items-center justify-center gap-1.5 cursor-pointer transition-colors"
               >
-                <RefreshCw className="w-4 h-4" />
+                <RefreshCw className="w-4 h-4 shrink-0" />
                 <span className="hidden sm:inline">Ganti</span>
               </button>
             </>

@@ -893,7 +893,7 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
           ].map((node, idx) => (
             <g key={node.label}>
               <circle cx={node.x} cy="130" r="30" fill={node.bg} stroke="#FFFFFF" strokeWidth="4" />
-              <text x={node.x} y="139" textAnchor="middle" fontSize="24">{node.emoji}</text>
+              <text x={node.x} y="139" textAnchor="middle" fontSize="24" fill="#1E293B">{node.emoji}</text>
               <text x={node.x} y="182" textAnchor="middle" fill="#064E3B" fontSize="13" fontWeight="900">{node.label}</text>
               {idx < 4 && (
                 <path d={`M${node.x + 32} 130 H${node.x + 46}`} stroke="#047857" strokeWidth="4" strokeLinecap="round" />
@@ -1311,7 +1311,7 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
           <rect width="420" height="260" rx="28" fill="#FEF9C3" />
           {/* Left: Old Price */}
           <rect x="28" y="54" width="146" height="148" rx="22" fill="#FFFFFF" stroke="#CA8A04" strokeWidth="4" />
-          <text x="101" y="96" textAnchor="middle" fontSize="34">🍜</text>
+          <text x="101" y="96" textAnchor="middle" fontSize="34" fill="#1E293B">🍜</text>
           <text x="101" y="136" textAnchor="middle" fill="#713F12" fontSize="15" fontWeight="900">Dulu (1998)</text>
           <text x="101" y="170" textAnchor="middle" fill="#059669" fontSize="22" fontWeight="900">Rp1.000</text>
           {/* Rising Arrow */}
@@ -1319,7 +1319,7 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
           <text x="210" y="114" textAnchor="middle" fill="#BE123C" fontSize="13" fontWeight="900">INFLASI</text>
           {/* Right: Now Price */}
           <rect x="246" y="54" width="146" height="148" rx="22" fill="#FFE4E6" stroke="#FB7185" strokeWidth="4" />
-          <text x="319" y="96" textAnchor="middle" fontSize="34">🍜</text>
+          <text x="319" y="96" textAnchor="middle" fontSize="34" fill="#1E293B">🍜</text>
           <text x="319" y="136" textAnchor="middle" fill="#9F1239" fontSize="15" fontWeight="900">Sekarang</text>
           <text x="319" y="170" textAnchor="middle" fill="#BE123C" fontSize="22" fontWeight="900">Rp15.000</text>
           <text x="210" y="234" textAnchor="middle" fill="#713F12" fontSize="15" fontWeight="900">Harga Umum Naik Terus-Menerus = Inflasi</text>
@@ -1354,13 +1354,13 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
         <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
           <rect width="420" height="260" rx="28" fill="#FAF5FF" />
           <rect x="24" y="34" width="176" height="192" rx="22" fill="#EEF2FF" stroke="#4F46E5" strokeWidth="4" />
-          <text x="112" y="72" textAnchor="middle" fontSize="30">🏦</text>
+          <text x="112" y="72" textAnchor="middle" fontSize="30" fill="#1E293B">🏦</text>
           <text x="112" y="106" textAnchor="middle" fill="#312E81" fontSize="16" fontWeight="900">MONETER</text>
           <text x="112" y="128" textAnchor="middle" fill="#4338CA" fontSize="12" fontWeight="800">Bank Indonesia (BI)</text>
           <text x="112" y="164" textAnchor="middle" fill="#1E1B4B" fontSize="12" fontWeight="700">BI Rate · GWM · OPT</text>
 
           <rect x="220" y="34" width="176" height="192" rx="22" fill="#FFE4E6" stroke="#FB7185" strokeWidth="4" />
-          <text x="308" y="72" textAnchor="middle" fontSize="30">🏛️</text>
+          <text x="308" y="72" textAnchor="middle" fontSize="30" fill="#1E293B">🏛️</text>
           <text x="308" y="106" textAnchor="middle" fill="#9F1239" fontSize="16" fontWeight="900">FISKAL</text>
           <text x="308" y="128" textAnchor="middle" fill="#BE123C" fontSize="12" fontWeight="800">Pemerintah (APBN)</text>
           <text x="308" y="164" textAnchor="middle" fill="#881337" fontSize="12" fontWeight="700">Pajak · Belanja Negara</text>
@@ -1393,14 +1393,14 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
           {/* Left: Permutation */}
           <rect x="24" y="34" width="176" height="192" rx="22" fill="#F3E8FF" stroke="#7C3AED" strokeWidth="4" />
           <text x="112" y="68" textAnchor="middle" fill="#5B21B6" fontSize="16" fontWeight="900">PERMUTASI P(n,r)</text>
-          <text x="112" y="114" textAnchor="middle" fontSize="34">🏆</text>
+          <text x="112" y="114" textAnchor="middle" fontSize="34" fill="#1E293B">🏆</text>
           <text x="112" y="152" textAnchor="middle" fill="#2E1065" fontSize="13" fontWeight="900">URUTAN PENTING!</text>
           <text x="112" y="176" textAnchor="middle" fill="#6D28D9" fontSize="12" fontWeight="800">Juara 1–2–3 · Jabatan</text>
           <text x="112" y="198" textAnchor="middle" fill="#5B21B6" fontSize="13" fontWeight="900">AB ≠ BA</text>
           {/* Right: Combination */}
           <rect x="220" y="34" width="176" height="192" rx="22" fill="#D1FAE5" stroke="#10B981" strokeWidth="4" />
           <text x="308" y="68" textAnchor="middle" fill="#064E3B" fontSize="16" fontWeight="900">KOMBINASI C(n,r)</text>
-          <text x="308" y="114" textAnchor="middle" fontSize="34">🤝</text>
+          <text x="308" y="114" textAnchor="middle" fontSize="34" fill="#1E293B">🤝</text>
           <text x="308" y="152" textAnchor="middle" fill="#064E3B" fontSize="13" fontWeight="900">URUTAN BEBAS!</text>
           <text x="308" y="176" textAnchor="middle" fill="#047857" fontSize="12" fontWeight="800">Tim · Jabat Tangan</text>
           <text x="308" y="198" textAnchor="middle" fill="#064E3B" fontSize="13" fontWeight="900">AB = BA</text>
@@ -1938,8 +1938,8 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
             <g key={x}>
               <rect x={x} y="56" width="116" height="114" rx="20" fill="#FFFFFF" stroke="#10B981" strokeWidth="3.5" />
               <text x={x + 58} y="84" textAnchor="middle" fill="#065F46" fontSize="13" fontWeight="900">Kotak {idx + 1}</text>
-              <text x={x + 58} y="122" textAnchor="middle" fontSize="22">⭐ ⭐</text>
-              <text x={x + 58} y="152" textAnchor="middle" fontSize="22">⭐ ⭐</text>
+              <text x={x + 58} y="122" textAnchor="middle" fontSize="22" fill="#1E293B">⭐ ⭐</text>
+              <text x={x + 58} y="152" textAnchor="middle" fontSize="22" fill="#1E293B">⭐ ⭐</text>
             </g>
           ))}
           <rect x="44" y="190" width="332" height="46" rx="16" fill="#059669" />
@@ -2012,7 +2012,7 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
           ].map((f) => (
             <g key={f.label}>
               <circle cx={f.cx} cy="116" r="36" fill={f.bg} stroke={f.stroke} strokeWidth="4" />
-              <text x={f.cx} y="128" textAnchor="middle" fontSize="34">{f.emoji}</text>
+              <text x={f.cx} y="128" textAnchor="middle" fontSize="34" fill="#1E293B">{f.emoji}</text>
               <text x={f.cx} y="176" textAnchor="middle" fill="#2E1065" fontSize="14.5" fontWeight="900">{f.label}</text>
             </g>
           ))}
@@ -2026,12 +2026,12 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
           <rect width="420" height="260" rx="28" fill="#D1FAE5" />
           {/* Organic & Inorganic Bins */}
           <rect x="44" y="76" width="144" height="122" rx="20" fill="#34D399" stroke="#047857" strokeWidth="4" />
-          <text x="116" y="122" textAnchor="middle" fontSize="34">🍌🍃</text>
+          <text x="116" y="122" textAnchor="middle" fontSize="34" fill="#1E293B">🍌🍃</text>
           <text x="116" y="156" textAnchor="middle" fill="#FFFFFF" fontSize="16" fontWeight="900">ORGANIK</text>
           <text x="116" y="176" textAnchor="middle" fill="#ECFDF5" fontSize="12" fontWeight="800">Daun &amp; Sisa Buah</text>
 
           <rect x="232" y="76" width="144" height="122" rx="20" fill="#FACC15" stroke="#CA8A04" strokeWidth="4" />
-          <text x="304" y="122" textAnchor="middle" fontSize="34">🧴🥫</text>
+          <text x="304" y="122" textAnchor="middle" fontSize="34" fill="#1E293B">🧴🥫</text>
           <text x="304" y="156" textAnchor="middle" fill="#713F12" fontSize="16" fontWeight="900">ANORGANIK</text>
           <text x="304" y="176" textAnchor="middle" fill="#854D0E" fontSize="12" fontWeight="800">Botol &amp; Kaleng</text>
 
@@ -2042,19 +2042,124 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
     case 'sd2-animals-home':
       return (
         <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          {/* Sky & Soft Ground */}
           <rect width="420" height="260" rx="28" fill="#E0F2FE" />
-          {/* Cute House */}
-          <polygon points="34,112 126,52 218,112" fill="#FB7185" stroke="#BE123C" strokeWidth="4" strokeLinejoin="round" />
-          <rect x="54" y="112" width="144" height="86" rx="10" fill="#FFFFFF" stroke="#0284C7" strokeWidth="4" />
-          <rect x="108" y="146" width="36" height="52" rx="6" fill="#FACC15" stroke="#CA8A04" strokeWidth="3" />
-          <rect x="68" y="128" width="28" height="24" rx="5" fill="#BAE6FD" stroke="#0284C7" strokeWidth="2.5" />
-          <rect x="156" y="128" width="28" height="24" rx="5" fill="#BAE6FD" stroke="#0284C7" strokeWidth="2.5" />
-          {/* Animals Card */}
-          <rect x="236" y="64" width="156" height="134" rx="20" fill="#FEF9C3" stroke="#CA8A04" strokeWidth="3.5" />
-          <text x="314" y="106" textAnchor="middle" fontSize="28">🐱 🐶</text>
-          <text x="314" y="144" textAnchor="middle" fontSize="28">🐇 🐦</text>
-          <text x="314" y="180" textAnchor="middle" fill="#713F12" fontSize="13.5" fontWeight="900">In · On · Under</text>
-          <text x="210" y="232" textAnchor="middle" fill="#0369A1" fontSize="17" fontWeight="900">Animals &amp; Rooms at Home! 🏠🐾</text>
+          <path d="M 0 196 Q 110 176 215 192 T 420 186 L 420 260 L 0 260 Z" fill="#DCFCE7" />
+          <path d="M 0 212 Q 140 198 280 210 T 420 204 L 420 260 L 0 260 Z" fill="#BBF7D0" opacity="0.65" />
+
+          {/* Sun & Fluffy Cloud */}
+          <circle cx="52" cy="48" r="18" fill="#FDE047" stroke="#F59E0B" strokeWidth="3" />
+          <g fill="#FFFFFF" opacity="0.92">
+            <circle cx="152" cy="44" r="12" />
+            <circle cx="168" cy="40" r="15" />
+            <circle cx="184" cy="46" r="11" />
+            <rect x="150" y="44" width="36" height="12" rx="6" />
+          </g>
+
+          {/* Cozy Storybook House */}
+          <g>
+            {/* Chimney + puffs */}
+            <rect x="156" y="56" width="22" height="36" rx="4" fill="#FB923C" stroke="#C2410C" strokeWidth="3" />
+            <circle cx="168" cy="45" r="5" fill="#FFFFFF" opacity="0.85" />
+            <circle cx="177" cy="36" r="7" fill="#FFFFFF" opacity="0.7" />
+            {/* House Body */}
+            <rect x="46" y="108" width="144" height="90" rx="12" fill="#FFFBEB" stroke="#0284C7" strokeWidth="3.5" />
+            {/* Pitched Roof */}
+            <path d="M 32 114 L 118 52 L 204 114 Z" fill="#FB7185" stroke="#BE123C" strokeWidth="4" strokeLinejoin="round" />
+            <circle cx="118" cy="86" r="11" fill="#FEF08A" stroke="#BE123C" strokeWidth="3" />
+            {/* Arched Door */}
+            <path d="M 101 198 L 101 154 A 17 17 0 0 1 135 154 L 135 198 Z" fill="#FACC15" stroke="#B45309" strokeWidth="3" />
+            <circle cx="127" cy="172" r="3" fill="#B45309" />
+            {/* Left Window with Panes & Flower Box */}
+            <rect x="59" y="128" width="30" height="28" rx="6" fill="#BAE6FD" stroke="#0284C7" strokeWidth="2.8" />
+            <line x1="74" y1="128" x2="74" y2="156" stroke="#0284C7" strokeWidth="2" />
+            <line x1="59" y1="142" x2="89" y2="142" stroke="#0284C7" strokeWidth="2" />
+            <rect x="57" y="156" width="34" height="7" rx="3" fill="#FB923C" stroke="#C2410C" strokeWidth="1.8" />
+            {/* Right Window with Panes & Flower Box */}
+            <rect x="147" y="128" width="30" height="28" rx="6" fill="#BAE6FD" stroke="#0284C7" strokeWidth="2.8" />
+            <line x1="162" y1="128" x2="162" y2="156" stroke="#0284C7" strokeWidth="2" />
+            <line x1="147" y1="142" x2="177" y2="142" stroke="#0284C7" strokeWidth="2" />
+            <rect x="145" y="156" width="34" height="7" rx="3" fill="#FB923C" stroke="#C2410C" strokeWidth="1.8" />
+            {/* Cute Garden Bush */}
+            <circle cx="42" cy="194" r="12" fill="#4ADE80" stroke="#15803D" strokeWidth="2.5" />
+            <circle cx="195" cy="194" r="11" fill="#4ADE80" stroke="#15803D" strokeWidth="2.5" />
+          </g>
+
+          {/* Cute Vector Animals & Prepositions Card */}
+          <g>
+            <rect x="220" y="54" width="176" height="146" rx="22" fill="#FEF9C3" stroke="#EAB308" strokeWidth="3.5" />
+
+            {/* Purple Cushion/Box (for ON) */}
+            <rect x="236" y="132" width="66" height="24" rx="8" fill="#A78BFA" stroke="#6D28D9" strokeWidth="2.8" />
+            <line x1="238" y1="142" x2="300" y2="142" stroke="#DDD6FE" strokeWidth="2.5" />
+
+            {/* Cute Vector Orange Tabby Cat sitting ON the box */}
+            <g transform="translate(269, 108)">
+              {/* Tail */}
+              <path d="M 16 18 Q 28 12 24 -2" stroke="#EA580C" strokeWidth="5" strokeLinecap="round" fill="none" />
+              {/* Body */}
+              <ellipse cx="0" cy="14" rx="16" ry="13" fill="#FB923C" stroke="#C2410C" strokeWidth="2.5" />
+              {/* Ears */}
+              <polygon points="-14,-6 -18,-22 -4,-13" fill="#FB923C" stroke="#C2410C" strokeWidth="2.5" strokeLinejoin="round" />
+              <polygon points="14,-6 18,-22 4,-13" fill="#FB923C" stroke="#C2410C" strokeWidth="2.5" strokeLinejoin="round" />
+              <polygon points="-12,-8 -15,-17 -7,-12" fill="#FDA4AF" />
+              <polygon points="12,-8 15,-17 7,-12" fill="#FDA4AF" />
+              {/* Head */}
+              <circle cx="0" cy="-2" r="15" fill="#FDBA74" stroke="#C2410C" strokeWidth="2.5" />
+              {/* Forehead stripes */}
+              <line x1="0" y1="-15" x2="0" y2="-10" stroke="#C2410C" strokeWidth="2.2" strokeLinecap="round" />
+              <line x1="-5" y1="-14" x2="-4" y2="-10" stroke="#C2410C" strokeWidth="2" strokeLinecap="round" />
+              <line x1="5" y1="-14" x2="4" y2="-10" stroke="#C2410C" strokeWidth="2" strokeLinecap="round" />
+              {/* Eyes & Smile */}
+              <circle cx="-5.5" cy="-3" r="2.2" fill="#1E293B" />
+              <circle cx="5.5" cy="-3" r="2.2" fill="#1E293B" />
+              <polygon points="-2,1 2,1 0,3.5" fill="#F43F5E" />
+              <path d="M -4 5 Q 0 8 4 5" stroke="#9A3412" strokeWidth="1.8" strokeLinecap="round" fill="none" />
+              {/* Whiskers */}
+              <line x1="-18" y1="0" x2="-11" y2="1" stroke="#9A3412" strokeWidth="1.5" strokeLinecap="round" />
+              <line x1="11" y1="1" x2="18" y2="0" stroke="#9A3412" strokeWidth="1.5" strokeLinecap="round" />
+            </g>
+
+            {/* Cute Vector White Bunny */}
+            <g transform="translate(348, 124)">
+              {/* Long Ears */}
+              <ellipse cx="-6" cy="-22" rx="5.5" ry="15" transform="rotate(-10 -6 -22)" fill="#FFFFFF" stroke="#64748B" strokeWidth="2.3" />
+              <ellipse cx="6" cy="-22" rx="5.5" ry="15" transform="rotate(10 6 -22)" fill="#FFFFFF" stroke="#64748B" strokeWidth="2.3" />
+              <ellipse cx="-6" cy="-21" rx="2.6" ry="9" transform="rotate(-10 -6 -21)" fill="#FBCFE8" />
+              <ellipse cx="6" cy="-21" rx="2.6" ry="9" transform="rotate(10 6 -21)" fill="#FBCFE8" />
+              {/* Body & Head */}
+              <ellipse cx="0" cy="18" rx="14" ry="12" fill="#FFFFFF" stroke="#64748B" strokeWidth="2.3" />
+              <circle cx="0" cy="0" r="14" fill="#FFFFFF" stroke="#64748B" strokeWidth="2.3" />
+              {/* Face */}
+              <circle cx="-5" cy="-2" r="2" fill="#1E293B" />
+              <circle cx="5" cy="-2" r="2" fill="#1E293B" />
+              <circle cx="-8.5" cy="2" r="2.4" fill="#FDA4AF" opacity="0.8" />
+              <circle cx="8.5" cy="2" r="2.4" fill="#FDA4AF" opacity="0.8" />
+              <ellipse cx="0" cy="1.5" rx="2.2" ry="1.5" fill="#F43F5E" />
+              <path d="M -3 5 Q 0 7.5 3 5" stroke="#475569" strokeWidth="1.6" strokeLinecap="round" fill="none" />
+            </g>
+
+            {/* Little Sky-Blue Bird */}
+            <g transform="translate(362, 74)">
+              <ellipse cx="0" cy="4" rx="11" ry="8.5" fill="#38BDF8" stroke="#0284C7" strokeWidth="2.2" />
+              <path d="M -3 3 Q 3 -1 7 5 Q 2 9 -3 3 Z" fill="#7DD3FC" />
+              <polygon points="-10,2 -16,5 -10,7" fill="#FACC15" stroke="#CA8A04" strokeWidth="1.5" strokeLinejoin="round" />
+              <circle cx="-4.5" cy="2" r="1.7" fill="#0F172A" />
+            </g>
+
+            {/* Preposition Pills: IN · ON · UNDER */}
+            <rect x="232" y="166" width="42" height="22" rx="11" fill="#BAE6FD" stroke="#0284C7" strokeWidth="2" />
+            <text x="253" y="181" textAnchor="middle" fill="#0369A1" fontSize="11.5" fontWeight="900">IN</text>
+
+            <rect x="280" y="166" width="44" height="22" rx="11" fill="#EDE9FE" stroke="#7C3AED" strokeWidth="2" />
+            <text x="302" y="181" textAnchor="middle" fill="#5B21B6" fontSize="11.5" fontWeight="900">ON</text>
+
+            <rect x="330" y="166" width="56" height="22" rx="11" fill="#FFE4E6" stroke="#E11D48" strokeWidth="2" />
+            <text x="358" y="181" textAnchor="middle" fill="#BE123C" fontSize="11" fontWeight="900">UNDER</text>
+          </g>
+
+          {/* Bottom Title */}
+          <text x="210" y="236" textAnchor="middle" fill="#0369A1" fontSize="17" fontWeight="900">Animals &amp; Rooms at Home! 🏠🐾</text>
         </svg>
       );
 
@@ -2116,7 +2221,7 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
           ].map((step, idx) => (
             <g key={step.label}>
               <rect x={step.x} y="66" width="80" height="114" rx="18" fill={step.bg} stroke={step.stroke} strokeWidth="3.5" />
-              <text x={step.x + 40} y="118" textAnchor="middle" fontSize="34">{step.emoji}</text>
+              <text x={step.x + 40} y="118" textAnchor="middle" fontSize="34" fill="#1E293B">{step.emoji}</text>
               <text x={step.x + 40} y="156" textAnchor="middle" fill="#1E293B" fontSize="11" fontWeight="900">{step.label}</text>
               {idx < 3 && (
                 <text x={step.x + 89} y="126" textAnchor="middle" fill="#059669" fontSize="18" fontWeight="900">→</text>
@@ -2134,7 +2239,7 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
           {/* Left: Sun & Wind Energy */}
           <rect x="24" y="50" width="180" height="148" rx="20" fill="#FFFFFF" stroke="#F59E0B" strokeWidth="3.5" />
           <circle cx="80" cy="108" r="24" fill="#FACC15" stroke="#EA580C" strokeWidth="3.5" />
-          <text x="148" y="116" textAnchor="middle" fontSize="34">⚡</text>
+          <text x="148" y="116" textAnchor="middle" fontSize="34" fill="#1E293B">⚡</text>
           <text x="114" y="160" textAnchor="middle" fill="#92400E" fontSize="13.5" fontWeight="900">Cahaya · Panas · Listrik</text>
           <text x="114" y="180" textAnchor="middle" fill="#B45309" fontSize="12" fontWeight="800">Sumber Energi</text>
 
@@ -2173,19 +2278,100 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
       return (
         <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
           <rect width="420" height="260" rx="28" fill="#FEF9C3" />
-          {/* Left: Food & Drinks */}
-          <rect x="24" y="52" width="180" height="146" rx="20" fill="#FFFFFF" stroke="#FB7185" strokeWidth="3.5" />
-          <text x="114" y="102" textAnchor="middle" fontSize="34">🍛 🍜</text>
-          <text x="114" y="142" textAnchor="middle" fontSize="30">🧃 🥛</text>
-          <text x="114" y="178" textAnchor="middle" fill="#BE123C" fontSize="13.5" fontWeight="900">Food &amp; Drinks</text>
+          {/* Decorative sparkles */}
+          <circle cx="24" cy="30" r="6" fill="#FDE047" />
+          <circle cx="396" cy="230" r="7" fill="#FDE047" />
 
-          {/* Right: Hobbies */}
-          <rect x="216" y="52" width="180" height="146" rx="20" fill="#E0F2FE" stroke="#0284C7" strokeWidth="3.5" />
-          <text x="306" y="102" textAnchor="middle" fontSize="34">⚽ 🎨</text>
-          <text x="306" y="142" textAnchor="middle" fontSize="30">🏊 📚</text>
-          <text x="306" y="178" textAnchor="middle" fill="#0369A1" fontSize="13.5" fontWeight="900">My Fun Hobbies</text>
+          {/* Left Card: Food & Drinks */}
+          <rect x="22" y="48" width="182" height="154" rx="22" fill="#FFF1F2" stroke="#FB7185" strokeWidth="3.5" />
 
-          <text x="210" y="232" textAnchor="middle" fill="#713F12" fontSize="17" fontWeight="900">Food, Drinks &amp; Hobbies! 🍛⚽</text>
+          {/* Cute Steaming Noodle Bowl */}
+          <g transform="translate(80, 120)">
+            {/* Steam */}
+            <path d="M -14 -36 Q -18 -44 -12 -50" stroke="#F43F5E" strokeWidth="2.4" strokeLinecap="round" opacity="0.65" />
+            <path d="M 0 -38 Q -4 -46 2 -52" stroke="#F43F5E" strokeWidth="2.4" strokeLinecap="round" opacity="0.65" />
+            <path d="M 14 -35 Q 10 -43 16 -49" stroke="#F43F5E" strokeWidth="2.4" strokeLinecap="round" opacity="0.65" />
+            {/* Chopsticks */}
+            <line x1="6" y1="-22" x2="36" y2="-40" stroke="#B45309" strokeWidth="3.5" strokeLinecap="round" />
+            <line x1="12" y1="-16" x2="40" y2="-32" stroke="#D97706" strokeWidth="3.5" strokeLinecap="round" />
+            {/* Golden Noodles mound */}
+            <ellipse cx="0" cy="-12" rx="30" ry="14" fill="#FDE047" stroke="#CA8A04" strokeWidth="2.5" />
+            <path d="M -20 -12 Q -10 -20 0 -12 T 20 -12" stroke="#D97706" strokeWidth="2.2" fill="none" />
+            {/* Egg half & Green topping */}
+            <ellipse cx="-12" cy="-16" rx="9" ry="7" fill="#FFFFFF" stroke="#E2E8F0" strokeWidth="1.5" />
+            <circle cx="-12" cy="-16" r="4.5" fill="#FB923C" />
+            <circle cx="11" cy="-15" r="4" fill="#4ADE80" />
+            <circle cx="4" cy="-19" r="3" fill="#22C55E" />
+            {/* Bowl */}
+            <path d="M -34 -10 L 34 -10 C 34 16 18 28 0 28 C -18 28 -34 16 -34 -10 Z" fill="#FB7185" stroke="#BE123C" strokeWidth="3" />
+            <path d="M -28 2 Q 0 10 28 2" stroke="#FFE4E6" strokeWidth="3" strokeLinecap="round" />
+            <rect x="-14" y="26" width="28" height="6" rx="3" fill="#BE123C" />
+          </g>
+
+          {/* Cute Orange Juice Cup */}
+          <g transform="translate(158, 120)">
+            {/* Bent Straw */}
+            <path d="M 2 -22 L 8 -44 L 20 -48" stroke="#EC4899" strokeWidth="4.2" strokeLinecap="round" strokeLinejoin="round" />
+            {/* Orange Slice */}
+            <circle cx="-16" cy="-22" r="11" fill="#FB923C" stroke="#EA580C" strokeWidth="2.2" />
+            <circle cx="-16" cy="-22" r="7.5" fill="#FDE047" />
+            {/* Cup Body */}
+            <path d="M -18 -20 L 18 -20 L 13 28 L -13 28 Z" fill="#FEF08A" stroke="#CA8A04" strokeWidth="3" strokeLinejoin="round" />
+            {/* Juice inside */}
+            <path d="M -15 -8 L 15 -8 L 11 25 L -11 25 Z" fill="#FB923C" />
+            {/* Ice cubes */}
+            <rect x="-7" y="-2" width="8" height="8" rx="2" fill="#FFF7ED" opacity="0.85" transform="rotate(-10 -3 2)" />
+            <rect x="2" y="5" width="7" height="7" rx="2" fill="#FFF7ED" opacity="0.85" transform="rotate(12 5 8)" />
+          </g>
+
+          {/* Left Label Pill */}
+          <rect x="50" y="166" width="126" height="24" rx="12" fill="#FFE4E6" stroke="#FB7185" strokeWidth="2" />
+          <text x="113" y="182" textAnchor="middle" fill="#BE123C" fontSize="12.5" fontWeight="900">Food &amp; Drinks</text>
+
+          {/* Right Card: My Fun Hobbies */}
+          <rect x="216" y="48" width="182" height="154" rx="22" fill="#E0F2FE" stroke="#0284C7" strokeWidth="3.5" />
+
+          {/* Cute Vector Soccer Ball */}
+          <g transform="translate(268, 114)">
+            <circle cx="0" cy="0" r="28" fill="#FFFFFF" stroke="#1E293B" strokeWidth="3" />
+            {/* Center Pentagon */}
+            <polygon points="0,-10 9.5,-3 6,8 -6,8 -9.5,-3" fill="#1E293B" />
+            {/* Seam Lines */}
+            <line x1="0" y1="-10" x2="0" y2="-27" stroke="#1E293B" strokeWidth="2.2" />
+            <line x1="9.5" y1="-3" x2="25" y2="-9" stroke="#1E293B" strokeWidth="2.2" />
+            <line x1="-9.5" y1="-3" x2="-25" y2="-9" stroke="#1E293B" strokeWidth="2.2" />
+            <line x1="6" y1="8" x2="17" y2="22" stroke="#1E293B" strokeWidth="2.2" />
+            <line x1="-6" y1="8" x2="-17" y2="22" stroke="#1E293B" strokeWidth="2.2" />
+            {/* Edge patches */}
+            <path d="M -8 -27 Q 0 -22 8 -27" fill="#1E293B" />
+            <path d="M 24 -15 Q 20 -6 27 -2" fill="#1E293B" />
+            <path d="M -24 -15 Q -20 -6 -27 -2" fill="#1E293B" />
+            {/* Motion sparkles */}
+            <path d="M -36 -18 L -28 -14" stroke="#0284C7" strokeWidth="2.5" strokeLinecap="round" />
+            <path d="M -38 -6 L -31 -5" stroke="#38BDF8" strokeWidth="2.5" strokeLinecap="round" />
+          </g>
+
+          {/* Cute Artist Palette & Brush */}
+          <g transform="translate(345, 118)">
+            {/* Palette shape */}
+            <path d="M -26 4 C -28 -16 -8 -28 12 -24 C 28 -20 32 -4 26 10 C 22 20 8 24 -4 22 C -12 20 -10 10 -18 10 C -24 10 -26 8 -26 4 Z" fill="#FDE68A" stroke="#B45309" strokeWidth="2.8" />
+            {/* Thumb hole */}
+            <circle cx="-12" cy="11" r="4.5" fill="#E0F2FE" stroke="#B45309" strokeWidth="2" />
+            {/* Paint blobs */}
+            <circle cx="-10" cy="-12" r="5" fill="#FB7185" />
+            <circle cx="5" cy="-15" r="5" fill="#38BDF8" />
+            <circle cx="17" cy="-6" r="5" fill="#4ADE80" />
+            <circle cx="14" cy="9" r="5" fill="#A78BFA" />
+            {/* Paintbrush */}
+            <line x1="-8" y1="-2" x2="26" y2="-34" stroke="#7C3AED" strokeWidth="4.5" strokeLinecap="round" />
+            <path d="M -8 -2 L -16 6 C -19 4 -17 -3 -11 -5 Z" fill="#F43F5E" stroke="#9F1239" strokeWidth="1.5" />
+          </g>
+
+          {/* Right Label Pill */}
+          <rect x="242" y="166" width="130" height="24" rx="12" fill="#BAE6FD" stroke="#0284C7" strokeWidth="2" />
+          <text x="307" y="182" textAnchor="middle" fill="#0369A1" fontSize="12.5" fontWeight="900">My Fun Hobbies</text>
+
+          <text x="210" y="236" textAnchor="middle" fill="#713F12" fontSize="17" fontWeight="900">Food, Drinks &amp; Hobbies! 🍜⚽</text>
         </svg>
       );
 
@@ -2199,15 +2385,15 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
           <text x="210" y="75" textAnchor="middle" fill="#FFFFFF" fontSize="15" fontWeight="900">MONDAY · TUESDAY · WEDNESDAY · FRIDAY</text>
           {/* Subject Badges */}
           <rect x="54" y="106" width="96" height="68" rx="14" fill="#FEF9C3" stroke="#CA8A04" strokeWidth="3" />
-          <text x="102" y="136" textAnchor="middle" fontSize="22">🧮</text>
+          <text x="102" y="136" textAnchor="middle" fontSize="22" fill="#1E293B">🧮</text>
           <text x="102" y="160" textAnchor="middle" fill="#854D0E" fontSize="12.5" fontWeight="900">Math</text>
 
           <rect x="162" y="106" width="96" height="68" rx="14" fill="#D1FAE5" stroke="#059669" strokeWidth="3" />
-          <text x="210" y="136" textAnchor="middle" fontSize="22">🔬</text>
+          <text x="210" y="136" textAnchor="middle" fontSize="22" fill="#1E293B">🔬</text>
           <text x="210" y="160" textAnchor="middle" fill="#065F46" fontSize="12.5" fontWeight="900">Science</text>
 
           <rect x="270" y="106" width="96" height="68" rx="14" fill="#E0F2FE" stroke="#0284C7" strokeWidth="3" />
-          <text x="318" y="136" textAnchor="middle" fontSize="22">🎨</text>
+          <text x="318" y="136" textAnchor="middle" fontSize="22" fill="#1E293B">🎨</text>
           <text x="318" y="160" textAnchor="middle" fill="#0369A1" fontSize="12.5" fontWeight="900">Art</text>
 
           <text x="210" y="232" textAnchor="middle" fill="#5B21B6" fontSize="17" fontWeight="900">Days of the Week &amp; School Subjects! 🏫</text>
@@ -2284,7 +2470,7 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
 
           {/* Right: Nusantara Culture */}
           <rect x="216" y="52" width="180" height="146" rx="20" fill="#FEF9C3" stroke="#CA8A04" strokeWidth="3.5" />
-          <text x="306" y="108" textAnchor="middle" fontSize="34">🇮🇩 🎭</text>
+          <text x="306" y="108" textAnchor="middle" fontSize="34" fill="#1E293B">🇮🇩 🎭</text>
           <text x="306" y="148" textAnchor="middle" fill="#713F12" fontSize="14" fontWeight="900">Bhinneka Tunggal Ika</text>
           <text x="306" y="176" textAnchor="middle" fill="#854D0E" fontSize="12" fontWeight="800">Rumah Adat · Tari · Batik</text>
 
@@ -2328,7 +2514,7 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
 
           {/* Right: Personification */}
           <rect x="216" y="52" width="180" height="146" rx="20" fill="#FFF1F2" stroke="#FB7185" strokeWidth="3.5" />
-          <text x="306" y="106" textAnchor="middle" fontSize="34">🌴🌬️</text>
+          <text x="306" y="106" textAnchor="middle" fontSize="34" fill="#1E293B">🌴🌬️</text>
           <text x="306" y="140" textAnchor="middle" fill="#9F1239" fontSize="13.5" fontWeight="900">Majas Personifikasi</text>
           <text x="306" y="164" textAnchor="middle" fill="#BE123C" fontSize="11.5" fontWeight="800">"Daun kelapa melambai"</text>
           <text x="210" y="232" textAnchor="middle" fill="#5B21B6" fontSize="16.5" fontWeight="900">Infografik, Majas &amp; Teks Prosedur! ✨</text>
@@ -2356,20 +2542,82 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
       return (
         <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
           <rect width="420" height="260" rx="28" fill="#FEF3C7" />
-          {/* Left: Half Past Clock */}
-          <rect x="24" y="50" width="180" height="148" rx="20" fill="#FFFFFF" stroke="#CA8A04" strokeWidth="3.5" />
-          <circle cx="114" cy="112" r="42" fill="#FEF9C3" stroke="#CA8A04" strokeWidth="4" />
-          <line x1="114" y1="112" x2="114" y2="144" stroke="#38BDF8" strokeWidth="4.5" strokeLinecap="round" />
-          <line x1="114" y1="112" x2="90" y2="122" stroke="#FB7185" strokeWidth="5" strokeLinecap="round" />
-          <text x="114" y="180" textAnchor="middle" fill="#854D0E" fontSize="13" fontWeight="900">Half past seven (07:30)</text>
 
-          {/* Right: Transport */}
-          <rect x="216" y="50" width="180" height="148" rx="20" fill="#E0F2FE" stroke="#0284C7" strokeWidth="3.5" />
-          <text x="306" y="104" textAnchor="middle" fontSize="30">🚌 🚆</text>
-          <text x="306" y="142" textAnchor="middle" fontSize="30">✈️ 🚢</text>
-          <text x="306" y="180" textAnchor="middle" fill="#0369A1" fontSize="13" fontWeight="900">Land · Air · Sea</text>
+          {/* Left Card: Cute Alarm Clock (07:30) */}
+          <rect x="22" y="48" width="182" height="154" rx="22" fill="#FFFFFF" stroke="#CA8A04" strokeWidth="3.5" />
+          <g transform="translate(113, 114)">
+            {/* Little Clock Feet */}
+            <line x1="-22" y1="30" x2="-30" y2="41" stroke="#B45309" strokeWidth="5" strokeLinecap="round" />
+            <line x1="22" y1="30" x2="30" y2="41" stroke="#B45309" strokeWidth="5" strokeLinecap="round" />
+            {/* Twin Bells */}
+            <path d="M -32 -22 A 14 14 0 0 1 -10 -36 Z" fill="#FB7185" stroke="#BE123C" strokeWidth="2.8" strokeLinejoin="round" />
+            <path d="M 32 -22 A 14 14 0 0 0 10 -36 Z" fill="#FB7185" stroke="#BE123C" strokeWidth="2.8" strokeLinejoin="round" />
+            <line x1="0" y1="-38" x2="0" y2="-45" stroke="#B45309" strokeWidth="3.5" strokeLinecap="round" />
+            <circle cx="0" cy="-46" r="4" fill="#FACC15" stroke="#B45309" strokeWidth="2" />
+            {/* Outer Rim & Dial */}
+            <circle cx="0" cy="0" r="39" fill="#FDE047" stroke="#CA8A04" strokeWidth="3.5" />
+            <circle cx="0" cy="0" r="32" fill="#FFFBEB" stroke="#EAB308" strokeWidth="2" />
+            {/* 12, 3, 6, 9 Markers */}
+            <text x="0" y="-20" textAnchor="middle" fill="#854D0E" fontSize="9.5" fontWeight="900">12</text>
+            <text x="23" y="3.5" textAnchor="middle" fill="#854D0E" fontSize="9.5" fontWeight="900">3</text>
+            <text x="0" y="27" textAnchor="middle" fill="#854D0E" fontSize="9.5" fontWeight="900">6</text>
+            <text x="-23" y="3.5" textAnchor="middle" fill="#854D0E" fontSize="9.5" fontWeight="900">9</text>
+            {/* Minute Hand (pointing to 6 -> :30) */}
+            <line x1="0" y1="0" x2="0" y2="21" stroke="#0284C7" strokeWidth="4" strokeLinecap="round" />
+            {/* Hour Hand (pointing between 7 and 8) */}
+            <line x1="0" y1="0" x2="-15" y2="11" stroke="#E11D48" strokeWidth="4.8" strokeLinecap="round" />
+            {/* Center Pin */}
+            <circle cx="0" cy="0" r="4" fill="#7C3AED" stroke="#FFFFFF" strokeWidth="1.5" />
+          </g>
+          <rect x="36" y="168" width="154" height="23" rx="11.5" fill="#FEF9C3" stroke="#EAB308" strokeWidth="2" />
+          <text x="113" y="183.5" textAnchor="middle" fill="#854D0E" fontSize="11.5" fontWeight="900">Half past seven (07:30)</text>
 
-          <text x="210" y="232" textAnchor="middle" fill="#713F12" fontSize="17" fontWeight="900">Telling the Time &amp; Transportation! ⏰🚆</text>
+          {/* Right Card: Land · Air · Sea Vector Vehicles */}
+          <rect x="216" y="48" width="182" height="154" rx="22" fill="#E0F2FE" stroke="#0284C7" strokeWidth="3.5" />
+
+          {/* AIR: Cute Airplane + Cloud (top) */}
+          <g transform="translate(308, 79)">
+            {/* Fluffy mini cloud */}
+            <g fill="#FFFFFF" opacity="0.9">
+              <circle cx="-54" cy="4" r="8" />
+              <circle cx="-44" cy="1" r="10" />
+              <circle cx="-34" cy="5" r="7" />
+            </g>
+            {/* Airplane */}
+            <path d="M -10 2 L 26 2 C 34 2 38 6 34 10 L -10 10 L -22 14 L -26 10 L -16 6 L -24 -6 L -16 -6 Z" fill="#FFFFFF" stroke="#0284C7" strokeWidth="2.4" strokeLinejoin="round" />
+            <path d="M 2 2 L 12 -11 L 20 -11 L 14 2 Z" fill="#38BDF8" stroke="#0284C7" strokeWidth="2.2" strokeLinejoin="round" />
+            <circle cx="14" cy="6" r="2" fill="#0284C7" />
+            <circle cx="22" cy="6" r="2" fill="#0284C7" />
+          </g>
+
+          {/* LAND: Cute Yellow Bus (bottom-left) */}
+          <g transform="translate(264, 134)">
+            <rect x="-32" y="-16" width="64" height="28" rx="7" fill="#FACC15" stroke="#B45309" strokeWidth="2.5" />
+            <rect x="-25" y="-11" width="13" height="10" rx="2.5" fill="#BAE6FD" stroke="#0284C7" strokeWidth="1.5" />
+            <rect x="-8" y="-11" width="13" height="10" rx="2.5" fill="#BAE6FD" stroke="#0284C7" strokeWidth="1.5" />
+            <rect x="9" y="-11" width="15" height="10" rx="2.5" fill="#BAE6FD" stroke="#0284C7" strokeWidth="1.5" />
+            <circle cx="-17" cy="13" r="6.5" fill="#1E293B" stroke="#FFFFFF" strokeWidth="2" />
+            <circle cx="17" cy="13" r="6.5" fill="#1E293B" stroke="#FFFFFF" strokeWidth="2" />
+            <circle cx="29" cy="4" r="2.5" fill="#EF4444" />
+          </g>
+
+          {/* SEA: Cute Coral Sailboat + Waves (bottom-right) */}
+          <g transform="translate(348, 136)">
+            {/* Mast & Sails */}
+            <line x1="0" y1="-24" x2="0" y2="2" stroke="#78350F" strokeWidth="2.6" strokeLinecap="round" />
+            <polygon points="0,-24 22,0 0,0" fill="#FB7185" stroke="#BE123C" strokeWidth="2.2" strokeLinejoin="round" />
+            <polygon points="-2,-20 -16,0 -2,0" fill="#FDE047" stroke="#CA8A04" strokeWidth="2" strokeLinejoin="round" />
+            {/* Hull */}
+            <path d="M -24 2 L 24 2 L 17 13 L -17 13 Z" fill="#0284C7" stroke="#0369A1" strokeWidth="2.2" strokeLinejoin="round" />
+            {/* Waves */}
+            <path d="M -28 16 Q -18 11 -8 16 T 12 16 T 30 16" stroke="#38BDF8" strokeWidth="2.8" strokeLinecap="round" />
+          </g>
+
+          {/* Right Label Pill */}
+          <rect x="246" y="168" width="122" height="23" rx="11.5" fill="#BAE6FD" stroke="#0284C7" strokeWidth="2" />
+          <text x="307" y="183.5" textAnchor="middle" fill="#0369A1" fontSize="12" fontWeight="900">Land · Air · Sea</text>
+
+          <text x="210" y="236" textAnchor="middle" fill="#713F12" fontSize="17" fontWeight="900">Telling the Time &amp; Transportation! ⏰🚆</text>
         </svg>
       );
 
@@ -2411,8 +2659,8 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
 
           {/* Right: Food Chain */}
           <rect x="216" y="50" width="180" height="148" rx="20" fill="#FFFFFF" stroke="#10B981" strokeWidth="3.5" />
-          <text x="306" y="106" textAnchor="middle" fontSize="26">🌾 → 🐭 → 🐍</text>
-          <text x="306" y="144" textAnchor="middle" fontSize="24">→ 🦅 → 🍄</text>
+          <text x="306" y="106" textAnchor="middle" fontSize="26" fill="#1E293B">🌾 → 🐭 → 🐍</text>
+          <text x="306" y="144" textAnchor="middle" fontSize="24" fill="#1E293B">→ 🦅 → 🍄</text>
           <text x="306" y="180" textAnchor="middle" fill="#065F46" fontSize="12.5" fontWeight="900">Rantai Makanan</text>
 
           <text x="210" y="232" textAnchor="middle" fill="#065F46" fontSize="16.5" fontWeight="900">Sifat Cahaya, Bunyi &amp; Ekosistem! 🌈🌾</text>
@@ -2432,7 +2680,7 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
 
           {/* Right: Indonesia Archipelago Badge */}
           <rect x="216" y="50" width="180" height="148" rx="20" fill="#E0F2FE" stroke="#0284C7" strokeWidth="3.5" />
-          <text x="306" y="108" textAnchor="middle" fontSize="34">🗺️ 🇮🇩</text>
+          <text x="306" y="108" textAnchor="middle" fontSize="34" fill="#1E293B">🗺️ 🇮🇩</text>
           <text x="306" y="146" textAnchor="middle" fill="#0369A1" fontSize="13.5" fontWeight="900">Maritim &amp; Agraris</text>
           <text x="306" y="174" textAnchor="middle" fill="#0C4A6E" fontSize="11.5" fontWeight="800">Peta &amp; Legenda</text>
 
@@ -2452,7 +2700,7 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
           <text x="114" y="180" textAnchor="middle" fill="#9F1239" fontSize="12.5" fontWeight="800">Rajin × Malas</text>
 
           <rect x="216" y="52" width="180" height="146" rx="20" fill="#FEF9C3" stroke="#CA8A04" strokeWidth="3.5" />
-          <text x="306" y="96" textAnchor="middle" fontSize="30">✨ 📚</text>
+          <text x="306" y="96" textAnchor="middle" fontSize="30" fill="#1E293B">✨ 📚</text>
           <text x="306" y="136" textAnchor="middle" fill="#854D0E" fontSize="14" fontWeight="900">Metafora &amp; Hiperbola</text>
           <text x="306" y="164" textAnchor="middle" fill="#713F12" fontSize="12" fontWeight="800">+ Fiksi vs Nonfiksi</text>
 
@@ -2472,7 +2720,7 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
 
           {/* Right: Speech Mic */}
           <rect x="216" y="54" width="180" height="142" rx="20" fill="#FFF1F2" stroke="#FB7185" strokeWidth="3.5" />
-          <text x="306" y="114" textAnchor="middle" fontSize="38">🎤</text>
+          <text x="306" y="114" textAnchor="middle" fontSize="38" fill="#1E293B">🎤</text>
           <text x="306" y="152" textAnchor="middle" fill="#9F1239" fontSize="14" fontWeight="900">Pidato Persuasi</text>
           <text x="306" y="174" textAnchor="middle" fill="#BE123C" fontSize="11.5" fontWeight="800">Pembuka · Isi · Penutup</text>
 
@@ -2485,12 +2733,12 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
         <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
           <rect width="420" height="260" rx="28" fill="#FEF3C7" />
           <rect x="24" y="52" width="180" height="146" rx="20" fill="#FFFFFF" stroke="#F59E0B" strokeWidth="3.5" />
-          <text x="114" y="96" textAnchor="middle" fontSize="34">🍜 🍋</text>
+          <text x="114" y="96" textAnchor="middle" fontSize="34" fill="#1E293B">🍜 🍋</text>
           <text x="114" y="138" textAnchor="middle" fill="#92400E" fontSize="13.5" fontWeight="900">Sweet · Sour · Salty</text>
           <text x="114" y="164" textAnchor="middle" fill="#B45309" fontSize="12.5" fontWeight="800">Spicy · Bitter</text>
 
           <rect x="216" y="52" width="180" height="146" rx="20" fill="#D1FAE5" stroke="#059669" strokeWidth="3.5" />
-          <text x="306" y="96" textAnchor="middle" fontSize="30">🏷️ 💰</text>
+          <text x="306" y="96" textAnchor="middle" fontSize="30" fill="#1E293B">🏷️ 💰</text>
           <text x="306" y="136" textAnchor="middle" fill="#065F46" fontSize="14.5" fontWeight="900">How much is it?</text>
           <text x="306" y="164" textAnchor="middle" fill="#047857" fontSize="12.5" fontWeight="800">A bowl of bakso!</text>
 
@@ -2502,17 +2750,77 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
       return (
         <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
           <rect width="420" height="260" rx="28" fill="#D1FAE5" />
-          <rect x="24" y="52" width="180" height="146" rx="20" fill="#FFFFFF" stroke="#10B981" strokeWidth="3.5" />
-          <text x="114" y="102" textAnchor="middle" fontSize="34">🩺 🤒</text>
-          <text x="114" y="142" textAnchor="middle" fill="#065F46" fontSize="13.5" fontWeight="900">Body &amp; Health</text>
-          <text x="114" y="166" textAnchor="middle" fill="#047857" fontSize="12" fontWeight="800">Headache · Toothache</text>
 
-          <rect x="216" y="52" width="180" height="146" rx="20" fill="#F3E8FF" stroke="#7C3AED" strokeWidth="3.5" />
-          <text x="306" y="102" textAnchor="middle" fontSize="34">🦒 &gt; 🐇</text>
-          <text x="306" y="142" textAnchor="middle" fill="#5B21B6" fontSize="13.5" fontWeight="900">Taller · Bigger</text>
-          <text x="306" y="166" textAnchor="middle" fill="#6D28D9" fontSize="12" fontWeight="800">Fastest · Tallest!</text>
+          {/* Left Card: Body & Health (First-Aid Kit + Stethoscope) */}
+          <rect x="22" y="48" width="182" height="154" rx="22" fill="#FFFFFF" stroke="#10B981" strokeWidth="3.5" />
+          {/* Cute First Aid Kit */}
+          <g transform="translate(82, 112)">
+            <path d="M -14 -24 L -14 -31 C -14 -34 -11 -36 -8 -36 L 8 -36 C 11 -36 14 -34 14 -31 L 14 -24" stroke="#059669" strokeWidth="4" fill="none" />
+            <rect x="-32" y="-24" width="64" height="48" rx="12" fill="#ECFDF5" stroke="#10B981" strokeWidth="3" />
+            <rect x="-7" y="-14" width="14" height="28" rx="3" fill="#FB7185" />
+            <rect x="-14" y="-7" width="28" height="14" rx="3" fill="#FB7185" />
+          </g>
+          {/* Cute Vector Stethoscope */}
+          <g transform="translate(154, 114)">
+            <path d="M -16 -24 C -16 4 16 4 16 -24" stroke="#0284C7" strokeWidth="4" strokeLinecap="round" fill="none" />
+            <circle cx="-16" cy="-25" r="4" fill="#1E293B" />
+            <circle cx="16" cy="-25" r="4" fill="#1E293B" />
+            <path d="M 0 -4 L 0 14 C 0 24 14 24 14 14" stroke="#0284C7" strokeWidth="4" strokeLinecap="round" fill="none" />
+            <circle cx="14" cy="12" r="8" fill="#38BDF8" stroke="#0369A1" strokeWidth="2.5" />
+            <circle cx="14" cy="12" r="3.2" fill="#FFFFFF" />
+          </g>
+          <rect x="44" y="166" width="138" height="24" rx="12" fill="#D1FAE5" stroke="#10B981" strokeWidth="2" />
+          <text x="113" y="182" textAnchor="middle" fill="#065F46" fontSize="12" fontWeight="900">Body &amp; Health</text>
 
-          <text x="210" y="232" textAnchor="middle" fill="#065F46" fontSize="16.5" fontWeight="900">Health &amp; Comparative Adjectives! 🩺🦒</text>
+          {/* Right Card: Comparative Adjectives (Tall Giraffe vs Cute Bunny) */}
+          <rect x="216" y="48" width="182" height="154" rx="22" fill="#F3E8FF" stroke="#7C3AED" strokeWidth="3.5" />
+          {/* Height Dashed Line */}
+          <line x1="234" y1="68" x2="316" y2="68" stroke="#A78BFA" strokeWidth="2" strokeDasharray="4 4" />
+          {/* Cute Vector Giraffe (Tall) */}
+          <g transform="translate(268, 120)">
+            {/* Legs */}
+            <line x1="-10" y1="16" x2="-10" y2="38" stroke="#CA8A04" strokeWidth="4.5" strokeLinecap="round" />
+            <line x1="6" y1="16" x2="6" y2="38" stroke="#CA8A04" strokeWidth="4.5" strokeLinecap="round" />
+            {/* Body */}
+            <ellipse cx="-2" cy="14" rx="16" ry="11" fill="#FDE047" stroke="#CA8A04" strokeWidth="2.5" />
+            {/* Long Neck */}
+            <rect x="-1" y="-36" width="12" height="46" rx="6" fill="#FDE047" stroke="#CA8A04" strokeWidth="2.5" />
+            {/* Spots */}
+            <circle cx="-6" cy="14" r="3" fill="#D97706" />
+            <circle cx="4" cy="11" r="2.5" fill="#D97706" />
+            <circle cx="5" cy="-12" r="2.6" fill="#D97706" />
+            <circle cx="3" cy="-24" r="2.2" fill="#D97706" />
+            {/* Ossicones (Horns) */}
+            <line x1="2" y1="-44" x2="0" y2="-52" stroke="#CA8A04" strokeWidth="2.5" strokeLinecap="round" />
+            <circle cx="0" cy="-53" r="2.8" fill="#B45309" />
+            <line x1="9" y1="-44" x2="11" y2="-52" stroke="#CA8A04" strokeWidth="2.5" strokeLinecap="round" />
+            <circle cx="11" cy="-53" r="2.8" fill="#B45309" />
+            {/* Head */}
+            <ellipse cx="8" cy="-38" rx="11" ry="8" fill="#FEF08A" stroke="#CA8A04" strokeWidth="2.5" />
+            <circle cx="11" cy="-39" r="1.8" fill="#1E293B" />
+          </g>
+
+          {/* > Badge */}
+          <circle cx="312" cy="126" r="14" fill="#7C3AED" />
+          <text x="312" y="132" textAnchor="middle" fill="#FFFFFF" fontSize="18" fontWeight="900">&gt;</text>
+
+          {/* Cute Vector Bunny (Shorter) */}
+          <g transform="translate(356, 140)">
+            <ellipse cx="-5" cy="-16" rx="4.2" ry="11" transform="rotate(-8 -5 -16)" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="2" />
+            <ellipse cx="5" cy="-16" rx="4.2" ry="11" transform="rotate(8 5 -16)" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="2" />
+            <ellipse cx="-5" cy="-15" rx="2" ry="6.5" transform="rotate(-8 -5 -15)" fill="#FBCFE8" />
+            <ellipse cx="5" cy="-15" rx="2" ry="6.5" transform="rotate(8 5 -15)" fill="#FBCFE8" />
+            <ellipse cx="0" cy="10" rx="12" ry="9" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="2" />
+            <circle cx="0" cy="-2" r="10.5" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="2" />
+            <circle cx="-3.5" cy="-3" r="1.6" fill="#1E293B" />
+            <circle cx="3.5" cy="-3" r="1.6" fill="#1E293B" />
+            <circle cx="0" cy="0" r="1.6" fill="#FB7185" />
+          </g>
+
+          <rect x="236" y="166" width="142" height="24" rx="12" fill="#EDE9FE" stroke="#7C3AED" strokeWidth="2" />
+          <text x="307" y="182" textAnchor="middle" fill="#5B21B6" fontSize="12" fontWeight="900">Taller · Bigger</text>
+
+          <text x="210" y="236" textAnchor="middle" fill="#065F46" fontSize="16.5" fontWeight="900">Health &amp; Comparative Adjectives! 🩺🦒</text>
         </svg>
       );
 
@@ -2522,8 +2830,8 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
           <rect width="420" height="260" rx="28" fill="#FEF9C3" />
           {/* Left: Ratio 2 : 3 */}
           <rect x="24" y="50" width="180" height="148" rx="20" fill="#FFFFFF" stroke="#CA8A04" strokeWidth="3.5" />
-          <text x="114" y="88" textAnchor="middle" fontSize="26">🍎 🍎</text>
-          <text x="114" y="124" textAnchor="middle" fontSize="26">🍊 🍊 🍊</text>
+          <text x="114" y="88" textAnchor="middle" fontSize="26" fill="#1E293B">🍎 🍎</text>
+          <text x="114" y="124" textAnchor="middle" fontSize="26" fill="#1E293B">🍊 🍊 🍊</text>
           <rect x="52" y="146" width="124" height="34" rx="12" fill="#FEF08A" stroke="#CA8A04" strokeWidth="2.5" />
           <text x="114" y="168" textAnchor="middle" fill="#713F12" fontSize="15" fontWeight="900">Rasio 2 : 3</text>
 
@@ -2569,13 +2877,13 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
           <rect width="420" height="260" rx="28" fill="#ECFDF5" />
           {/* Left: Skeleton & Joints */}
           <rect x="24" y="50" width="180" height="148" rx="20" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="3.5" />
-          <text x="114" y="106" textAnchor="middle" fontSize="38">🦴💪</text>
+          <text x="114" y="106" textAnchor="middle" fontSize="38" fill="#1E293B">🦴💪</text>
           <text x="114" y="144" textAnchor="middle" fill="#5B21B6" fontSize="13.5" fontWeight="900">Rangka, Sendi &amp; Otot</text>
           <text x="114" y="170" textAnchor="middle" fill="#6D28D9" fontSize="11.5" fontWeight="800">Sistem Gerak Manusia</text>
 
           {/* Right: Renewable Energy */}
           <rect x="216" y="50" width="180" height="148" rx="20" fill="#FEF9C3" stroke="#10B981" strokeWidth="3.5" />
-          <text x="306" y="106" textAnchor="middle" fontSize="36">☀️🌬️🌍</text>
+          <text x="306" y="106" textAnchor="middle" fontSize="36" fill="#1E293B">☀️🌬️🌍</text>
           <text x="306" y="144" textAnchor="middle" fill="#065F46" fontSize="13.5" fontWeight="900">Energi Terbarukan</text>
           <text x="306" y="170" textAnchor="middle" fill="#047857" fontSize="11.5" fontWeight="800">Panel Surya &amp; Kincir</text>
 
@@ -2597,7 +2905,7 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
 
           {/* Right: Eksplanasi */}
           <rect x="216" y="50" width="180" height="148" rx="20" fill="#E0F2FE" stroke="#0284C7" strokeWidth="3.5" />
-          <text x="306" y="102" textAnchor="middle" fontSize="34">🌧️⚡🌈</text>
+          <text x="306" y="102" textAnchor="middle" fontSize="34" fill="#1E293B">🌧️⚡🌈</text>
           <text x="306" y="142" textAnchor="middle" fill="#0369A1" fontSize="13.5" fontWeight="900">Teks Eksplanasi</text>
           <text x="306" y="168" textAnchor="middle" fill="#0C4A6E" fontSize="11.5" fontWeight="800">Proses Sebab–Akibat</text>
 
@@ -2610,12 +2918,12 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
         <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
           <rect width="420" height="260" rx="28" fill="#FAF5FF" />
           <rect x="24" y="50" width="180" height="148" rx="20" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="3.5" />
-          <text x="114" y="104" textAnchor="middle" fontSize="36">🏅📖</text>
+          <text x="114" y="104" textAnchor="middle" fontSize="36" fill="#1E293B">🏅📖</text>
           <text x="114" y="142" textAnchor="middle" fill="#5B21B6" fontSize="14" fontWeight="900">Teks Biografi</text>
           <text x="114" y="168" textAnchor="middle" fill="#6D28D9" fontSize="11.5" fontWeight="800">Kisah Inspiratif Tokoh</text>
 
           <rect x="216" y="50" width="180" height="148" rx="20" fill="#FEF9C3" stroke="#CA8A04" strokeWidth="3.5" />
-          <text x="306" y="104" textAnchor="middle" fontSize="36">💬⭐</text>
+          <text x="306" y="104" textAnchor="middle" fontSize="36" fill="#1E293B">💬⭐</text>
           <text x="306" y="142" textAnchor="middle" fill="#854D0E" fontSize="14" fontWeight="900">Argumentasi &amp; Resensi</text>
           <text x="306" y="168" textAnchor="middle" fill="#713F12" fontSize="11.5" fontWeight="800">Pendapat + Alasan Kuat</text>
 
@@ -2627,12 +2935,49 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
       return (
         <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
           <rect width="420" height="260" rx="28" fill="#E0F2FE" />
-          <rect x="30" y="50" width="360" height="146" rx="22" fill="#FFFFFF" stroke="#0284C7" strokeWidth="4" />
-          <text x="210" y="88" textAnchor="middle" fill="#0369A1" fontSize="18" fontWeight="900">⏪ Simple Past Tense (Verb-2)</text>
-          <text x="210" y="122" textAnchor="middle" fontSize="28">🏖️ 📸 🚆</text>
-          <text x="210" y="156" textAnchor="middle" fill="#0C4A6E" fontSize="14" fontWeight="900">go → went · play → played · eat → ate</text>
-          <text x="210" y="180" textAnchor="middle" fill="#0284C7" fontSize="12.5" fontWeight="800">Yesterday · Last week · Last holiday</text>
-          <text x="210" y="232" textAnchor="middle" fill="#0369A1" fontSize="16.5" fontWeight="900">My Holiday Story! (Past Tense) 🏖️⏪</text>
+
+          {/* Left Scene: Sunny Beach Vacation Card */}
+          <rect x="22" y="48" width="176" height="154" rx="22" fill="#BAE6FD" stroke="#0284C7" strokeWidth="3.5" />
+          {/* Sun */}
+          <circle cx="58" cy="82" r="16" fill="#FDE047" stroke="#F59E0B" strokeWidth="2.8" />
+          {/* Sea & Sand */}
+          <path d="M 24 146 Q 68 136 112 146 T 196 144 L 196 176 L 24 176 Z" fill="#38BDF8" />
+          <path d="M 24 166 Q 110 154 196 168 L 196 184 C 196 194 188 200 178 200 L 42 200 C 32 200 24 194 24 184 Z" fill="#FDE68A" />
+          {/* Swaying Palm Tree */}
+          <path d="M 152 174 Q 144 134 156 96" stroke="#92400E" strokeWidth="7" strokeLinecap="round" fill="none" />
+          <path d="M 156 96 Q 130 82 118 96 Q 138 98 156 96 Z" fill="#22C55E" stroke="#15803D" strokeWidth="2" />
+          <path d="M 156 96 Q 142 70 162 66 Q 160 84 156 96 Z" fill="#4ADE80" stroke="#15803D" strokeWidth="2" />
+          <path d="M 156 96 Q 182 82 188 100 Q 170 98 156 96 Z" fill="#22C55E" stroke="#15803D" strokeWidth="2" />
+          {/* Beach Umbrella */}
+          <line x1="78" y1="176" x2="72" y2="124" stroke="#B45309" strokeWidth="3.5" strokeLinecap="round" />
+          <path d="M 42 132 A 32 24 0 0 1 102 126 Z" fill="#FB7185" stroke="#BE123C" strokeWidth="2.5" strokeLinejoin="round" />
+          <path d="M 58 130 A 16 20 0 0 1 86 127 Z" fill="#FEF08A" />
+
+          {/* Right Card: Cute Camera + Verb-2 Timeline Pills */}
+          <rect x="210" y="48" width="188" height="154" rx="22" fill="#FFFFFF" stroke="#0284C7" strokeWidth="3.5" />
+          {/* Cute Vector Camera */}
+          <g transform="translate(264, 86)">
+            <rect x="-26" y="-14" width="52" height="34" rx="9" fill="#38BDF8" stroke="#0369A1" strokeWidth="2.6" />
+            <rect x="-12" y="-21" width="24" height="8" rx="3" fill="#0284C7" />
+            <circle cx="0" cy="3" r="11" fill="#FFFFFF" stroke="#0369A1" strokeWidth="2.5" />
+            <circle cx="0" cy="3" r="6" fill="#0C4A6E" />
+            <circle cx="2" cy="1" r="2" fill="#BAE6FD" />
+            <circle cx="17" cy="-6" r="3" fill="#FDE047" />
+          </g>
+          {/* Rewind Badge */}
+          <rect x="304" y="68" width="80" height="32" rx="16" fill="#E0F2FE" stroke="#0284C7" strokeWidth="2.2" />
+          <text x="344" y="89" textAnchor="middle" fill="#0369A1" fontSize="13" fontWeight="900">VERB-2</text>
+
+          {/* Past Tense Pills */}
+          <rect x="224" y="118" width="160" height="24" rx="12" fill="#FEF9C3" stroke="#EAB308" strokeWidth="2" />
+          <text x="304" y="134" textAnchor="middle" fill="#854D0E" fontSize="12" fontWeight="900">go → went · eat → ate</text>
+
+          <rect x="224" y="150" width="160" height="24" rx="12" fill="#DCFCE7" stroke="#10B981" strokeWidth="2" />
+          <text x="304" y="166" textAnchor="middle" fill="#065F46" fontSize="12" fontWeight="900">play → played</text>
+
+          <text x="304" y="192" textAnchor="middle" fill="#0284C7" fontSize="11" fontWeight="800">Yesterday · Last Holiday</text>
+
+          <text x="210" y="236" textAnchor="middle" fill="#0369A1" fontSize="16.5" fontWeight="900">My Holiday Story! (Past Tense) 🏖️⏪</text>
         </svg>
       );
 
@@ -2640,12 +2985,65 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
       return (
         <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
           <rect width="420" height="260" rx="28" fill="#F3E8FF" />
-          <rect x="30" y="50" width="360" height="146" rx="22" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="4" />
-          <text x="210" y="88" textAnchor="middle" fill="#5B21B6" fontSize="18" fontWeight="900">🚀 Future Tense (Will + Verb-1)</text>
-          <text x="210" y="124" textAnchor="middle" fontSize="30">👩‍⚕️ 👨‍🚀 👩‍🏫 👩‍💻</text>
-          <text x="210" y="158" textAnchor="middle" fill="#2E1065" fontSize="14" fontWeight="900">I will be a doctor / pilot / scientist!</text>
-          <text x="210" y="180" textAnchor="middle" fill="#7C3AED" fontSize="12.5" fontWeight="800">Tomorrow · Next year · In the future</text>
-          <text x="210" y="232" textAnchor="middle" fill="#5B21B6" fontSize="16.5" fontWeight="900">My Future Dreams! (Will &amp; Professions) 🚀✨</text>
+
+          {/* Left Scene: Starry Space & Launching Rocket */}
+          <rect x="22" y="48" width="166" height="154" rx="22" fill="#312E81" stroke="#7C3AED" strokeWidth="3.5" />
+          {/* Twinkling Stars & Saturn */}
+          <circle cx="46" cy="74" r="3" fill="#FDE047" />
+          <circle cx="158" cy="70" r="3.5" fill="#FDE047" />
+          <circle cx="52" cy="170" r="2.5" fill="#BAE6FD" />
+          <circle cx="164" cy="156" r="2.5" fill="#FBCFE8" />
+          <g transform="translate(56, 118)">
+            <circle cx="0" cy="0" r="11" fill="#38BDF8" />
+            <ellipse cx="0" cy="1" rx="20" ry="5" transform="rotate(-18 0 1)" stroke="#FDE047" strokeWidth="2.5" fill="none" />
+          </g>
+          {/* Cute Vector Rocket */}
+          <g transform="translate(118, 122) rotate(24)">
+            {/* Flame */}
+            <path d="M -8 24 Q 0 48 8 24 Z" fill="#FB923C" />
+            <path d="M -4 24 Q 0 38 4 24 Z" fill="#FDE047" />
+            {/* Fins */}
+            <polygon points="-14,10 -24,26 -10,22" fill="#FB7185" stroke="#BE123C" strokeWidth="2" strokeLinejoin="round" />
+            <polygon points="14,10 24,26 10,22" fill="#FB7185" stroke="#BE123C" strokeWidth="2" strokeLinejoin="round" />
+            {/* Body */}
+            <path d="M 0 -34 C 14 -20 15 4 12 24 L -12 24 C -15 4 -14 -20 0 -34 Z" fill="#FFFFFF" stroke="#6D28D9" strokeWidth="2.6" />
+            {/* Nose Cone */}
+            <path d="M 0 -34 C 7 -27 10 -19 11 -14 L -11 -14 C -10 -19 -7 -27 0 -34 Z" fill="#FB7185" />
+            {/* Window */}
+            <circle cx="0" cy="-1" r="7" fill="#38BDF8" stroke="#0369A1" strokeWidth="2.4" />
+            <circle cx="-2" cy="-3" r="2" fill="#FFFFFF" />
+          </g>
+
+          {/* Right Card: Future Tense & Dream Professions */}
+          <rect x="200" y="48" width="198" height="154" rx="22" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="3.5" />
+          {/* WILL + VERB-1 Header Pill */}
+          <rect x="220" y="62" width="158" height="28" rx="14" fill="#7C3AED" />
+          <text x="299" y="81" textAnchor="middle" fill="#FFFFFF" fontSize="13.5" fontWeight="900">WILL + VERB-1</text>
+
+          {/* 3 Mini Profession Badges (Doctor · Pilot · Scientist) */}
+          {/* Doctor */}
+          <g transform="translate(238, 122)">
+            <circle cx="0" cy="0" r="20" fill="#FFE4E6" stroke="#FB7185" strokeWidth="2.5" />
+            <rect x="-4" y="-11" width="8" height="22" rx="2" fill="#E11D48" />
+            <rect x="-11" y="-4" width="22" height="8" rx="2" fill="#E11D48" />
+          </g>
+          {/* Scientist / Grad */}
+          <g transform="translate(299, 122)">
+            <circle cx="0" cy="0" r="20" fill="#FEF9C3" stroke="#EAB308" strokeWidth="2.5" />
+            <polygon points="0,-13 4,-4 13,-3 6,3 8,12 0,7 -8,12 -6,3 -13,-3 -4,-4" fill="#F59E0B" stroke="#B45309" strokeWidth="1.5" strokeLinejoin="round" />
+          </g>
+          {/* Tech / Coder */}
+          <g transform="translate(360, 122)">
+            <circle cx="0" cy="0" r="20" fill="#E0F2FE" stroke="#0284C7" strokeWidth="2.5" />
+            <rect x="-11" y="-8" width="22" height="14" rx="2.5" fill="#0284C7" />
+            <rect x="-8" y="-5" width="16" height="8" rx="1" fill="#BAE6FD" />
+            <rect x="-14" y="7" width="28" height="3.5" rx="1.5" fill="#0369A1" />
+          </g>
+
+          <text x="299" y="164" textAnchor="middle" fill="#2E1065" fontSize="12.5" fontWeight="900">&quot;I will be a doctor / pilot!&quot;</text>
+          <text x="299" y="186" textAnchor="middle" fill="#7C3AED" fontSize="11" fontWeight="800">Tomorrow · Next Year · In the Future</text>
+
+          <text x="210" y="236" textAnchor="middle" fill="#5B21B6" fontSize="16.5" fontWeight="900">My Future Dreams! (Will &amp; Professions) 🚀✨</text>
         </svg>
       );
 
@@ -2655,14 +3053,14 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
           <rect width="420" height="260" rx="28" fill="#FAF5FF" />
           {/* Left: Asosiatif */}
           <rect x="24" y="50" width="180" height="148" rx="20" fill="#ECFDF5" stroke="#10B981" strokeWidth="3.5" />
-          <text x="114" y="96" textAnchor="middle" fontSize="34">🤝 🌱</text>
+          <text x="114" y="96" textAnchor="middle" fontSize="34" fill="#1E293B">🤝 🌱</text>
           <text x="114" y="136" textAnchor="middle" fill="#065F46" fontSize="14.5" fontWeight="900">ASOSIATIF</text>
           <text x="114" y="160" textAnchor="middle" fill="#047857" fontSize="11.5" fontWeight="800">Kerja Sama · Akomodasi</text>
           <text x="114" y="178" textAnchor="middle" fill="#047857" fontSize="11.5" fontWeight="800">Asimilasi · Akulturasi</text>
 
           {/* Right: Disosiatif */}
           <rect x="216" y="50" width="180" height="148" rx="20" fill="#FFF1F2" stroke="#FB7185" strokeWidth="3.5" />
-          <text x="306" y="96" textAnchor="middle" fontSize="34">⚡ 🥊</text>
+          <text x="306" y="96" textAnchor="middle" fontSize="34" fill="#1E293B">⚡ 🥊</text>
           <text x="306" y="136" textAnchor="middle" fill="#9F1239" fontSize="14.5" fontWeight="900">DISOSIATIF</text>
           <text x="306" y="160" textAnchor="middle" fill="#BE123C" fontSize="11.5" fontWeight="800">Persaingan · Kontravensi</text>
           <text x="306" y="178" textAnchor="middle" fill="#BE123C" fontSize="11.5" fontWeight="800">Konflik Sosial</text>
@@ -2676,7 +3074,7 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
         <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
           <rect width="420" height="260" rx="28" fill="#FEF3C7" />
           <rect x="28" y="52" width="364" height="144" rx="22" fill="#FFFFFF" stroke="#CA8A04" strokeWidth="4" />
-          <text x="210" y="94" textAnchor="middle" fontSize="32">🌍 🤝 ⚖️</text>
+          <text x="210" y="94" textAnchor="middle" fontSize="32" fill="#1E293B">🌍 🤝 ⚖️</text>
           <text x="210" y="132" textAnchor="middle" fill="#713F12" fontSize="16" fontWeight="900">Resolusi Konflik &amp; Multikultural</text>
           <text x="210" y="158" textAnchor="middle" fill="#854D0E" fontSize="12.5" fontWeight="800">Mediasi · Arbitrase · Konsiliasi · Toleransi</text>
           <text x="210" y="180" textAnchor="middle" fill="#059669" fontSize="12.5" fontWeight="900">Harmoni dalam Keberagaman!</text>
@@ -2690,7 +3088,7 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
           <rect width="420" height="260" rx="28" fill="#E0F2FE" />
           {/* Left: Satellite Remote Sensing */}
           <rect x="24" y="50" width="180" height="148" rx="20" fill="#1E1B4B" stroke="#38BDF8" strokeWidth="3.5" />
-          <text x="114" y="96" textAnchor="middle" fontSize="32">🛰️</text>
+          <text x="114" y="96" textAnchor="middle" fontSize="32" fill="#1E293B">🛰️</text>
           <path d="M114 110 L78 156 M114 110 L150 156" stroke="#FACC15" strokeWidth="3" strokeDasharray="5 5" />
           <text x="114" y="176" textAnchor="middle" fill="#BAE6FD" fontSize="12.5" fontWeight="900">Penginderaan Jauh</text>
 
@@ -2711,13 +3109,13 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
           <rect width="420" height="260" rx="28" fill="#ECFDF5" />
           {/* Left: Wallace & Weber */}
           <rect x="24" y="50" width="180" height="148" rx="20" fill="#FFFFFF" stroke="#10B981" strokeWidth="3.5" />
-          <text x="114" y="96" textAnchor="middle" fontSize="28">🐅 | 🦎 | 🦘</text>
+          <text x="114" y="96" textAnchor="middle" fontSize="28" fill="#1E293B">🐅 | 🦎 | 🦘</text>
           <text x="114" y="136" textAnchor="middle" fill="#065F46" fontSize="13.5" fontWeight="900">Garis Wallace &amp; Weber</text>
           <text x="114" y="160" textAnchor="middle" fill="#047857" fontSize="11.5" fontWeight="800">Asiatis · Peralihan · Australis</text>
 
           {/* Right: Disaster Mitigation */}
           <rect x="216" y="50" width="180" height="148" rx="20" fill="#FFF1F2" stroke="#FB7185" strokeWidth="3.5" />
-          <text x="306" y="96" textAnchor="middle" fontSize="32">🌋 🌊 🛡️</text>
+          <text x="306" y="96" textAnchor="middle" fontSize="32" fill="#1E293B">🌋 🌊 🛡️</text>
           <text x="306" y="136" textAnchor="middle" fill="#9F1239" fontSize="13.5" fontWeight="900">Mitigasi Bencana</text>
           <text x="306" y="160" textAnchor="middle" fill="#BE123C" fontSize="11.5" fontWeight="800">Pra · Saat · Pasca Bencana</text>
 
