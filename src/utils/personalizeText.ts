@@ -21,6 +21,19 @@ export function personalizeStudentDialogue(
     return text;
   }
 
+  if (lang === 'ja-JP') {
+    if (hasInteraction || sceneType === 'question' || sceneType === 'activity') {
+      return `${name}さん、答えてみよう！ ${text}`;
+    }
+    if (sceneType === 'completion') {
+      return `すごいね、${name}さん！ ${text}`;
+    }
+    if (sceneType === 'intro') {
+      return `${name}さん、こんにちは！ ${text}`;
+    }
+    return `${name}さん、${text}`;
+  }
+
   if (lang === 'en-US') {
     if (hasInteraction || sceneType === 'question' || sceneType === 'activity') {
       return `${name}, your turn! ${text}`;

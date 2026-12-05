@@ -2648,5 +2648,118 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
           <text x="210" y="232" textAnchor="middle" fill="#5B21B6" fontSize="16.5" fontWeight="900">My Future Dreams! (Will &amp; Professions) 🚀✨</text>
         </svg>
       );
+
+    case 'sma-sosiologi-interaksi':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FAF5FF" />
+          {/* Left: Asosiatif */}
+          <rect x="24" y="50" width="180" height="148" rx="20" fill="#ECFDF5" stroke="#10B981" strokeWidth="3.5" />
+          <text x="114" y="96" textAnchor="middle" fontSize="34">🤝 🌱</text>
+          <text x="114" y="136" textAnchor="middle" fill="#065F46" fontSize="14.5" fontWeight="900">ASOSIATIF</text>
+          <text x="114" y="160" textAnchor="middle" fill="#047857" fontSize="11.5" fontWeight="800">Kerja Sama · Akomodasi</text>
+          <text x="114" y="178" textAnchor="middle" fill="#047857" fontSize="11.5" fontWeight="800">Asimilasi · Akulturasi</text>
+
+          {/* Right: Disosiatif */}
+          <rect x="216" y="50" width="180" height="148" rx="20" fill="#FFF1F2" stroke="#FB7185" strokeWidth="3.5" />
+          <text x="306" y="96" textAnchor="middle" fontSize="34">⚡ 🥊</text>
+          <text x="306" y="136" textAnchor="middle" fill="#9F1239" fontSize="14.5" fontWeight="900">DISOSIATIF</text>
+          <text x="306" y="160" textAnchor="middle" fill="#BE123C" fontSize="11.5" fontWeight="800">Persaingan · Kontravensi</text>
+          <text x="306" y="178" textAnchor="middle" fill="#BE123C" fontSize="11.5" fontWeight="800">Konflik Sosial</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#5B21B6" fontSize="16.5" fontWeight="900">Interaksi &amp; Lembaga Sosial (Sosiologi)! 🤝</text>
+        </svg>
+      );
+
+    case 'sma-sosiologi-konflik':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FEF3C7" />
+          <rect x="28" y="52" width="364" height="144" rx="22" fill="#FFFFFF" stroke="#CA8A04" strokeWidth="4" />
+          <text x="210" y="94" textAnchor="middle" fontSize="32">🌍 🤝 ⚖️</text>
+          <text x="210" y="132" textAnchor="middle" fill="#713F12" fontSize="16" fontWeight="900">Resolusi Konflik &amp; Multikultural</text>
+          <text x="210" y="158" textAnchor="middle" fill="#854D0E" fontSize="12.5" fontWeight="800">Mediasi · Arbitrase · Konsiliasi · Toleransi</text>
+          <text x="210" y="180" textAnchor="middle" fill="#059669" fontSize="12.5" fontWeight="900">Harmoni dalam Keberagaman!</text>
+          <text x="210" y="232" textAnchor="middle" fill="#713F12" fontSize="16.5" fontWeight="900">Konflik Sosial &amp; Harmoni Multikultural! ⚖️</text>
+        </svg>
+      );
+
+    case 'sma-geografi-sig':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#E0F2FE" />
+          {/* Left: Satellite Remote Sensing */}
+          <rect x="24" y="50" width="180" height="148" rx="20" fill="#1E1B4B" stroke="#38BDF8" strokeWidth="3.5" />
+          <text x="114" y="96" textAnchor="middle" fontSize="32">🛰️</text>
+          <path d="M114 110 L78 156 M114 110 L150 156" stroke="#FACC15" strokeWidth="3" strokeDasharray="5 5" />
+          <text x="114" y="176" textAnchor="middle" fill="#BAE6FD" fontSize="12.5" fontWeight="900">Penginderaan Jauh</text>
+
+          {/* Right: GIS Layers */}
+          <rect x="216" y="50" width="180" height="148" rx="20" fill="#FFFFFF" stroke="#0284C7" strokeWidth="3.5" />
+          <polygon points="248,96 306,76 364,96 306,116" fill="#34D399" stroke="#059669" strokeWidth="2.5" />
+          <polygon points="248,124 306,104 364,124 306,144" fill="#38BDF8" stroke="#0284C7" strokeWidth="2.5" />
+          <polygon points="248,152 306,132 364,152 306,172" fill="#FACC15" stroke="#CA8A04" strokeWidth="2.5" />
+          <text x="306" y="188" textAnchor="middle" fill="#0369A1" fontSize="12" fontWeight="900">Layer Overlay SIG</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#0C4A6E" fontSize="16.5" fontWeight="900">Konsep Geografi, Inderaja &amp; SIG! 🛰️🗺️</text>
+        </svg>
+      );
+
+    case 'sma-geografi-mitigasi':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#ECFDF5" />
+          {/* Left: Wallace & Weber */}
+          <rect x="24" y="50" width="180" height="148" rx="20" fill="#FFFFFF" stroke="#10B981" strokeWidth="3.5" />
+          <text x="114" y="96" textAnchor="middle" fontSize="28">🐅 | 🦎 | 🦘</text>
+          <text x="114" y="136" textAnchor="middle" fill="#065F46" fontSize="13.5" fontWeight="900">Garis Wallace &amp; Weber</text>
+          <text x="114" y="160" textAnchor="middle" fill="#047857" fontSize="11.5" fontWeight="800">Asiatis · Peralihan · Australis</text>
+
+          {/* Right: Disaster Mitigation */}
+          <rect x="216" y="50" width="180" height="148" rx="20" fill="#FFF1F2" stroke="#FB7185" strokeWidth="3.5" />
+          <text x="306" y="96" textAnchor="middle" fontSize="32">🌋 🌊 🛡️</text>
+          <text x="306" y="136" textAnchor="middle" fill="#9F1239" fontSize="13.5" fontWeight="900">Mitigasi Bencana</text>
+          <text x="306" y="160" textAnchor="middle" fill="#BE123C" fontSize="11.5" fontWeight="800">Pra · Saat · Pasca Bencana</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#065F46" fontSize="16.5" fontWeight="900">Biosfer Nusantara &amp; Mitigasi Bencana! 🌋🛡️</text>
+        </svg>
+      );
+
+    case 'sma-jepang-hiragana':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FFF1F2" />
+          {/* Hiragana A I U E O */}
+          {[
+            { x: 24, ch: 'あ', rm: 'a' },
+            { x: 100, ch: 'い', rm: 'i' },
+            { x: 176, ch: 'う', rm: 'u' },
+            { x: 252, ch: 'え', rm: 'e' },
+            { x: 328, ch: 'お', rm: 'o' },
+          ].map((k) => (
+            <g key={k.rm}>
+              <rect x={k.x} y="54" width="68" height="92" rx="18" fill="#FFFFFF" stroke="#FB7185" strokeWidth="3.5" />
+              <text x={k.x + 34} y="108" textAnchor="middle" fill="#BE123C" fontSize="36" fontWeight="900">{k.ch}</text>
+              <text x={k.x + 34} y="134" textAnchor="middle" fill="#7C3AED" fontSize="14" fontWeight="900">{k.rm}</text>
+            </g>
+          ))}
+          <rect x="34" y="166" width="352" height="54" rx="18" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="3.5" />
+          <text x="210" y="191" textAnchor="middle" fill="#5B21B6" fontSize="15.5" fontWeight="900">はじめまして！わたしは ブブ です。</text>
+          <text x="210" y="211" textAnchor="middle" fill="#6D28D9" fontSize="12" fontWeight="800">Hajimemashite! Watashi wa Bubu desu. 🌸</text>
+        </svg>
+      );
+
+    case 'sma-jepang-masu-te':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#F3E8FF" />
+          <rect x="28" y="48" width="364" height="150" rx="22" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="4" />
+          <text x="210" y="86" textAnchor="middle" fill="#BE123C" fontSize="19" fontWeight="900">🌸 将来の夢 (Shourai no Yume)</text>
+          <text x="210" y="120" textAnchor="middle" fill="#5B21B6" fontSize="16" fontWeight="900">～てください · ～てもいいです</text>
+          <text x="210" y="150" textAnchor="middle" fill="#0369A1" fontSize="15" fontWeight="900">～と思います (To omoimasu)</text>
+          <text x="210" y="180" textAnchor="middle" fill="#059669" fontSize="12.5" fontWeight="800">Bentuk ～て · Izin &amp; Larangan · Pendapat</text>
+          <text x="210" y="232" textAnchor="middle" fill="#5B21B6" fontSize="16.5" fontWeight="900">Bahasa Jepang SMA: Cita-Cita &amp; ～て! 🇯🇵🌸</text>
+        </svg>
+      );
   }
 };

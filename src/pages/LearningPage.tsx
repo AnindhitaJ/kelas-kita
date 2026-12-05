@@ -111,8 +111,9 @@ export const LearningPage: React.FC = () => {
     lesson ? getNarrationLangForSubject(lesson.subject) : 'id-ID'
   );
   const [speechSpeed, setSpeechSpeed] = useState<SpeechSpeed>('normal');
-  const isEnglishLesson = lesson?.subject === 'Bahasa Inggris';
-  const activeSpeechRate = isEnglishLesson ? SPEECH_SPEED_RATES[speechSpeed] : undefined;
+  const isForeignLangLesson =
+    lesson?.subject === 'Bahasa Inggris' || lesson?.subject === 'Bahasa Jepang';
+  const activeSpeechRate = isForeignLangLesson ? SPEECH_SPEED_RATES[speechSpeed] : undefined;
 
   const speechAvailable = isSpeechSupported();
 
@@ -597,22 +598,31 @@ export const LearningPage: React.FC = () => {
 
                     {speechAvailable && (
                       <div className="flex flex-wrap items-center gap-1.5">
-                        {lesson.subject === 'Bahasa Inggris' && (
+                        {(lesson.subject === 'Bahasa Inggris' ||
+                          lesson.subject === 'Bahasa Jepang') && (
                           <>
                             <button
                               type="button"
-                              onClick={() =>
-                                setNarrationLang((prev) => (prev === 'en-US' ? 'id-ID' : 'en-US'))
-                              }
+                              onClick={() => {
+                                const foreignLang: NarrationLang =
+                                  lesson.subject === 'Bahasa Jepang' ? 'ja-JP' : 'en-US';
+                                setNarrationLang((prev) =>
+                                  prev === foreignLang ? 'id-ID' : foreignLang
+                                );
+                              }}
                               className="px-2 py-0.5 rounded-lg bg-[#E0F2FE] border border-[#7DD3FC] text-[#0369A1] text-[11px] font-extrabold cursor-pointer touch-manipulation"
-                              title="Ganti bahasa suara Bubu (EN / ID)"
+                              title="Ganti bahasa suara Bubu"
                             >
-                              {narrationLang === 'en-US' ? '🇬🇧 EN' : '🇮🇩 ID'}
+                              {narrationLang === 'ja-JP'
+                                ? '🇯🇵 JP'
+                                : narrationLang === 'en-US'
+                                  ? '🇬🇧 EN'
+                                  : '🇮🇩 ID'}
                             </button>
 
                             <div
                               className="inline-flex items-center bg-[#FAF5FF] border border-[#DDD6FE] rounded-lg p-0.5"
-                              title="Atur kecepatan suara Bahasa Inggris"
+                              title="Atur kecepatan suara bahasa asing"
                             >
                               {(
                                 [

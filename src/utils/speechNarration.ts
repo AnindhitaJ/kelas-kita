@@ -3,7 +3,7 @@
 
 import type { Subject } from '../types/lesson';
 
-export type NarrationLang = 'id-ID' | 'en-US';
+export type NarrationLang = 'id-ID' | 'en-US' | 'ja-JP';
 export type SpeechSpeed = 'slow' | 'normal' | 'fast';
 
 export const SPEECH_SPEED_RATES: Record<SpeechSpeed, number> = {
@@ -64,7 +64,9 @@ export function stopNarration(): void {
 }
 
 export function getNarrationLangForSubject(subject: Subject): NarrationLang {
-  return subject === 'Bahasa Inggris' ? 'en-US' : 'id-ID';
+  if (subject === 'Bahasa Inggris') return 'en-US';
+  if (subject === 'Bahasa Jepang') return 'ja-JP';
+  return 'id-ID';
 }
 
 const ROBOTIC_VOICE_PATTERNS = [
@@ -105,12 +107,14 @@ function scoreVoice(voice: SpeechSynthesisVoice, lang: NarrationLang): number {
   if (/online/i.test(name)) score += 70;
   if (/enhanced|premium|siri/i.test(name)) score += 65;
 
-  // Specific friendly Indonesian & English voices
+  // Specific friendly Indonesian, English & Japanese voices
   if (lang === 'id-ID') {
     if (/gadis/i.test(name)) score += 90; // Microsoft Gadis Online (Natural)
     if (/google bahasa indonesia/i.test(name)) score += 95;
     if (/damayanti/i.test(name) && /enhanced|premium/i.test(name)) score += 60;
     else if (/damayanti/i.test(name)) score += 15;
+  } else if (lang === 'ja-JP') {
+    if (/nanami|keita|google 日本語|kyoko|o-ren|haruka/i.test(name)) score += 90;
   } else {
     if (/aria|jenny|ava|emma|samantha|google us english/i.test(name)) score += 80;
   }

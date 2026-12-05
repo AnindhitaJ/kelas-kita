@@ -181,8 +181,9 @@ export const ClassroomPlayer: React.FC<ClassroomPlayerProps> = ({
     getNarrationLangForSubject(lesson.subject)
   );
   const [speechSpeed, setSpeechSpeed] = useState<SpeechSpeed>('normal');
-  const isEnglishLesson = lesson.subject === 'Bahasa Inggris';
-  const activeSpeechRate = isEnglishLesson ? SPEECH_SPEED_RATES[speechSpeed] : undefined;
+  const isForeignLangLesson =
+    lesson.subject === 'Bahasa Inggris' || lesson.subject === 'Bahasa Jepang';
+  const activeSpeechRate = isForeignLangLesson ? SPEECH_SPEED_RATES[speechSpeed] : undefined;
 
   const speechAvailable = isSpeechSupported();
 
@@ -684,10 +685,10 @@ export const ClassroomPlayer: React.FC<ClassroomPlayerProps> = ({
 
                 {speechAvailable && (
                   <div className="flex flex-wrap items-center gap-1.5 shrink-0">
-                    {isEnglishLesson && (
+                    {isForeignLangLesson && (
                       <div
                         className="inline-flex items-center bg-[#FAF5FF] border-2 border-[#DDD6FE] rounded-xl p-0.5"
-                        title="Atur kecepatan suara Bahasa Inggris"
+                        title="Atur kecepatan suara bahasa asing"
                       >
                         {(
                           [

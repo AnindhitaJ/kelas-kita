@@ -13,7 +13,10 @@ export type Subject =
   | 'Fisika'
   | 'Kimia'
   | 'Ekonomi'
-  | 'Sejarah';
+  | 'Sejarah'
+  | 'Sosiologi'
+  | 'Geografi'
+  | 'Bahasa Jepang';
 
 export type SubjectType = Subject;
 
@@ -169,7 +172,13 @@ export type IllustrationKey =
   | 'sd6-form-eksplanasi'
   | 'sd6-bio-argument'
   | 'sd6-past-holiday'
-  | 'sd6-future-dreams';
+  | 'sd6-future-dreams'
+  | 'sma-sosiologi-interaksi'
+  | 'sma-sosiologi-konflik'
+  | 'sma-geografi-sig'
+  | 'sma-geografi-mitigasi'
+  | 'sma-jepang-hiragana'
+  | 'sma-jepang-masu-te';
 
 export interface MultipleChoiceOption {
   id: string;
@@ -259,7 +268,7 @@ export interface LessonScene {
   backgroundTheme: BackgroundTheme;
   characterExpression: KikiExpression;
   dialogueText: string;
-  speechLang?: 'id-ID' | 'en-US';
+  speechLang?: 'id-ID' | 'en-US' | 'ja-JP';
   teacherPrompt?: string; // Optional discussion cue shown only in Classroom Mode (Guru)
   mainContent: SceneMainContent;
   visualIllustration: IllustrationKey;
