@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { UserProvider } from './context/UserContext';
 import { Navbar } from './components/ui/Navbar';
@@ -11,6 +12,11 @@ import { ResultPage } from './pages/ResultPage';
 
 function AppShell() {
   const location = useLocation();
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: 'instant' as ScrollBehavior });
+  }, [location.pathname]);
+
   const isImmersivePlayer =
     location.pathname.endsWith('/kelas') ||
     location.pathname.startsWith('/kelas/') ||
