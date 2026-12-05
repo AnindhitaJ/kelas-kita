@@ -141,7 +141,14 @@ export type IllustrationKey =
   | 'sd2-shapes-ruler'
   | 'sd2-feelings'
   | 'sd2-eco-fable'
-  | 'sd2-animals-home';
+  | 'sd2-animals-home'
+  | 'sd3-thousands'
+  | 'sd3-angles-perimeter'
+  | 'sd3-metamorphosis'
+  | 'sd3-energy-map'
+  | 'sd3-main-idea'
+  | 'sd3-food-hobbies'
+  | 'sd3-school-days';
 
 export interface MultipleChoiceOption {
   id: string;

@@ -2057,5 +2057,161 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
           <text x="210" y="232" textAnchor="middle" fill="#0369A1" fontSize="17" fontWeight="900">Animals &amp; Rooms at Home! 🏠🐾</text>
         </svg>
       );
+
+    case 'sd3-thousands':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FEF9C3" />
+          {[
+            { x: 24, num: '4', label: 'Ratusan', sub: '400', bg: '#F3E8FF', stroke: '#7C3AED', fg: '#5B21B6' },
+            { x: 152, num: '7', label: 'Puluhan', sub: '70', bg: '#E0F2FE', stroke: '#0284C7', fg: '#0369A1' },
+            { x: 280, num: '5', label: 'Satuan', sub: '5', bg: '#D1FAE5', stroke: '#059669', fg: '#065F46' },
+          ].map((c) => (
+            <g key={c.label}>
+              <rect x={c.x} y="54" width="116" height="132" rx="20" fill={c.bg} stroke={c.stroke} strokeWidth="4" />
+              <text x={c.x + 58} y="114" textAnchor="middle" fill={c.fg} fontSize="46" fontWeight="900">{c.num}</text>
+              <text x={c.x + 58} y="144" textAnchor="middle" fill={c.fg} fontSize="14" fontWeight="900">{c.label}</text>
+              <text x={c.x + 58} y="168" textAnchor="middle" fill={c.fg} fontSize="13" fontWeight="800">({c.sub})</text>
+            </g>
+          ))}
+          <text x="210" y="226" textAnchor="middle" fill="#713F12" fontSize="17" fontWeight="900">400 + 70 + 5 = 475 (Bilangan sampai 1.000)</text>
+        </svg>
+      );
+
+    case 'sd3-angles-perimeter':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#EEF2FF" />
+          {/* Acute Angle */}
+          <rect x="22" y="54" width="116" height="142" rx="18" fill="#FFFFFF" stroke="#10B981" strokeWidth="3.5" />
+          <path d="M52 150 H112 M52 150 L96 96" stroke="#059669" strokeWidth="5" strokeLinecap="round" />
+          <path d="M74 150 A22 22 0 0 0 68 130" stroke="#F59E0B" strokeWidth="3.5" />
+          <text x="80" y="180" textAnchor="middle" fill="#065F46" fontSize="13.5" fontWeight="900">Lancip (&lt;90°)</text>
+
+          {/* Right Angle */}
+          <rect x="152" y="54" width="116" height="142" rx="18" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="3.5" />
+          <path d="M180 150 H242 M180 150 V92" stroke="#5B21B6" strokeWidth="5" strokeLinecap="round" />
+          <rect x="180" y="132" width="18" height="18" stroke="#FB7185" strokeWidth="3" />
+          <text x="210" y="180" textAnchor="middle" fill="#5B21B6" fontSize="13.5" fontWeight="900">Siku-Siku (90°)</text>
+
+          {/* Obtuse Angle */}
+          <rect x="282" y="54" width="116" height="142" rx="18" fill="#FFFFFF" stroke="#FB7185" strokeWidth="3.5" />
+          <path d="M332 150 H384 M332 150 L298 102" stroke="#BE123C" strokeWidth="5" strokeLinecap="round" />
+          <path d="M354 150 A22 22 0 0 0 320 132" stroke="#38BDF8" strokeWidth="3.5" />
+          <text x="340" y="180" textAnchor="middle" fill="#9F1239" fontSize="13.5" fontWeight="900">Tumpul (&gt;90°)</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#312E81" fontSize="16.5" fontWeight="900">Jenis Sudut &amp; Keliling Bangun Datar! 📐</text>
+        </svg>
+      );
+
+    case 'sd3-metamorphosis':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#ECFDF5" />
+          {[
+            { x: 24, emoji: '🥚', label: '1. Telur', bg: '#FEF9C3', stroke: '#CA8A04' },
+            { x: 122, emoji: '🐛', label: '2. Ulat', bg: '#D1FAE5', stroke: '#059669' },
+            { x: 220, emoji: '🫘', label: '3. Kepompong', bg: '#E0F2FE', stroke: '#0284C7' },
+            { x: 318, emoji: '🦋', label: '4. Kupu-kupu', bg: '#FCE7F3', stroke: '#DB2777' },
+          ].map((step, idx) => (
+            <g key={step.label}>
+              <rect x={step.x} y="66" width="80" height="114" rx="18" fill={step.bg} stroke={step.stroke} strokeWidth="3.5" />
+              <text x={step.x + 40} y="118" textAnchor="middle" fontSize="34">{step.emoji}</text>
+              <text x={step.x + 40} y="156" textAnchor="middle" fill="#1E293B" fontSize="11" fontWeight="900">{step.label}</text>
+              {idx < 3 && (
+                <text x={step.x + 89} y="126" textAnchor="middle" fill="#059669" fontSize="18" fontWeight="900">→</text>
+              )}
+            </g>
+          ))}
+          <text x="210" y="226" textAnchor="middle" fill="#065F46" fontSize="17" fontWeight="900">Metamorfosis Sempurna Kupu-Kupu! 🦋</text>
+        </svg>
+      );
+
+    case 'sd3-energy-map':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FEF3C7" />
+          {/* Left: Sun & Wind Energy */}
+          <rect x="24" y="50" width="180" height="148" rx="20" fill="#FFFFFF" stroke="#F59E0B" strokeWidth="3.5" />
+          <circle cx="80" cy="108" r="24" fill="#FACC15" stroke="#EA580C" strokeWidth="3.5" />
+          <text x="148" y="116" textAnchor="middle" fontSize="34">⚡</text>
+          <text x="114" y="160" textAnchor="middle" fill="#92400E" fontSize="13.5" fontWeight="900">Cahaya · Panas · Listrik</text>
+          <text x="114" y="180" textAnchor="middle" fill="#B45309" fontSize="12" fontWeight="800">Sumber Energi</text>
+
+          {/* Right: Compass & Simple Denah */}
+          <rect x="216" y="50" width="180" height="148" rx="20" fill="#E0F2FE" stroke="#0284C7" strokeWidth="3.5" />
+          <circle cx="306" cy="116" r="36" fill="#FFFFFF" stroke="#0284C7" strokeWidth="3" />
+          <text x="306" y="96" textAnchor="middle" fill="#BE123C" fontSize="13" fontWeight="900">U</text>
+          <text x="306" y="144" textAnchor="middle" fill="#0369A1" fontSize="13" fontWeight="900">S</text>
+          <text x="282" y="121" textAnchor="middle" fill="#0369A1" fontSize="13" fontWeight="900">B</text>
+          <text x="330" y="121" textAnchor="middle" fill="#0369A1" fontSize="13" fontWeight="900">T</text>
+          <polygon points="306,102 312,116 306,130 300,116" fill="#FB7185" />
+          <text x="306" y="178" textAnchor="middle" fill="#0369A1" fontSize="12.5" fontWeight="900">Arah Mata Angin &amp; Denah</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#78350F" fontSize="16.5" fontWeight="900">Energi Sekitarku &amp; Membaca Denah! ☀️🧭</text>
+        </svg>
+      );
+
+    case 'sd3-main-idea':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FFF1F2" />
+          {/* Paragraph Card */}
+          <rect x="36" y="52" width="348" height="146" rx="22" fill="#FFFFFF" stroke="#FB7185" strokeWidth="4" />
+          {/* Highlighted Main Idea Bar */}
+          <rect x="56" y="72" width="308" height="32" rx="10" fill="#FEF08A" stroke="#CA8A04" strokeWidth="2.5" />
+          <text x="210" y="93" textAnchor="middle" fill="#854D0E" fontSize="13.5" fontWeight="900">⭐ IDE POKOK (Kalimat Utama)</text>
+          {/* Supporting Sentences */}
+          <rect x="56" y="118" width="286" height="16" rx="8" fill="#E2E8F0" />
+          <rect x="56" y="144" width="254" height="16" rx="8" fill="#E2E8F0" />
+          <text x="210" y="182" textAnchor="middle" fill="#64748B" fontSize="12" fontWeight="800">+ Kalimat Pendukung / Penjelas</text>
+          <text x="210" y="232" textAnchor="middle" fill="#9F1239" fontSize="16.5" fontWeight="900">Ide Pokok Paragraf &amp; Poster Keren! 💡📢</text>
+        </svg>
+      );
+
+    case 'sd3-food-hobbies':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FEF9C3" />
+          {/* Left: Food & Drinks */}
+          <rect x="24" y="52" width="180" height="146" rx="20" fill="#FFFFFF" stroke="#FB7185" strokeWidth="3.5" />
+          <text x="114" y="102" textAnchor="middle" fontSize="34">🍛 🍜</text>
+          <text x="114" y="142" textAnchor="middle" fontSize="30">🧃 🥛</text>
+          <text x="114" y="178" textAnchor="middle" fill="#BE123C" fontSize="13.5" fontWeight="900">Food &amp; Drinks</text>
+
+          {/* Right: Hobbies */}
+          <rect x="216" y="52" width="180" height="146" rx="20" fill="#E0F2FE" stroke="#0284C7" strokeWidth="3.5" />
+          <text x="306" y="102" textAnchor="middle" fontSize="34">⚽ 🎨</text>
+          <text x="306" y="142" textAnchor="middle" fontSize="30">🏊 📚</text>
+          <text x="306" y="178" textAnchor="middle" fill="#0369A1" fontSize="13.5" fontWeight="900">My Fun Hobbies</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#713F12" fontSize="17" fontWeight="900">Food, Drinks &amp; Hobbies! 🍛⚽</text>
+        </svg>
+      );
+
+    case 'sd3-school-days':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#F3E8FF" />
+          {/* Calendar Header */}
+          <rect x="34" y="50" width="352" height="146" rx="22" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="4" />
+          <rect x="34" y="50" width="352" height="38" rx="16" fill="#7C3AED" />
+          <text x="210" y="75" textAnchor="middle" fill="#FFFFFF" fontSize="15" fontWeight="900">MONDAY · TUESDAY · WEDNESDAY · FRIDAY</text>
+          {/* Subject Badges */}
+          <rect x="54" y="106" width="96" height="68" rx="14" fill="#FEF9C3" stroke="#CA8A04" strokeWidth="3" />
+          <text x="102" y="136" textAnchor="middle" fontSize="22">🧮</text>
+          <text x="102" y="160" textAnchor="middle" fill="#854D0E" fontSize="12.5" fontWeight="900">Math</text>
+
+          <rect x="162" y="106" width="96" height="68" rx="14" fill="#D1FAE5" stroke="#059669" strokeWidth="3" />
+          <text x="210" y="136" textAnchor="middle" fontSize="22">🔬</text>
+          <text x="210" y="160" textAnchor="middle" fill="#065F46" fontSize="12.5" fontWeight="900">Science</text>
+
+          <rect x="270" y="106" width="96" height="68" rx="14" fill="#E0F2FE" stroke="#0284C7" strokeWidth="3" />
+          <text x="318" y="136" textAnchor="middle" fontSize="22">🎨</text>
+          <text x="318" y="160" textAnchor="middle" fill="#0369A1" fontSize="12.5" fontWeight="900">Art</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#5B21B6" fontSize="17" fontWeight="900">Days of the Week &amp; School Subjects! 🏫</text>
+        </svg>
+      );
   }
 };
