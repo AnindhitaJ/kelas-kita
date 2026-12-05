@@ -181,7 +181,49 @@ function splitIntoSentences(text: string): string[] {
 }
 
 /**
- * Speaks text as Bubu with natural, warm intonation (avoiding metallic high-pitch distortion).
+ * Computes lively, expressive pitch/rate per sentence so Bubu sounds energetic instead of flat.
+ */
+function getSentenceProsody(
+  sentence: string,
+  basePitch: number,
+  baseRate: number
+): { pitch: number; rate: number; pauseMs: number } {
+  const trimmed = sentence.trim();
+  const isExclamation = trimmed.endsWith('!');
+  const isQuestion = trimmed.endsWith('?');
+  const hasCheerfulCue = /^(halo|hai|yuk|ayo|wah|wow|yeay|hebat|keren|mantap|siap|bagus|selamat|horay|asik)/i.test(
+    trimmed
+  );
+
+  let pitch = basePitch;
+  let rate = baseRate;
+  let pauseMs = 85;
+
+  if (isExclamation) {
+    pitch += 0.07;
+    rate += 0.04;
+    pauseMs = 65;
+  } else if (isQuestion) {
+    pitch += 0.04;
+    rate -= 0.01;
+    pauseMs = 100;
+  }
+
+  if (hasCheerfulCue) {
+    pitch += 0.04;
+    rate += 0.02;
+  }
+
+  // Clamp within natural non-chipmunk bounds
+  return {
+    pitch: Math.min(1.24, Math.max(0.95, Number(pitch.toFixed(2)))),
+    rate: Math.min(1.24, Math.max(0.95, Number(rate.toFixed(2)))),
+    pauseMs,
+  };
+}
+
+/**
+ * Speaks text as Bubu with cheerful, energetic intonation (avoiding flat or metallic delivery).
  */
 export function speakAsKiki(text: string, options: SpeakOptions = {}): void {
   if (!isSpeechSupported() || !text.trim()) {
@@ -205,9 +247,9 @@ export function speakAsKiki(text: string, options: SpeakOptions = {}): void {
     preferredVoice && /natural|neural|google|online|enhanced|premium|siri/i.test(preferredVoice.name)
   );
 
-  // Keep pitch close to 1.0 so the voice stays warm & human instead of robotic/metallic
-  const pitch = options.pitch ?? (isNeuralVoice ? 1.04 : 1.02);
-  const rate = options.rate ?? (isNeuralVoice ? 0.98 : 0.96);
+  // Lively, friendly tempo & bright pitch so Bubu sounds enthusiastic (not sleepy or robotic)
+  const basePitch = options.pitch ?? (isNeuralVoice ? 1.12 : 1.10);
+  const baseRate = options.rate ?? (isNeuralVoice ? 1.10 : 1.08);
 
   let started = false;
 
@@ -218,10 +260,13 @@ export function speakAsKiki(text: string, options: SpeakOptions = {}): void {
       return;
     }
 
-    const utterance = new SpeechSynthesisUtterance(sentences[index]);
+    const chunkText = sentences[index];
+    const prosody = getSentenceProsody(chunkText, basePitch, baseRate);
+
+    const utterance = new SpeechSynthesisUtterance(chunkText);
     utterance.lang = preferredVoice?.lang ?? lang;
-    utterance.pitch = pitch;
-    utterance.rate = rate;
+    utterance.pitch = prosody.pitch;
+    utterance.rate = prosody.rate;
     utterance.volume = 1;
 
     if (preferredVoice) {
@@ -239,10 +284,10 @@ export function speakAsKiki(text: string, options: SpeakOptions = {}): void {
     utterance.onend = () => {
       if (token !== activeSpeechToken) return;
       if (index + 1 < sentences.length) {
-        // Gentle natural breath pause between sentences
+        // Snappy, natural breath pause between sentences
         pauseTimerId = window.setTimeout(() => {
           speakChunk(index + 1);
-        }, 160);
+        }, prosody.pauseMs);
       } else {
         options.onEnd?.();
       }
