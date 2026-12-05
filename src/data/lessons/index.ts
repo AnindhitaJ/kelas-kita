@@ -7,6 +7,13 @@ import { sd1BindoS1HurufLesson } from './sd/sd1-bindo-s1-huruf';
 import { sd1BindoS2CeritaLesson } from './sd/sd1-bindo-s2-cerita';
 import { sd1InggrisS1GreetingsLesson } from './sd/sd1-inggris-s1-greetings';
 import { sd1InggrisS2ColorsFamilyLesson } from './sd/sd1-inggris-s2-colors-family';
+import { sd2MtkS1PuluhanLesson } from './sd/sd2-mtk-s1-puluhan';
+import { sd2MtkS1PerkalianLesson } from './sd/sd2-mtk-s1-perkalian';
+import { sd2MtkS2PecahanUangLesson } from './sd/sd2-mtk-s2-pecahan-uang';
+import { sd2MtkS2BangunPolaLesson } from './sd/sd2-mtk-s2-bangun-pola';
+import { sd2BindoS1PerasaanLesson } from './sd/sd2-bindo-s1-perasaan';
+import { sd2BindoS2FabelJagaLesson } from './sd/sd2-bindo-s2-fabel-jaga';
+import { sd2InggrisS1AnimalsHomeLesson } from './sd/sd2-inggris-s1-animals-home';
 import { sd2InggrisS2DailyLesson } from './sd/sd2-inggris-s2-daily';
 import { sd3BindoS1CeritaLesson } from './sd/sd3-bindo-s1-cerita';
 import { sd4IpasS1TumbuhanLesson } from './sd/sd4-ipas-s1-tumbuhan';
@@ -54,8 +61,16 @@ export const FULL_LESSONS: Lesson[] = [
   sd1BindoS2CeritaLesson,
   sd1InggrisS1GreetingsLesson,
   sd1InggrisS2ColorsFamilyLesson,
-  // SD Kelas 2–6 (5 materi lengkap 18 scene · 4 babak)
+  // SD Kelas 2 (8 materi lengkap 18 scene · 4 babak — 0 Preview Silabus)
+  sd2MtkS1PuluhanLesson,
+  sd2MtkS1PerkalianLesson,
+  sd2MtkS2PecahanUangLesson,
+  sd2MtkS2BangunPolaLesson,
+  sd2BindoS1PerasaanLesson,
+  sd2BindoS2FabelJagaLesson,
+  sd2InggrisS1AnimalsHomeLesson,
   sd2InggrisS2DailyLesson,
+  // SD Kelas 3–6 (4 materi lengkap 18 scene · 4 babak)
   sd3BindoS1CeritaLesson,
   sd4IpasS1TumbuhanLesson,
   sd5MtkS1PecahanLesson,
@@ -97,6 +112,13 @@ export {
   sd1BindoS2CeritaLesson,
   sd1InggrisS1GreetingsLesson,
   sd1InggrisS2ColorsFamilyLesson,
+  sd2MtkS1PuluhanLesson,
+  sd2MtkS1PerkalianLesson,
+  sd2MtkS2PecahanUangLesson,
+  sd2MtkS2BangunPolaLesson,
+  sd2BindoS1PerasaanLesson,
+  sd2BindoS2FabelJagaLesson,
+  sd2InggrisS1AnimalsHomeLesson,
   sd2InggrisS2DailyLesson,
   sd3BindoS1CeritaLesson,
   sd4IpasS1TumbuhanLesson,
