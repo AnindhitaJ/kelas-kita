@@ -59,8 +59,14 @@ import { smp9MtkS2TransformasiLesson } from './smp9/smp9-mtk-s2-transformasi';
 import { smp9IpaS2ListrikDinamisLesson } from './smp9/smp9-ipa-s2-listrik-dinamis';
 import { sma10MtkS1EksponenLesson } from './sma10/sma10-mtk-s1-eksponen';
 import { sma10IpaS1VirusLesson } from './sma10/sma10-ipa-s1-virus';
+import { sma10SosS1InteraksiLesson } from './sma10/sma10-sos-s1-interaksi';
+import { sma10GeoS1DasarSigLesson } from './sma10/sma10-geo-s1-dasar-sig';
+import { sma10JpnS1HajimemashiteLesson } from './sma10/sma10-jpn-s1-hajimemashite';
 import { sma11EkoS2InflasiLesson } from './sma11/sma11-eko-s2-inflasi';
+import { sma11SosS2MultikulturalLesson } from './sma11/sma11-sos-s2-multikultural';
+import { sma11GeoS2MitigasiLesson } from './sma11/sma11-geo-s2-mitigasi';
 import { sma12MtkS1KombinatorikaLesson } from './sma12/sma12-mtk-s1-kombinatorika';
+import { sma12JpnS1YumeTeLesson } from './sma12/sma12-jpn-s1-yume-te';
 import { buildSyllabusPreviewLessons } from '../curriculumMap';
 
 export const SUBJECTS: Subject[] = [
@@ -75,6 +81,9 @@ export const SUBJECTS: Subject[] = [
   'Kimia',
   'Ekonomi',
   'Sejarah',
+  'Sosiologi',
+  'Geografi',
+  'Bahasa Jepang',
 ];
 
 export const GRADES: GradeLevel[] = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
@@ -147,11 +156,17 @@ export const FULL_LESSONS: Lesson[] = [
   // SMP Kelas 9 (2 materi lengkap 18 scene · 4 babak)
   smp9MtkS2TransformasiLesson,
   smp9IpaS2ListrikDinamisLesson,
-  // SMA Kelas 10, 11, 12 (4 materi lengkap 18 scene · 4 babak)
+  // SMA Kelas 10, 11, 12 (10 materi lengkap 18 halaman · 4 babak)
   sma10MtkS1EksponenLesson,
   sma10IpaS1VirusLesson,
+  sma10SosS1InteraksiLesson,
+  sma10GeoS1DasarSigLesson,
+  sma10JpnS1HajimemashiteLesson,
   sma11EkoS2InflasiLesson,
+  sma11SosS2MultikulturalLesson,
+  sma11GeoS2MitigasiLesson,
   sma12MtkS1KombinatorikaLesson,
+  sma12JpnS1YumeTeLesson,
 ];
 
 export const SYLLABUS_PREVIEW_LESSONS: Lesson[] = buildSyllabusPreviewLessons();
@@ -223,6 +238,12 @@ export {
   smp9IpaS2ListrikDinamisLesson,
   sma10MtkS1EksponenLesson,
   sma10IpaS1VirusLesson,
+  sma10SosS1InteraksiLesson,
+  sma10GeoS1DasarSigLesson,
+  sma10JpnS1HajimemashiteLesson,
   sma11EkoS2InflasiLesson,
+  sma11SosS2MultikulturalLesson,
+  sma11GeoS2MitigasiLesson,
   sma12MtkS1KombinatorikaLesson,
+  sma12JpnS1YumeTeLesson,
 };
