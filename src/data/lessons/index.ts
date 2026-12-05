@@ -15,7 +15,14 @@ import { sd2BindoS1PerasaanLesson } from './sd/sd2-bindo-s1-perasaan';
 import { sd2BindoS2FabelJagaLesson } from './sd/sd2-bindo-s2-fabel-jaga';
 import { sd2InggrisS1AnimalsHomeLesson } from './sd/sd2-inggris-s1-animals-home';
 import { sd2InggrisS2DailyLesson } from './sd/sd2-inggris-s2-daily';
+import { sd3MtkS1Cacah1000Lesson } from './sd/sd3-mtk-s1-cacah1000';
+import { sd3MtkS2BangunDataLesson } from './sd/sd3-mtk-s2-bangun-data';
+import { sd3IpasS1HewanEkosistemLesson } from './sd/sd3-ipas-s1-hewan-ekosistem';
+import { sd3IpasS2EnergiDenahLesson } from './sd/sd3-ipas-s2-energi-denah';
 import { sd3BindoS1CeritaLesson } from './sd/sd3-bindo-s1-cerita';
+import { sd3BindoS2IdePokokPosterLesson } from './sd/sd3-bindo-s2-idepokok-poster';
+import { sd3InggrisS1FoodHobbiesLesson } from './sd/sd3-inggris-s1-food-hobbies';
+import { sd3InggrisS2DaysSchoolLesson } from './sd/sd3-inggris-s2-days-school';
 import { sd4IpasS1TumbuhanLesson } from './sd/sd4-ipas-s1-tumbuhan';
 import { sd5MtkS1PecahanLesson } from './sd/sd5-mtk-s1-pecahan';
 import { sd6IpasS1TataSuryaLesson } from './sd/sd6-ipas-s1-tatasurya';
@@ -70,8 +77,16 @@ export const FULL_LESSONS: Lesson[] = [
   sd2BindoS2FabelJagaLesson,
   sd2InggrisS1AnimalsHomeLesson,
   sd2InggrisS2DailyLesson,
-  // SD Kelas 3–6 (4 materi lengkap 18 scene · 4 babak)
+  // SD Kelas 3 (8 materi lengkap 18 scene · 4 babak — 0 Preview Silabus)
+  sd3MtkS1Cacah1000Lesson,
+  sd3MtkS2BangunDataLesson,
+  sd3IpasS1HewanEkosistemLesson,
+  sd3IpasS2EnergiDenahLesson,
   sd3BindoS1CeritaLesson,
+  sd3BindoS2IdePokokPosterLesson,
+  sd3InggrisS1FoodHobbiesLesson,
+  sd3InggrisS2DaysSchoolLesson,
+  // SD Kelas 4–6 (3 materi lengkap 18 scene · 4 babak)
   sd4IpasS1TumbuhanLesson,
   sd5MtkS1PecahanLesson,
   sd6IpasS1TataSuryaLesson,
@@ -120,7 +135,14 @@ export {
   sd2BindoS2FabelJagaLesson,
   sd2InggrisS1AnimalsHomeLesson,
   sd2InggrisS2DailyLesson,
+  sd3MtkS1Cacah1000Lesson,
+  sd3MtkS2BangunDataLesson,
+  sd3IpasS1HewanEkosistemLesson,
+  sd3IpasS2EnergiDenahLesson,
   sd3BindoS1CeritaLesson,
+  sd3BindoS2IdePokokPosterLesson,
+  sd3InggrisS1FoodHobbiesLesson,
+  sd3InggrisS2DaysSchoolLesson,
   sd4IpasS1TumbuhanLesson,
   sd5MtkS1PecahanLesson,
   sd6IpasS1TataSuryaLesson,
