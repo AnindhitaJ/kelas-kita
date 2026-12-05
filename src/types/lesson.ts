@@ -162,7 +162,14 @@ export type IllustrationKey =
   | 'sd5-majas-nonfiksi'
   | 'sd5-email-speech'
   | 'sd5-taste-price'
-  | 'sd5-health-compare';
+  | 'sd5-health-compare'
+  | 'sd6-ratio-fraction'
+  | 'sd6-volume-prob'
+  | 'sd6-renewable-proklamasi'
+  | 'sd6-form-interview'
+  | 'sd6-proverb-review'
+  | 'sd6-past-tense'
+  | 'sd6-future-dreams';
 
 export interface MultipleChoiceOption {
   id: string;

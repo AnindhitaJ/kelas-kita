@@ -32,6 +32,13 @@ import { sd4BindoS2InfografikMajasLesson } from './sd/sd4-bindo-s2-infografik-ma
 import { sd4InggrisS1DoingNumbersLesson } from './sd/sd4-inggris-s1-doing-numbers';
 import { sd4InggrisS2TimeTransportLesson } from './sd/sd4-inggris-s2-time-transport';
 import { sd5MtkS1PecahanLesson } from './sd/sd5-mtk-s1-pecahan';
+import { sd5MtkS2SudutDataLesson } from './sd/sd5-mtk-s2-sudut-data';
+import { sd5IpasS1CahayaEkosistemLesson } from './sd/sd5-ipas-s1-cahaya-ekosistem';
+import { sd5IpasS2OrganPetaLesson } from './sd/sd5-ipas-s2-organ-peta';
+import { sd5BindoS1SinonimMajasLesson } from './sd/sd5-bindo-s1-sinonim-majas';
+import { sd5BindoS2SurelPidatoLesson } from './sd/sd5-bindo-s2-surel-pidato';
+import { sd5InggrisS1TastePricesLesson } from './sd/sd5-inggris-s1-taste-prices';
+import { sd5InggrisS2HealthCompareLesson } from './sd/sd5-inggris-s2-health-compare';
 import { sd6IpasS1TataSuryaLesson } from './sd/sd6-ipas-s1-tatasurya';
 import { smp7MtkS1AljabarLesson } from './smp7/smp7-mtk-s1-aljabar';
 import { smp7IpaS1ZatLesson } from './smp7/smp7-ipa-s1-zat';
@@ -102,8 +109,16 @@ export const FULL_LESSONS: Lesson[] = [
   sd4BindoS2InfografikMajasLesson,
   sd4InggrisS1DoingNumbersLesson,
   sd4InggrisS2TimeTransportLesson,
-  // SD Kelas 5–6 (2 materi lengkap 18 scene · 4 babak)
+  // SD Kelas 5 (8 materi lengkap 18 scene · 4 babak — 0 Preview Silabus)
   sd5MtkS1PecahanLesson,
+  sd5MtkS2SudutDataLesson,
+  sd5IpasS1CahayaEkosistemLesson,
+  sd5IpasS2OrganPetaLesson,
+  sd5BindoS1SinonimMajasLesson,
+  sd5BindoS2SurelPidatoLesson,
+  sd5InggrisS1TastePricesLesson,
+  sd5InggrisS2HealthCompareLesson,
+  // SD Kelas 6 (1 materi lengkap 18 scene · 4 babak)
   sd6IpasS1TataSuryaLesson,
   // SMP Kelas 7 (6 materi lengkap: 2× 18 scene + 4× 8 scene)
   smp7MtkS1AljabarLesson,
@@ -167,6 +182,13 @@ export {
   sd4InggrisS1DoingNumbersLesson,
   sd4InggrisS2TimeTransportLesson,
   sd5MtkS1PecahanLesson,
+  sd5MtkS2SudutDataLesson,
+  sd5IpasS1CahayaEkosistemLesson,
+  sd5IpasS2OrganPetaLesson,
+  sd5BindoS1SinonimMajasLesson,
+  sd5BindoS2SurelPidatoLesson,
+  sd5InggrisS1TastePricesLesson,
+  sd5InggrisS2HealthCompareLesson,
   sd6IpasS1TataSuryaLesson,
   smp7MtkS1AljabarLesson,
   smp7IpaS1ZatLesson,
