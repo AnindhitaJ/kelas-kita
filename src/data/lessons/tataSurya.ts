@@ -38,7 +38,7 @@ export const tataSuryaLesson: Lesson = {
         'Ajak siswa menghitung mundur 3-2-1 bersama-sama sebelum klik tombol Lanjut agar suasana kelas langsung hidup!',
       mainContent: {
         heading: 'Selamat Datang di Tata Surya!',
-        subheading: 'IPA Kelas 6 • 8 Scene Petualangan',
+        subheading: 'IPA Kelas 6 • 8 Halaman Petualangan',
         body: 'Di angkasa luas yang gelap dan berkilau, ada satu keluarga raksasa bernama Tata Surya. Di sanalah rumah kita, Planet Bumi, berada!',
         highlightFact:
           'Tahukah kamu? Cahaya Matahari butuh sekitar 8 menit untuk sampai ke mata kita di Bumi!',

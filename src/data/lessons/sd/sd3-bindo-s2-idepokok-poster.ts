@@ -37,7 +37,7 @@ export const sd3BindoS2IdePokokPosterLesson: Lesson = {
       teacherPrompt: 'Tanyakan siswa: kalau diminta merangkum film kesukaan dalam 1 kalimat saja, apa intinya?',
       mainContent: {
         heading: 'Ide Pokok, Aktif-Pasif & Poster',
-        subheading: 'Bahasa Indonesia Kelas 3 SD • 18 Scene Seru',
+        subheading: 'Bahasa Indonesia Kelas 3 SD • 18 Halaman Seru',
         body: 'Ide pokok adalah gagasan inti yang dibahas dalam seluruh paragraf!',
       },
       visualIllustration: 'sd3-main-idea',

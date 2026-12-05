@@ -36,9 +36,11 @@ import {
 import {
   getNarrationLangForSubject,
   isSpeechSupported,
+  SPEECH_SPEED_RATES,
   speakAsKiki,
   stopNarration,
   type NarrationLang,
+  type SpeechSpeed,
 } from '../../utils/speechNarration';
 import { KikiMascot } from '../ui/KikiMascot';
 import { TactileButton } from '../ui/TactileButton';
@@ -178,6 +180,9 @@ export const ClassroomPlayer: React.FC<ClassroomPlayerProps> = ({
   const [narrationLang] = useState<NarrationLang>(() =>
     getNarrationLangForSubject(lesson.subject)
   );
+  const [speechSpeed, setSpeechSpeed] = useState<SpeechSpeed>('normal');
+  const isEnglishLesson = lesson.subject === 'Bahasa Inggris';
+  const activeSpeechRate = isEnglishLesson ? SPEECH_SPEED_RATES[speechSpeed] : undefined;
 
   const speechAvailable = isSpeechSupported();
 
@@ -205,10 +210,27 @@ export const ClassroomPlayer: React.FC<ClassroomPlayerProps> = ({
     }
     speakAsKiki(currentScene.dialogueText, {
       lang: effectiveNarrationLang,
+      rate: activeSpeechRate,
       onStart: () => setIsSpeaking(true),
       onEnd: () => setIsSpeaking(false),
     });
-  }, [currentScene.dialogueText, effectiveNarrationLang, isSpeaking]);
+  }, [activeSpeechRate, currentScene.dialogueText, effectiveNarrationLang, isSpeaking]);
+
+  const handleChangeSpeechSpeed = useCallback(
+    (nextSpeed: SpeechSpeed) => {
+      playPop();
+      setSpeechSpeed(nextSpeed);
+      if (isSpeaking) {
+        speakAsKiki(currentScene.dialogueText, {
+          lang: effectiveNarrationLang,
+          rate: SPEECH_SPEED_RATES[nextSpeed],
+          onStart: () => setIsSpeaking(true),
+          onEnd: () => setIsSpeaking(false),
+        });
+      }
+    },
+    [currentScene.dialogueText, effectiveNarrationLang, isSpeaking]
+  );
 
   // Stop speech when scene changes or unmounts; optionally auto-read; play fanfare on completion
   useEffect(() => {
@@ -222,6 +244,7 @@ export const ClassroomPlayer: React.FC<ClassroomPlayerProps> = ({
     if (autoRead && speechAvailable) {
       speakAsKiki(currentScene.dialogueText, {
         lang: effectiveNarrationLang,
+        rate: activeSpeechRate,
         onStart: () => setIsSpeaking(true),
         onEnd: () => setIsSpeaking(false),
       });
@@ -230,7 +253,7 @@ export const ClassroomPlayer: React.FC<ClassroomPlayerProps> = ({
     return () => {
       stopNarration();
     };
-  }, [currentScene.id, currentScene.dialogueText, currentScene.type, autoRead, effectiveNarrationLang, speechAvailable]);
+  }, [activeSpeechRate, currentScene.id, currentScene.dialogueText, currentScene.type, autoRead, effectiveNarrationLang, speechAvailable]);
 
   const triggerRevealAnswer = useCallback(() => {
     playSuccess();
@@ -660,7 +683,37 @@ export const ClassroomPlayer: React.FC<ClassroomPlayerProps> = ({
                 </p>
 
                 {speechAvailable && (
-                  <div className="flex items-center gap-1.5 shrink-0">
+                  <div className="flex flex-wrap items-center gap-1.5 shrink-0">
+                    {isEnglishLesson && (
+                      <div
+                        className="inline-flex items-center bg-[#FAF5FF] border-2 border-[#DDD6FE] rounded-xl p-0.5"
+                        title="Atur kecepatan suara Bahasa Inggris"
+                      >
+                        {(
+                          [
+                            { id: 'slow', label: '🐢 Pelan' },
+                            { id: 'normal', label: 'Normal' },
+                            { id: 'fast', label: '⚡ Cepat' },
+                          ] as const
+                        ).map((opt) => (
+                          <button
+                            key={opt.id}
+                            type="button"
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              handleChangeSpeechSpeed(opt.id);
+                            }}
+                            className={`px-2 py-1 rounded-lg text-[11px] font-extrabold cursor-pointer transition-colors ${
+                              speechSpeed === opt.id
+                                ? 'bg-[#7C3AED] text-white shadow-xs'
+                                : 'text-[#6D28D9]/80 hover:bg-[#EDE9FE]'
+                            }`}
+                          >
+                            {opt.label}
+                          </button>
+                        ))}
+                      </div>
+                    )}
                     <button
                       type="button"
                       onClick={(e) => {
@@ -746,13 +799,13 @@ export const ClassroomPlayer: React.FC<ClassroomPlayerProps> = ({
             <div className="px-5 py-3.5 bg-gradient-to-r from-[#7C3AED] to-[#9333EA] text-white flex items-center justify-between gap-2">
               <div className="flex items-center gap-2 font-display font-bold text-base">
                 <List className="w-5 h-5" />
-                Daftar Scene &amp; Babak ({totalScenes})
+                Daftar Halaman &amp; Babak ({totalScenes})
               </div>
               <button
                 type="button"
                 onClick={() => setShowSceneDrawer(false)}
                 className="p-1 rounded-lg bg-white/15 hover:bg-white/25 cursor-pointer"
-                aria-label="Tutup daftar scene"
+                aria-label="Tutup daftar halaman"
               >
                 <X className="w-4 h-4" />
               </button>
@@ -835,7 +888,7 @@ export const ClassroomPlayer: React.FC<ClassroomPlayerProps> = ({
               playPop();
               setShowSceneDrawer((prev) => !prev);
             }}
-            title="Daftar Scene & Lompat Babak"
+            title="Daftar Halaman & Lompat Babak"
             className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-extrabold cursor-pointer transition-colors ${
               showSceneDrawer
                 ? 'bg-[#FACC15] text-[#2E1065]'
@@ -843,7 +896,7 @@ export const ClassroomPlayer: React.FC<ClassroomPlayerProps> = ({
             }`}
           >
             <List className="w-4 h-4" />
-            <span className="hidden sm:inline">Daftar Scene</span>
+            <span className="hidden sm:inline">Daftar Halaman</span>
           </button>
 
           <div className="w-px h-6 bg-white/20" />
@@ -852,7 +905,7 @@ export const ClassroomPlayer: React.FC<ClassroomPlayerProps> = ({
             type="button"
             disabled={isFirst}
             onClick={goToPrev}
-            title="Scene Sebelumnya (←)"
+            title="Halaman Sebelumnya (←)"
             className="p-2 rounded-xl bg-white/10 hover:bg-white/20 disabled:opacity-35 disabled:pointer-events-none cursor-pointer transition-colors"
           >
             <ArrowLeft className="w-5 h-5" />
@@ -869,7 +922,7 @@ export const ClassroomPlayer: React.FC<ClassroomPlayerProps> = ({
             title={
               hasInteractiveReveal && !isAnswerRevealed
                 ? 'Tampilkan Jawaban (Space / →)'
-                : 'Scene Berikutnya (Space / →)'
+                : 'Halaman Berikutnya (Space / →)'
             }
             className="p-2 rounded-xl bg-[#7C3AED] hover:bg-[#9333EA] disabled:opacity-35 disabled:pointer-events-none cursor-pointer transition-colors"
           >

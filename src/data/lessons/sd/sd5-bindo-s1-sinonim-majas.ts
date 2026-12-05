@@ -37,7 +37,7 @@ export const sd5BindoS1SinonimMajasLesson: Lesson = {
       teacherPrompt: 'Tanyakan siswa kata lain yang artinya sama dengan "pintar" (cerdas, pandai) dan lawannya (malas/kurang giat).',
       mainContent: {
         heading: 'Sinonim, Majas & Teks Nonfiksi',
-        subheading: 'Bahasa Indonesia Kelas 5 SD • 18 Scene Seru',
+        subheading: 'Bahasa Indonesia Kelas 5 SD • 18 Halaman Seru',
         body: 'Semakin kaya kosakata dan gaya bahasamu, semakin seru tulisanmu dibaca!',
       },
       visualIllustration: 'sd5-majas-nonfiksi',

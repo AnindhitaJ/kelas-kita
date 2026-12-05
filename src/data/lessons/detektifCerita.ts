@@ -38,7 +38,7 @@ export const detektifCeritaLesson: Lesson = {
         'Tanyakan ke siswa: "Siapa yang suka mendengar dongeng binatang sebelum tidur? Dongeng apa favorit kalian?"',
       mainContent: {
         heading: 'Misi Detektif Cerita Seru',
-        subheading: 'Bahasa Indonesia Kelas 3 • 8 Scene Petualangan',
+        subheading: 'Bahasa Indonesia Kelas 3 • 8 Halaman Petualangan',
         body: 'Setiap dongeng menyimpan tiga petunjuk rahasia: siapa yang berperan, di mana kejadiannya, dan kebaikan apa yang bisa kita tiru!',
         highlightFact:
           'Dongeng yang tokohnya adalah binatang yang bisa berbicara disebut Fabel!',

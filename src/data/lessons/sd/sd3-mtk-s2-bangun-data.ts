@@ -37,7 +37,7 @@ export const sd3MtkS2BangunDataLesson: Lesson = {
       teacherPrompt: 'Minta siswa melihat pojok meja atau buku tulis sebagai contoh nyata sudut siku-siku (90°).',
       mainContent: {
         heading: 'Sudut, Keliling & Data Tabel',
-        subheading: 'Matematika Kelas 3 SD • 18 Scene Seru',
+        subheading: 'Matematika Kelas 3 SD • 18 Halaman Seru',
         body: 'Sudut terbentuk saat dua garis lurus bertemu di satu titik pangkal!',
       },
       visualIllustration: 'sd3-angles-perimeter',

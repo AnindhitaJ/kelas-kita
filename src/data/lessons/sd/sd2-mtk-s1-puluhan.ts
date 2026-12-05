@@ -37,7 +37,7 @@ export const sd2MtkS1PuluhanLesson: Lesson = {
       teacherPrompt: 'Tanyakan siswa bilangan dua angka favoritnya, lalu sebutkan puluhan dan satuannya bersama.',
       mainContent: {
         heading: 'Nilai Tempat & Hitung Bersusun',
-        subheading: 'Matematika Kelas 2 SD • 18 Scene Seru',
+        subheading: 'Matematika Kelas 2 SD • 18 Halaman Seru',
         body: 'Dengan memahami puluhan dan satuan, menghitung angka besar sampai 100 jadi mudah sekali!',
       },
       visualIllustration: 'sd2-place-value',

@@ -38,7 +38,7 @@ export const sd5InggrisS2HealthCompareLesson: Lesson = {
       teacherPrompt: 'Tanyakan siswa apa yang harus dilakukan kalau teman sedang sakit (rest, drink water, see a doctor).',
       mainContent: {
         heading: 'Health & Comparative Adjectives',
-        subheading: 'Bahasa Inggris Kelas 5 SD • 18 Scene Dwibahasa',
+        subheading: 'Bahasa Inggris Kelas 5 SD • 18 Halaman Dwibahasa',
         body: 'Yuk kuasai kosakata kesehatan dan perbandingan sifat yang super berguna!',
       },
       visualIllustration: 'sd5-health-compare',

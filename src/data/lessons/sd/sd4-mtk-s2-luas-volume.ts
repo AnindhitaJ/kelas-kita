@@ -37,7 +37,7 @@ export const sd4MtkS2LuasVolumeLesson: Lesson = {
       teacherPrompt: 'Tanyakan siswa perbedaan antara pagar kebun (keliling) dan rumput yang menutupi kebun (luas).',
       mainContent: {
         heading: 'Luas, Volume & Ciri Bangun Datar',
-        subheading: 'Matematika Kelas 4 SD • 18 Scene Seru',
+        subheading: 'Matematika Kelas 4 SD • 18 Halaman Seru',
         body: 'Luas mengukur seberapa besar permukaan suatu bidang, sedangkan volume mengukur isi wadah!',
       },
       visualIllustration: 'sd4-area-volume',

@@ -37,7 +37,7 @@ export const sd3MtkS1Cacah1000Lesson: Lesson = {
       teacherPrompt: 'Tanyakan siswa contoh bilangan ratusan yang pernah mereka lihat (nomor rumah, harga jajanan, jumlah halaman buku).',
       mainContent: {
         heading: 'Bilangan Cacah sampai 1.000',
-        subheading: 'Matematika Kelas 3 SD • 18 Scene Seru',
+        subheading: 'Matematika Kelas 3 SD • 18 Halaman Seru',
         body: 'Dengan paham nilai tempat ratusan, puluhan, dan satuan, angka besar jadi terasa sangat ringan!',
       },
       visualIllustration: 'sd3-thousands',

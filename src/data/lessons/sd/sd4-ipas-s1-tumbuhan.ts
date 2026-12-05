@@ -40,7 +40,7 @@ export const sd4IpasS1TumbuhanLesson: Lesson = {
         'Tanyakan ke kelas: "Tanaman apa yang paling sering kalian lihat di halaman sekolah atau rumah?"',
       mainContent: {
         heading: 'Dapur Rahasia Tumbuhan & Fotosintesis',
-        subheading: 'IPAS Kelas 4 SD • 18 Scene (4 Babak)',
+        subheading: 'IPAS Kelas 4 SD • 18 Halaman (4 Babak)',
         body: 'Setiap bagian tumbuhan—dari akar di dalam tanah sampai bunga di atas—punya tugas hebat masing-masing!',
       },
       visualIllustration: 'plant-anatomy',

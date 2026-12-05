@@ -37,7 +37,7 @@ export const sd3IpasS1HewanEkosistemLesson: Lesson = {
       teacherPrompt: 'Tanyakan siswa hewan apa saja yang pernah mereka temui di taman rumah atau sekolah.',
       mainContent: {
         heading: 'Ragam Hewan, Metamorfosis & Ekosistem',
-        subheading: 'IPAS Kelas 3 SD • 18 Scene Seru',
+        subheading: 'IPAS Kelas 3 SD • 18 Halaman Seru',
         body: 'Alam kita penuh keajaiban—dari ulat yang berubah jadi kupu-kupu hingga kerja sama lebah dan bunga!',
       },
       visualIllustration: 'sd3-metamorphosis',

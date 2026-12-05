@@ -44,7 +44,7 @@ export const sd1MtkS2Bilangan20Lesson: Lesson = {
       "mainContent": {
         "heading": "Ayo Lanjut Berhitung sampai 20! 🎉",
         "body": "Hai jagoan berhitung! Kemarin kita sudah jago angka 1 sampai 10. Hari ini kita buka pintu rahasia angka 11 sampai 20!",
-        "subheading": "Matematika Kelas 1 SD • 18 Scene Seru"
+        "subheading": "Matematika Kelas 1 SD • 18 Halaman Seru"
       },
       "visualIllustration": "sd1-tens-ones"
     },

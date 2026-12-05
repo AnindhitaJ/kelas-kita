@@ -29,9 +29,11 @@ import {
 import {
   getNarrationLangForSubject,
   isSpeechSupported,
+  SPEECH_SPEED_RATES,
   speakAsKiki,
   stopNarration,
   type NarrationLang,
+  type SpeechSpeed,
 } from '../utils/speechNarration';
 import { personalizeStudentDialogue } from '../utils/personalizeText';
 import { KikiMascot } from '../components/ui/KikiMascot';
@@ -108,6 +110,9 @@ export const LearningPage: React.FC = () => {
   const [narrationLang, setNarrationLang] = useState<NarrationLang>(() =>
     lesson ? getNarrationLangForSubject(lesson.subject) : 'id-ID'
   );
+  const [speechSpeed, setSpeechSpeed] = useState<SpeechSpeed>('normal');
+  const isEnglishLesson = lesson?.subject === 'Bahasa Inggris';
+  const activeSpeechRate = isEnglishLesson ? SPEECH_SPEED_RATES[speechSpeed] : undefined;
 
   const speechAvailable = isSpeechSupported();
 
@@ -142,10 +147,27 @@ export const LearningPage: React.FC = () => {
     }
     speakAsKiki(activeDialogueText, {
       lang: narrationLang,
+      rate: activeSpeechRate,
       onStart: () => setIsSpeaking(true),
       onEnd: () => setIsSpeaking(false),
     });
-  }, [activeDialogueText, isSpeaking, narrationLang]);
+  }, [activeDialogueText, activeSpeechRate, isSpeaking, narrationLang]);
+
+  const handleChangeSpeechSpeed = useCallback(
+    (nextSpeed: SpeechSpeed) => {
+      playPop();
+      setSpeechSpeed(nextSpeed);
+      if (isSpeaking && activeDialogueText) {
+        speakAsKiki(activeDialogueText, {
+          lang: narrationLang,
+          rate: SPEECH_SPEED_RATES[nextSpeed],
+          onStart: () => setIsSpeaking(true),
+          onEnd: () => setIsSpeaking(false),
+        });
+      }
+    },
+    [activeDialogueText, isSpeaking, narrationLang]
+  );
 
   // Stop narration on scene change or unmount; trigger auto-read when enabled
   useEffect(() => {
@@ -155,6 +177,7 @@ export const LearningPage: React.FC = () => {
     if (autoRead && activeDialogueText && speechAvailable) {
       speakAsKiki(activeDialogueText, {
         lang: narrationLang,
+        rate: activeSpeechRate,
         onStart: () => setIsSpeaking(true),
         onEnd: () => setIsSpeaking(false),
       });
@@ -163,7 +186,7 @@ export const LearningPage: React.FC = () => {
     return () => {
       stopNarration();
     };
-  }, [activeSceneId, activeDialogueText, autoRead, narrationLang, speechAvailable]);
+  }, [activeSceneId, activeDialogueText, activeSpeechRate, autoRead, narrationLang, speechAvailable]);
 
   const handleToggleSfx = () => {
     const nextMuted = toggleSfxMuted();
@@ -566,16 +589,44 @@ export const LearningPage: React.FC = () => {
                   {speechAvailable && (
                     <div className="flex flex-wrap items-center gap-1.5">
                       {lesson.subject === 'Bahasa Inggris' && (
-                        <button
-                          type="button"
-                          onClick={() =>
-                            setNarrationLang((prev) => (prev === 'en-US' ? 'id-ID' : 'en-US'))
-                          }
-                          className="px-2.5 py-1 rounded-xl bg-[#E0F2FE] border border-[#7DD3FC] text-[#0369A1] text-[11px] font-extrabold cursor-pointer touch-manipulation"
-                          title="Ganti bahasa suara Bubu (EN / ID)"
-                        >
-                          {narrationLang === 'en-US' ? '🇬🇧 EN' : '🇮🇩 ID'}
-                        </button>
+                        <>
+                          <button
+                            type="button"
+                            onClick={() =>
+                              setNarrationLang((prev) => (prev === 'en-US' ? 'id-ID' : 'en-US'))
+                            }
+                            className="px-2.5 py-1 rounded-xl bg-[#E0F2FE] border border-[#7DD3FC] text-[#0369A1] text-[11px] font-extrabold cursor-pointer touch-manipulation"
+                            title="Ganti bahasa suara Bubu (EN / ID)"
+                          >
+                            {narrationLang === 'en-US' ? '🇬🇧 EN' : '🇮🇩 ID'}
+                          </button>
+
+                          <div
+                            className="inline-flex items-center bg-[#FAF5FF] border border-[#DDD6FE] rounded-xl p-0.5"
+                            title="Atur kecepatan suara Bahasa Inggris"
+                          >
+                            {(
+                              [
+                                { id: 'slow', label: '🐢 Pelan' },
+                                { id: 'normal', label: 'Normal' },
+                                { id: 'fast', label: '⚡ Cepat' },
+                              ] as const
+                            ).map((opt) => (
+                              <button
+                                key={opt.id}
+                                type="button"
+                                onClick={() => handleChangeSpeechSpeed(opt.id)}
+                                className={`px-2 py-0.5 rounded-lg text-[11px] font-extrabold cursor-pointer transition-colors touch-manipulation ${
+                                  speechSpeed === opt.id
+                                    ? 'bg-[#7C3AED] text-white'
+                                    : 'text-[#6D28D9]/80 hover:bg-[#EDE9FE]'
+                                }`}
+                              >
+                                {opt.label}
+                              </button>
+                            ))}
+                          </div>
+                        </>
                       )}
 
                       <button
@@ -608,7 +659,7 @@ export const LearningPage: React.FC = () => {
                             ? 'bg-[#D1FAE5] border-[#34D399] text-[#064E3B]'
                             : 'bg-white border-[#EDE9FE] text-[#6B21A8]/70 hover:bg-[#FAF5FF]'
                         }`}
-                        title="Bacakan otomatis setiap berpindah scene"
+                        title="Bacakan otomatis setiap berpindah halaman"
                       >
                         Auto-Read: {autoRead ? 'ON' : 'OFF'}
                       </button>

@@ -44,7 +44,7 @@ export const sd1BindoS1HurufLesson: Lesson = {
       "mainContent": {
         "heading": "Selamat Datang di Taman Huruf! 🔤",
         "body": "Halo anak hebat! Hari ini Bubu mau mengajakmu bermain di Taman Huruf. Siap merangkai kata sambil belajar sapaan sopan?",
-        "subheading": "Bahasa Indonesia Kelas 1 SD • 18 Scene Seru"
+        "subheading": "Bahasa Indonesia Kelas 1 SD • 18 Halaman Seru"
       },
       "visualIllustration": "sd1-syllables"
     },

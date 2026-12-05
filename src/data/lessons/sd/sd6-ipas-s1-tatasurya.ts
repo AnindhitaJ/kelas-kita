@@ -40,7 +40,7 @@ export const sd6IpasS1TataSuryaLesson: Lesson = {
         'Ajak seluruh kelas menghitung mundur 3-2-1 bersama-sama sebelum lanjut ke slide berikutnya!',
       mainContent: {
         heading: 'Ekspedisi Antariksa: Sistem Tata Surya',
-        subheading: 'IPAS Kelas 6 SD • 18 Scene (4 Babak)',
+        subheading: 'IPAS Kelas 6 SD • 18 Halaman (4 Babak)',
         body: 'Tata Surya adalah keluarga besar benda langit yang berputar mengelilingi satu bintang raksasa bernama Matahari!',
       },
       visualIllustration: 'astronaut-kiki',

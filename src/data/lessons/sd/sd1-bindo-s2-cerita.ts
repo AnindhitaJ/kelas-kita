@@ -44,7 +44,7 @@ export const sd1BindoS2CeritaLesson: Lesson = {
       "mainContent": {
         "heading": "Yuk Baca Buku Cerita! 📖",
         "body": "Halo pembaca cilik! Hari ini kita mau membaca cerita pendek bergambar tentang Milo si Kucing, lalu belajar menulis kalimat sendiri!",
-        "subheading": "Bahasa Indonesia Kelas 1 SD • 18 Scene Seru"
+        "subheading": "Bahasa Indonesia Kelas 1 SD • 18 Halaman Seru"
       },
       "visualIllustration": "sd1-short-story"
     },

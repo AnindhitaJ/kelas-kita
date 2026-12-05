@@ -38,7 +38,7 @@ export const sd2InggrisS1AnimalsHomeLesson: Lesson = {
       teacherPrompt: 'Tanyakan siswa hewan peliharaan kesukaannya, lalu sebutkan bersama dalam Bahasa Inggris.',
       mainContent: {
         heading: 'Animals, Rooms & Prepositions',
-        subheading: 'Bahasa Inggris Kelas 2 SD • 18 Scene Dwibahasa',
+        subheading: 'Bahasa Inggris Kelas 2 SD • 18 Halaman Dwibahasa',
         body: 'Yuk dengarkan pelafalan Bahasa Inggrisnya sambil bermain kuis seru!',
       },
       visualIllustration: 'sd2-animals-home',

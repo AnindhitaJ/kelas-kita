@@ -141,8 +141,8 @@ export function LessonDetailPage() {
                     </Badge>
                     <Badge color="mint" icon={<Layers className="w-3 h-3" />}>
                       {lesson.isPreviewOnly
-                        ? `Preview (${lesson.scenes.length} Scene)`
-                        : `${lesson.scenes.length} Scene`}
+                        ? `Preview (${lesson.scenes.length} Halaman)`
+                        : `${lesson.scenes.length} Halaman`}
                     </Badge>
                   </div>
 
@@ -249,7 +249,7 @@ export function LessonDetailPage() {
                 </h2>
               </div>
               <span className="text-xs font-extrabold text-[#7C3AED] bg-[#F3E8FF] px-2.5 py-1 rounded-xl">
-                {chapters.length} Babak · {lesson.scenes.length} Scene
+                {chapters.length} Babak · {lesson.scenes.length} Halaman
               </span>
             </div>
 
@@ -258,7 +258,7 @@ export function LessonDetailPage() {
                 <div key={`${chapter.title}-${chapter.startIndex}`} className="space-y-1.5">
                   {showChapterHeading && (
                     <p className="text-[11px] font-black uppercase tracking-wider text-[#7C3AED] px-1">
-                      📖 {chapter.title} ({chapter.scenes.length} scene)
+                      📖 {chapter.title} ({chapter.scenes.length} halaman)
                     </p>
                   )}
                   <ol className="space-y-1.5">

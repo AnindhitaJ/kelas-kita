@@ -37,7 +37,7 @@ export const sd4BindoS1KalimatHomonimLesson: Lesson = {
       teacherPrompt: 'Tanyakan siswa arti kata "bulan" dalam 2 kalimat: "Bulan purnama terang" vs "Libur bulan Juni".',
       mainContent: {
         heading: 'Transitif, Homonim & Deskripsi',
-        subheading: 'Bahasa Indonesia Kelas 4 SD • 18 Scene Seru',
+        subheading: 'Bahasa Indonesia Kelas 4 SD • 18 Halaman Seru',
         body: 'Memahami struktur kalimat dan makna kata bikin tulisanmu makin kaya dan cerdas!',
       },
       visualIllustration: 'sd4-homonym-desc',

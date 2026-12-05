@@ -37,7 +37,7 @@ export const sd2BindoS1PerasaanLesson: Lesson = {
       teacherPrompt: 'Ajak siswa menunjukkan ekspresi wajah senang, kaget, dan berpikir secara serempak.',
       mainContent: {
         heading: 'Perasaan, Kata Tanya & Huruf Kapital',
-        subheading: 'Bahasa Indonesia Kelas 2 SD • 18 Scene Seru',
+        subheading: 'Bahasa Indonesia Kelas 2 SD • 18 Halaman Seru',
         body: 'Semua perasaan itu wajar—yang penting kita tahu cara mengungkapkannya dengan baik!',
       },
       visualIllustration: 'sd2-feelings',

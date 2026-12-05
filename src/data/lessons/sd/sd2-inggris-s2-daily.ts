@@ -41,7 +41,7 @@ export const sd2InggrisS2DailyLesson: Lesson = {
         'Sapa kelas dengan "Good morning, kids!" dan ajak mereka menjawab serempak "Good morning!"',
       mainContent: {
         heading: 'My Fun Daily Activities!',
-        subheading: 'Bahasa Inggris Kelas 2 SD • 18 Scene Dwibahasa',
+        subheading: 'Bahasa Inggris Kelas 2 SD • 18 Halaman Dwibahasa',
         body: 'Yuk kenali nama-nama kegiatan sehari-hari dalam Bahasa Inggris sambil memperagakan gerakannya!',
       },
       visualIllustration: 'english-greetings',

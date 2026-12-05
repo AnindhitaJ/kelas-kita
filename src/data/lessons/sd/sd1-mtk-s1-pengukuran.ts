@@ -44,7 +44,7 @@ export const sd1MtkS1PengukuranLesson: Lesson = {
       "mainContent": {
         "heading": "Halo, Detektif Ukuran! 📏",
         "body": "Halo teman-teman! Hari ini Bubu mau mengajakmu jadi Detektif Ukuran. Yuk kita bandingkan benda di sekitar kita!",
-        "subheading": "Matematika Kelas 1 SD • 18 Scene Seru"
+        "subheading": "Matematika Kelas 1 SD • 18 Halaman Seru"
       },
       "visualIllustration": "sd1-measure"
     },

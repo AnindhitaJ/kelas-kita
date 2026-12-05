@@ -40,7 +40,7 @@ export const smp7MtkS1AljabarLesson: Lesson = {
         'Tanyakan ke kelas: "Menurut kalian, kenapa programmer dan matematikawan suka memakai huruf x atau y sebagai pengganti angka?"',
       mainContent: {
         heading: 'Membongkar Kode Rahasia Aljabar',
-        subheading: 'Matematika SMP Kelas 7 • Semester 1 • 18 Scene (4 Babak)',
+        subheading: 'Matematika SMP Kelas 7 • Semester 1 • 18 Halaman (4 Babak)',
         body: 'Huruf di dalam Aljabar bukan untuk bikin pusing, melainkan jalan pintas pintar untuk menulis aturan yang berlaku pada angka berapa pun!',
         highlightFact: 'Hari ini kita akan menuntaskan 4 Babak seru dari nol sampai jago menyederhanakan aljabar!',
       },
@@ -485,7 +485,7 @@ export const smp7MtkS1AljabarLesson: Lesson = {
       order: 18,
       type: 'completion',
       chapterTitle: 'Babak 4: Misi Akhir & Rangkuman',
-      title: 'Codebreaker! 18 Scene Aljabar Tuntas!',
+      title: 'Codebreaker! 18 Halaman Aljabar Tuntas!',
       backgroundTheme: 'sunny-meadow',
       characterExpression: 'celebrate',
       dialogueText:

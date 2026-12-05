@@ -38,7 +38,7 @@ export const sd3InggrisS2DaysSchoolLesson: Lesson = {
       teacherPrompt: 'Tanyakan siswa: "What day is today?" lalu ucapkan nama hari ini bersama dalam Bahasa Inggris.',
       mainContent: {
         heading: 'Days, Subjects & Classroom',
-        subheading: 'Bahasa Inggris Kelas 3 SD • 18 Scene Dwibahasa',
+        subheading: 'Bahasa Inggris Kelas 3 SD • 18 Halaman Dwibahasa',
         body: 'Yuk hafalkan hari dan jadwal pelajaran kita dalam Bahasa Inggris!',
       },
       visualIllustration: 'sd3-school-days',

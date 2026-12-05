@@ -37,7 +37,7 @@ export const sd2MtkS2BangunPolaLesson: Lesson = {
       teacherPrompt: 'Minta siswa menunjuk 1 benda di kelas yang berbentuk balok (misal kotak tisu/penghapus papan) dan tabung (botol minum).',
       mainContent: {
         heading: 'Bangun Ruang, Penggaris & Pola',
-        subheading: 'Matematika Kelas 2 SD • 18 Scene Seru',
+        subheading: 'Matematika Kelas 2 SD • 18 Halaman Seru',
         body: 'Bangun ruang punya isi/ruang di dalamnya, berbeda dengan bangun datar yang pipih!',
       },
       visualIllustration: 'sd2-shapes-ruler',

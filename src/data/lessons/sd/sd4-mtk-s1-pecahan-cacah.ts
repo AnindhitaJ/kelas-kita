@@ -37,7 +37,7 @@ export const sd4MtkS1PecahanCacahLesson: Lesson = {
       teacherPrompt: 'Tanyakan siswa contoh harga barang ribuan di kantin (misal Rp3.500 atau Rp7.200) untuk mengenalkan ribuan.',
       mainContent: {
         heading: 'Bilangan 10.000 & Pecahan Senilai',
-        subheading: 'Matematika Kelas 4 SD • 18 Scene Seru',
+        subheading: 'Matematika Kelas 4 SD • 18 Halaman Seru',
         body: 'Ribuan dan pecahan senilai sangat sering kita temui di harga barang dan resep makanan!',
       },
       visualIllustration: 'sd4-ten-thousands',

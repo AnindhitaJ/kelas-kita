@@ -38,7 +38,7 @@ export const sd4InggrisS2TimeTransportLesson: Lesson = {
       teacherPrompt: 'Tanyakan siswa: "What time do you wake up?" lalu bantu menjawab dengan "... o’clock".',
       mainContent: {
         heading: 'Telling the Time & Transportation',
-        subheading: 'Bahasa Inggris Kelas 4 SD • 18 Scene Dwibahasa',
+        subheading: 'Bahasa Inggris Kelas 4 SD • 18 Halaman Dwibahasa',
         body: 'Membaca jam dan mengenal kendaraan sangat berguna saat jalan-jalan!',
       },
       visualIllustration: 'sd4-time-transport',

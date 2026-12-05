@@ -40,7 +40,7 @@ export const smp7IpaS1ZatLesson: Lesson = {
         'Ajak siswa menyebutkan 1 benda padat, 1 benda cair, dan 1 gas yang ada di ruang kelas saat ini.',
       mainContent: {
         heading: 'Misi Mikroskopis: Zat, Partikel & Perubahannya',
-        subheading: 'IPA SMP Kelas 7 • Semester 1 • 18 Scene (4 Babak)',
+        subheading: 'IPA SMP Kelas 7 • Semester 1 • 18 Halaman (4 Babak)',
         body: 'Semua materi di alam semesta tersusun atas partikel super kecil yang terus bergerak tanpa henti!',
         highlightFact: 'Bersiaplah menyelesaikan 4 Babak eksplorasi sains dari skala atom hingga kapal laut!',
       },
@@ -494,7 +494,7 @@ export const smp7IpaS1ZatLesson: Lesson = {
       order: 18,
       type: 'completion',
       chapterTitle: 'Babak 4: Misi Lab & Rangkuman',
-      title: 'Young Scientist! 18 Scene Tuntas!',
+      title: 'Young Scientist! 18 Halaman Tuntas!',
       backgroundTheme: 'sunny-meadow',
       characterExpression: 'celebrate',
       dialogueText:

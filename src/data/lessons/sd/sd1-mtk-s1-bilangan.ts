@@ -40,7 +40,7 @@ export const sd1MtkS1BilanganLesson: Lesson = {
         'Ajak siswa menghitung jari tangan 1 sampai 10 bersama-sama dengan suara lantang!',
       mainContent: {
         heading: 'Petualangan Menghitung 1–10!',
-        subheading: 'Matematika Kelas 1 SD • 18 Scene Seru',
+        subheading: 'Matematika Kelas 1 SD • 18 Halaman Seru',
         body: 'Berhitung itu seru sekali! Kita bisa menghitung apel, balon, dan mainan di sekitar kita.',
       },
       visualIllustration: 'counting-fruits',

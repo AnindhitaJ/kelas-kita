@@ -40,7 +40,7 @@ export const smp8MtkS1PythagorasLesson: Lesson = {
         'Tanyakan ke kelas: "Kalau kita berjalan 3 meter ke timur lalu 4 meter ke utara, apakah jarak terpendek dari titik awal 7 meter atau lebih pendek?"',
       mainContent: {
         heading: 'Misteri Segitiga Siku-Siku',
-        subheading: 'Matematika SMP Kelas 8 • Semester 1 • 18 Scene (4 Babak)',
+        subheading: 'Matematika SMP Kelas 8 • Semester 1 • 18 Halaman (4 Babak)',
         body: 'Teorema Pythagoras adalah salah satu rumus paling terkenal sepanjang sejarah yang menghubungkan ketiga sisi pada segitiga siku-siku!',
         highlightFact: 'Siapkan energi—hari ini kita bakal tuntasin 4 Babak dari konsep dasar sampai soal HOTS!',
       },
@@ -491,7 +491,7 @@ export const smp8MtkS1PythagorasLesson: Lesson = {
       order: 18,
       type: 'completion',
       chapterTitle: 'Babak 4: Studi Kasus & Misi Penguasaan',
-      title: 'Master of Pythagoras! 18 Scene Tuntas!',
+      title: 'Master of Pythagoras! 18 Halaman Tuntas!',
       backgroundTheme: 'sunny-meadow',
       characterExpression: 'celebrate',
       dialogueText:

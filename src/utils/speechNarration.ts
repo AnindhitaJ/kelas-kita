@@ -4,6 +4,13 @@
 import type { Subject } from '../types/lesson';
 
 export type NarrationLang = 'id-ID' | 'en-US';
+export type SpeechSpeed = 'slow' | 'normal' | 'fast';
+
+export const SPEECH_SPEED_RATES: Record<SpeechSpeed, number> = {
+  slow: 0.78,
+  normal: 1.04,
+  fast: 1.24,
+};
 
 export interface SpeakOptions {
   lang?: NarrationLang;
@@ -214,10 +221,10 @@ function getSentenceProsody(
     rate += 0.02;
   }
 
-  // Clamp within natural non-chipmunk bounds
+  // Clamp within natural bounds (allows slow 0.72x for English listening practice up to fast 1.35x)
   return {
     pitch: Math.min(1.24, Math.max(0.95, Number(pitch.toFixed(2)))),
-    rate: Math.min(1.24, Math.max(0.95, Number(rate.toFixed(2)))),
+    rate: Math.min(1.35, Math.max(0.72, Number(rate.toFixed(2)))),
     pauseMs,
   };
 }

@@ -44,7 +44,7 @@ export const sd1MtkS2WaktuDataLesson: Lesson = {
       "mainContent": {
         "heading": "Tik-Tok, Jam Berapa Sekarang? ⏰",
         "body": "Halo sahabat Bubu! Pernah penasaran cara membaca jam dinding dan menghitung data buah favorit teman sekelas? Yuk kita pelajari!",
-        "subheading": "Matematika Kelas 1 SD • 18 Scene Seru"
+        "subheading": "Matematika Kelas 1 SD • 18 Halaman Seru"
       },
       "visualIllustration": "sd1-clock-chart"
     },

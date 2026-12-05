@@ -38,7 +38,7 @@ export const membacaPetaLesson: Lesson = {
         'Tanyakan ke siswa: "Pernahkah kalian melihat peta Indonesia di dinding kelas atau Google Maps di HP? Gambar apa saja yang ada di sana?"',
       mainContent: {
         heading: 'Membaca Peta & Lingkungan Sekitar',
-        subheading: 'IPS Kelas 5 • 8 Scene Penjelajahan',
+        subheading: 'IPS Kelas 5 • 8 Halaman Penjelajahan',
         body: 'Peta adalah gambaran permukaan bumi pada bidang datar yang diperkecil. Dengan peta, kita bisa melihat letak pulau, gunung, sungai, dan lautan!',
         highlightFact:
           'Indonesia adalah negara kepulauan dengan lebih dari 17.000 pulau yang indah!',

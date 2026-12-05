@@ -37,7 +37,7 @@ export const sd5IpasS2OrganPetaLesson: Lesson = {
       teacherPrompt: 'Ajak siswa menarik napas dalam lalu mengembuskan perlahan sambil merasakan dada mengembang dan mengempis.',
       mainContent: {
         heading: 'Organ Tubuh & Peta Indonesia',
-        subheading: 'IPAS Kelas 5 SD • 18 Scene Seru',
+        subheading: 'IPAS Kelas 5 SD • 18 Halaman Seru',
         body: 'Tubuh kita bekerja luar biasa setiap detik tanpa pernah berhenti!',
       },
       visualIllustration: 'sd5-organs-map',

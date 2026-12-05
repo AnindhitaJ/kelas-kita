@@ -40,7 +40,7 @@ export const smp9MtkS2TransformasiLesson: Lesson = {
         'Tanyakan ke kelas: "Kalau tombol panah kanan di game ditekan, apakah bentuk karakternya berubah atau cuma posisinya yang bergeser?"',
       mainContent: {
         heading: 'Animasi Koordinat: Transformasi Geometri',
-        subheading: 'Matematika SMP Kelas 9 • Semester 2 • 18 Scene (4 Babak)',
+        subheading: 'Matematika SMP Kelas 9 • Semester 2 • 18 Halaman (4 Babak)',
         body: 'Ada 4 jenis transformasi utama yang mengubah posisi atau ukuran bangun di bidang Kartesius: Translasi, Refleksi, Rotasi, dan Dilatasi.',
         highlightFact: 'Translasi, Refleksi, dan Rotasi menjaga ukuran bangun tetap sama (kongruen), sedangkan Dilatasi mengubah ukurannya!',
       },
@@ -483,7 +483,7 @@ export const smp9MtkS2TransformasiLesson: Lesson = {
       order: 18,
       type: 'completion',
       chapterTitle: 'Babak 4: Desain Batik & Misi Penguasaan',
-      title: 'Coordinate Animator! 18 Scene Tuntas!',
+      title: 'Coordinate Animator! 18 Halaman Tuntas!',
       backgroundTheme: 'sunny-meadow',
       characterExpression: 'celebrate',
       dialogueText:

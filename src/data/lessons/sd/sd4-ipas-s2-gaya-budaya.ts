@@ -37,7 +37,7 @@ export const sd4IpasS2GayaBudayaLesson: Lesson = {
       teacherPrompt: 'Minta siswa mendorong atau menarik kursinya sedikit untuk merasakan langsung apa itu gaya.',
       mainContent: {
         heading: 'Gaya, Magnet & Budaya Nusantara',
-        subheading: 'IPAS Kelas 4 SD • 18 Scene Seru',
+        subheading: 'IPAS Kelas 4 SD • 18 Halaman Seru',
         body: 'Gaya adalah tarikan atau dorongan yang dapat menggerakkan atau mengubah bentuk benda!',
       },
       visualIllustration: 'sd4-force-culture',

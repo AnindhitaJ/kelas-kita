@@ -19,7 +19,7 @@ export function groupScenesIntoChapters(scenes: LessonScene[]): ChapterGroup[] {
   if (!hasExplicitChapters) {
     // Graceful fallback: each scene gets its own story segment (Instagram Stories style)
     return scenes.map((scene, idx) => ({
-      title: `Scene ${idx + 1}`,
+      title: `Halaman ${idx + 1}`,
       startIndex: idx,
       endIndex: idx,
       scenes: [{ scene, globalIndex: idx }],
@@ -93,7 +93,7 @@ export const SegmentedProgressBar: React.FC<SegmentedProgressBarProps> = ({
           </span>
           {variant === 'learning' && (
             <span className="text-[#5B21B6] shrink-0 tabular-nums">
-              {currentIndex + 1} / {scenes.length} Scene · {progressFormatted}
+              {currentIndex + 1} / {scenes.length} Halaman · {progressFormatted}
             </span>
           )}
         </div>
@@ -121,8 +121,8 @@ export const SegmentedProgressBar: React.FC<SegmentedProgressBarProps> = ({
               onClick={() => onSelectScene?.(chapter.startIndex)}
               title={
                 hasExplicitChapters
-                  ? `${chapter.title} (${chapter.scenes.length} scene)`
-                  : `Scene ${chapter.startIndex + 1}: ${chapter.scenes[0]?.scene.title}`
+                  ? `${chapter.title} (${chapter.scenes.length} halaman)`
+                  : `Halaman ${chapter.startIndex + 1}: ${chapter.scenes[0]?.scene.title}`
               }
               className={`relative flex-1 ${
                 variant === 'classroom' ? 'h-2.5' : 'h-3'

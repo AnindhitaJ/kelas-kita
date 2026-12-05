@@ -38,7 +38,7 @@ export const sd3InggrisS1FoodHobbiesLesson: Lesson = {
       teacherPrompt: 'Tanyakan siswa: "What is your favorite food?" lalu sebutkan beberapa jawabannya dalam Bahasa Inggris.',
       mainContent: {
         heading: 'Food, Drinks & Hobbies',
-        subheading: 'Bahasa Inggris Kelas 3 SD • 18 Scene Dwibahasa',
+        subheading: 'Bahasa Inggris Kelas 3 SD • 18 Halaman Dwibahasa',
         body: 'Yuk latih kosakata dan kalimat Bahasa Inggris sehari-hari!',
       },
       visualIllustration: 'sd3-food-hobbies',

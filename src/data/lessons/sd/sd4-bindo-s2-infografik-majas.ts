@@ -37,7 +37,7 @@ export const sd4BindoS2InfografikMajasLesson: Lesson = {
       teacherPrompt: 'Tanyakan siswa apakah mereka lebih cepat paham membaca teks panjang atau gambar berikon (infografik).',
       mainContent: {
         heading: 'Infografik, Majas & Teks Prosedur',
-        subheading: 'Bahasa Indonesia Kelas 4 SD • 18 Scene Seru',
+        subheading: 'Bahasa Indonesia Kelas 4 SD • 18 Halaman Seru',
         body: 'Gabungan gambar dan bahasa yang baik membuat informasi dan cerita jauh lebih memikat!',
       },
       visualIllustration: 'sd4-infographic-majas',

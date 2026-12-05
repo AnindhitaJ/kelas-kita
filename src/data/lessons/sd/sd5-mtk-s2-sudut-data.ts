@@ -37,7 +37,7 @@ export const sd5MtkS2SudutDataLesson: Lesson = {
       teacherPrompt: 'Tunjukkan selembar kertas persegi panjang yang dilipat diagonal menjadi 2 segitiga sama besar untuk menurunkan rumus luas segitiga.',
       mainContent: {
         heading: 'Luas Segitiga, Sudut & Diagram Batang',
-        subheading: 'Matematika Kelas 5 SD • 18 Scene Seru',
+        subheading: 'Matematika Kelas 5 SD • 18 Halaman Seru',
         body: 'Ternyata rumus luas segitiga berasal langsung dari setengah luas persegi panjang!',
       },
       visualIllustration: 'sd5-tri-trap',

@@ -45,7 +45,7 @@ export const sd1InggrisS2ColorsFamilyLesson: Lesson = {
       "mainContent": {
         "heading": "Welcome to Color Land! 🌈",
         "body": "Hello, friends! Hari ini kita jalan-jalan ke Negeri Pelangi untuk belajar warna, buah-buahan, dan anggota keluarga dalam Bahasa Inggris!",
-        "subheading": "Bahasa Inggris Kelas 1 SD • 18 Scene Seru"
+        "subheading": "Bahasa Inggris Kelas 1 SD • 18 Halaman Seru"
       },
       "visualIllustration": "sd1-en-colors-family"
     },

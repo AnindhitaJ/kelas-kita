@@ -37,7 +37,7 @@ export const sd3IpasS2EnergiDenahLesson: Lesson = {
       teacherPrompt: 'Tanyakan siswa: benda elektronik apa saja di kelas yang menyala karena energi listrik?',
       mainContent: {
         heading: 'Sumber Energi & Membaca Denah',
-        subheading: 'IPAS Kelas 3 SD • 18 Scene Seru',
+        subheading: 'IPAS Kelas 3 SD • 18 Halaman Seru',
         body: 'Energi adalah kemampuan untuk melakukan usaha atau menggerakkan sesuatu!',
       },
       visualIllustration: 'sd3-energy-map',

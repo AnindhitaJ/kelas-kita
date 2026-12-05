@@ -501,7 +501,7 @@ export function CatalogPage() {
                       </span>
                       <span className="inline-flex items-center gap-1">
                         <Layers className="w-4 h-4 text-[#FB7185]" />
-                        {lesson.scenes.length} Scene
+                        {lesson.scenes.length} Halaman
                       </span>
                     </div>
                   </div>

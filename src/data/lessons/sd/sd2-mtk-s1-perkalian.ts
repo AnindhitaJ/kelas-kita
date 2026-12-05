@@ -37,7 +37,7 @@ export const sd2MtkS1PerkalianLesson: Lesson = {
       teacherPrompt: 'Ajak siswa menghitung jumlah roda dari 3 buah sepeda (2 + 2 + 2) sebagai pengantar perkalian.',
       mainContent: {
         heading: 'Perkalian & Pembagian Dasar',
-        subheading: 'Matematika Kelas 2 SD • 18 Scene Seru',
+        subheading: 'Matematika Kelas 2 SD • 18 Halaman Seru',
         body: 'Perkalian bikin kita tidak capek menjumlahkan angka yang sama berkali-kali!',
       },
       visualIllustration: 'sd2-multiply-divide',

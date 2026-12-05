@@ -40,7 +40,7 @@ export const sma10MtkS1EksponenLesson: Lesson = {
         'Tanyakan ke kelas: "Kalau kertas dilipat 10 kali, tebalnya baru sekitar 10 cm. Kenapa di lipatan ke-42 tiba-tiba mencapai Bulan?"',
       mainContent: {
         heading: 'Ledakan Angka: Eksponen & Pertumbuhan',
-        subheading: 'Matematika SMA Kelas 10 • Semester 1 • 18 Scene (4 Babak)',
+        subheading: 'Matematika SMA Kelas 10 • Semester 1 • 18 Halaman (4 Babak)',
         body: 'Eksponen bukan sekadar perkalian berulang, melainkan bahasa matematika untuk memodelkan pertumbuhan bakteri, bunga majemuk, hingga penyebaran informasi viral.',
         highlightFact: 'Siap tuntasin 4 Babak lengkap dari sifat dasar sampai latihan tipe UTBK!',
       },
@@ -477,7 +477,7 @@ export const sma10MtkS1EksponenLesson: Lesson = {
       order: 18,
       type: 'completion',
       chapterTitle: 'Babak 4: Investasi & Persamaan Eksponen',
-      title: 'Exponent Master! 18 Scene Tuntas!',
+      title: 'Exponent Master! 18 Halaman Tuntas!',
       backgroundTheme: 'sunny-meadow',
       characterExpression: 'celebrate',
       dialogueText:

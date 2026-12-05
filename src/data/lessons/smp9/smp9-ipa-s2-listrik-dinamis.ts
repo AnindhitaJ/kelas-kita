@@ -40,7 +40,7 @@ export const smp9IpaS2ListrikDinamisLesson: Lesson = {
         'Tanyakan ke kelas: "Apa yang terjadi kalau salah satu lampu di ruang tamu mati—apakah TV dan kulkas ikut mati?" (Ini pengantar ke rangkaian paralel!).',
       mainContent: {
         heading: 'Arus Energi: Listrik Dinamis & Rangkaian',
-        subheading: 'IPA SMP Kelas 9 • Semester 2 • 18 Scene (4 Babak)',
+        subheading: 'IPA SMP Kelas 9 • Semester 2 • 18 Halaman (4 Babak)',
         body: 'Listrik dinamis mempelajari muatan listrik yang mengalir (bergerak) melalui penghantar dalam rangkaian tertutup.',
         highlightFact: 'Syarat wajib arus listrik mengalir: harus ada sumber tegangan (beda potensial) DAN rangkaian tertutup!',
       },
@@ -488,7 +488,7 @@ export const smp9IpaS2ListrikDinamisLesson: Lesson = {
       order: 18,
       type: 'completion',
       chapterTitle: 'Babak 4: Energi Listrik (kWh) & Hemat Energi',
-      title: 'Electric Master! 18 Scene Tuntas!',
+      title: 'Electric Master! 18 Halaman Tuntas!',
       backgroundTheme: 'sunny-meadow',
       characterExpression: 'celebrate',
       dialogueText:

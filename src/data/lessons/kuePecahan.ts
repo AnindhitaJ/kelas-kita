@@ -38,7 +38,7 @@ export const kuePecahanLesson: Lesson = {
         'Tanyakan ke siswa: "Kalau kalian punya 1 kue ulang tahun untuk 4 teman, bagaimana cara membaginya agar semua mendapat bagian yang adil?"',
       mainContent: {
         heading: 'Petualangan Kue Pecahan',
-        subheading: 'Matematika Kelas 4 • 8 Scene Interaktif',
+        subheading: 'Matematika Kelas 4 • 8 Halaman Interaktif',
         body: 'Saat kita membagi sebuah benda utuh menjadi beberapa bagian yang sama besar, kita sedang menggunakan Pecahan!',
         highlightFact:
           'Syarat utama pecahan: setiap potongan harus sama besar agar adil!',

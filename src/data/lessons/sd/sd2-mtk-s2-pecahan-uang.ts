@@ -37,7 +37,7 @@ export const sd2MtkS2PecahanUangLesson: Lesson = {
       teacherPrompt: 'Tanyakan siswa: kalau 1 donat dibagi untuk 2 orang sama besar, masing-masing dapat berapa bagian?',
       mainContent: {
         heading: 'Pecahan 1/2, 1/4 & Uang Rupiah',
-        subheading: 'Matematika Kelas 2 SD • 18 Scene Seru',
+        subheading: 'Matematika Kelas 2 SD • 18 Halaman Seru',
         body: 'Belajar berbagi adil dan menghitung uang bikin kita makin pintar di kehidupan sehari-hari!',
       },
       visualIllustration: 'sd2-rupiah-fraction',

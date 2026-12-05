@@ -171,13 +171,13 @@ export function LandingPage() {
                 <span className="w-6 h-6 rounded-full bg-[#FACC15] text-[#2E1065] flex items-center justify-center text-xs shrink-0">
                   ✓
                 </span>
-                Tips mengajar & pemicu diskusi khusus Guru di tiap scene
+                Tips mengajar & pemicu diskusi khusus Guru di tiap halaman
               </li>
               <li className="flex items-center gap-2.5">
                 <span className="w-6 h-6 rounded-full bg-[#FACC15] text-[#2E1065] flex items-center justify-center text-xs shrink-0">
                   ✓
                 </span>
-                Navigasi presentasi cepat antar scene di depan kelas
+                Navigasi presentasi cepat antar halaman di depan kelas
               </li>
               <li className="flex items-center gap-2.5">
                 <span className="w-6 h-6 rounded-full bg-[#FACC15] text-[#2E1065] flex items-center justify-center text-xs shrink-0">
@@ -285,7 +285,7 @@ export function LandingPage() {
                   </span>
                   <span className="inline-flex items-center gap-1">
                     <Layers className="w-4 h-4 text-[#FB7185]" />
-                    {lesson.scenes.length} Scene
+                    {lesson.scenes.length} Halaman
                   </span>
                 </div>
               </div>

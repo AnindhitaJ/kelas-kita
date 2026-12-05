@@ -38,7 +38,7 @@ export const sd5InggrisS1TastePricesLesson: Lesson = {
       teacherPrompt: 'Tanyakan siswa rasa jeruk nipis (sour), gula (sweet), dan sambal (spicy) dalam Bahasa Inggris.',
       mainContent: {
         heading: 'Tastes, Quantifiers & Prices',
-        subheading: 'Bahasa Inggris Kelas 5 SD • 18 Scene Dwibahasa',
+        subheading: 'Bahasa Inggris Kelas 5 SD • 18 Halaman Dwibahasa',
         body: 'Kosakata rasa dan harga bikin kamu percaya diri saat memesan makanan!',
       },
       visualIllustration: 'sd5-taste-price',

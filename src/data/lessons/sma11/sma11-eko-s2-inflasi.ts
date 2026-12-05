@@ -40,7 +40,7 @@ export const sma11EkoS2InflasiLesson: Lesson = {
         'Tanyakan ke kelas: "Kalau hanya harga cabai saja yang naik selama 2 hari saat hujan lebat, apakah itu sudah disebut inflasi?" (Belum, harus umum & terus-menerus!).',
       mainContent: {
         heading: 'Uang, Inflasi & Strategi Ekonomi',
-        subheading: 'Ekonomi SMA Kelas 11 • Semester 2 • 18 Scene (4 Babak)',
+        subheading: 'Ekonomi SMA Kelas 11 • Semester 2 • 18 Halaman (4 Babak)',
         body: 'Memahami inflasi dan kebijakan ekonomi bukan cuma penting buat nilai ujian & UTBK, tapi juga bekal cerdas mengelola keuangan pribadi di masa depan!',
         highlightFact: 'Siap tuntasin 4 Babak dari konsep dasar hingga simulasi menjadi Gubernur Bank Sentral!',
       },
@@ -491,7 +491,7 @@ export const sma11EkoS2InflasiLesson: Lesson = {
       order: 18,
       type: 'completion',
       chapterTitle: 'Babak 4: Simulasi Gubernur BI & Misi Penguasaan',
-      title: 'Macro Strategist! 18 Scene Tuntas!',
+      title: 'Macro Strategist! 18 Halaman Tuntas!',
       backgroundTheme: 'sunny-meadow',
       characterExpression: 'celebrate',
       dialogueText:

@@ -38,7 +38,7 @@ export const sd4InggrisS1DoingNumbersLesson: Lesson = {
       teacherPrompt: 'Peragakan 1 gerakan (misal membaca/menulis) lalu tanya siswa: "What am I doing?"',
       mainContent: {
         heading: 'What Are You Doing? & Numbers 50–100',
-        subheading: 'Bahasa Inggris Kelas 4 SD • 18 Scene Dwibahasa',
+        subheading: 'Bahasa Inggris Kelas 4 SD • 18 Halaman Dwibahasa',
         body: 'Saat kegiatan sedang berlangsung sekarang, kita tambahkan -ing di akhir kata kerjanya!',
       },
       visualIllustration: 'sd4-present-cont',

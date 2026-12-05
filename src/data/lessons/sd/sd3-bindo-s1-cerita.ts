@@ -40,7 +40,7 @@ export const sd3BindoS1CeritaLesson: Lesson = {
         'Tanyakan ke kelas: "Siapa yang suka membaca dongeng binatang? Dongeng apa yang paling kalian ingat?"',
       mainContent: {
         heading: 'Detektif Cerita & Tanda Baca',
-        subheading: 'Bahasa Indonesia Kelas 3 SD • 18 Scene (4 Babak)',
+        subheading: 'Bahasa Indonesia Kelas 3 SD • 18 Halaman (4 Babak)',
         body: 'Setiap dongeng punya tokoh, latar, dan pesan baik. Tulisan juga makin rapi jika memakai huruf kapital dan tanda baca yang tepat!',
       },
       visualIllustration: 'detective-kiki',

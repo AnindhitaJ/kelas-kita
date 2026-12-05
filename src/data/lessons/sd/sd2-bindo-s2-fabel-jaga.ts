@@ -37,7 +37,7 @@ export const sd2BindoS2FabelJagaLesson: Lesson = {
       teacherPrompt: 'Tanyakan siswa dongeng hewan (fabel) apa yang pernah mereka dengar.',
       mainContent: {
         heading: 'Fabel Bijak & Merawat Lingkungan',
-        subheading: 'Bahasa Indonesia Kelas 2 SD • 18 Scene Seru',
+        subheading: 'Bahasa Indonesia Kelas 2 SD • 18 Halaman Seru',
         body: 'Cerita fabel penuh pelajaran baik untuk berteman dan menjaga alam!',
       },
       visualIllustration: 'sd2-eco-fable',

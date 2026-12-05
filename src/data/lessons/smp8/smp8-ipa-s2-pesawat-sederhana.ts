@@ -40,7 +40,7 @@ export const smp8IpaS2PesawatSederhanaLesson: Lesson = {
         'Tanyakan ke kelas: "Kalau kalian harus mengangkat batu 100 kg tanpa mesin, alat sederhana apa yang akan kalian pakai?"',
       mainContent: {
         heading: 'Kekuatan Super dengan Pesawat Sederhana',
-        subheading: 'IPA SMP Kelas 8 • Semester 2 • 18 Scene (4 Babak)',
+        subheading: 'IPA SMP Kelas 8 • Semester 2 • 18 Halaman (4 Babak)',
         body: 'Pesawat sederhana adalah alat mekanik sederhana yang membantu melipatgandakan gaya atau mengubah arah gaya agar pekerjaan terasa jauh lebih ringan.',
         highlightFact: 'Pesawat sederhana bukan pesawat terbang ya, melainkan alat pengungkit, katrol, bidang miring, dan roda berporos!',
       },
@@ -473,7 +473,7 @@ export const smp8IpaS2PesawatSederhanaLesson: Lesson = {
       order: 18,
       type: 'completion',
       chapterTitle: 'Babak 4: Desain Gudang & Misi Penguasaan',
-      title: 'Physics Hero! 18 Scene Tuntas!',
+      title: 'Physics Hero! 18 Halaman Tuntas!',
       backgroundTheme: 'sunny-meadow',
       characterExpression: 'celebrate',
       dialogueText:

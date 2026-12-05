@@ -37,7 +37,7 @@ export const sd5BindoS2SurelPidatoLesson: Lesson = {
       teacherPrompt: 'Tanyakan siswa apa kepanjangan dari "SD" dan "Posyandu" sebagai pembuka materi singkatan vs akronim.',
       mainContent: {
         heading: 'Singkatan, Surel & Pidato Persuasi',
-        subheading: 'Bahasa Indonesia Kelas 5 SD • 18 Scene Seru',
+        subheading: 'Bahasa Indonesia Kelas 5 SD • 18 Halaman Seru',
         body: 'Kemampuan menulis surel dan berpidato bikin kamu makin siap jadi pemimpin masa depan!',
       },
       visualIllustration: 'sd5-email-speech',

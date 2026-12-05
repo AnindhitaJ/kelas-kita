@@ -40,7 +40,7 @@ export const sma10IpaS1VirusLesson: Lesson = {
         'Tanyakan ke kelas: "Mengapa antibiotik yang ampuh membunuh bakteri TIDAK mempan untuk mengobati flu akibat virus?"',
       mainContent: {
         heading: 'Kode Genetik Tersembunyi: Virus',
-        subheading: 'Biologi / IPA SMA Kelas 10 • Semester 1 • 18 Scene (4 Babak)',
+        subheading: 'Biologi / IPA SMA Kelas 10 • Semester 1 • 18 Halaman (4 Babak)',
         body: 'Virus bersifat aseluler (bukan sel) dan parasit obligat intraseluler—ia hanya bisa bereplikasi dengan membajak mesin sel inang yang hidup.',
         highlightFact: 'Ukuran virus 100× lebih kecil dari bakteri (20–300 nm) — hanya bisa dilihat dengan mikroskop elektron!',
       },
@@ -480,7 +480,7 @@ export const sma10IpaS1VirusLesson: Lesson = {
       order: 18,
       type: 'completion',
       chapterTitle: 'Babak 4: Mutasi Varian & Misi Penguasaan',
-      title: 'Virology Explorer! 18 Scene Tuntas!',
+      title: 'Virology Explorer! 18 Halaman Tuntas!',
       backgroundTheme: 'sunny-meadow',
       characterExpression: 'celebrate',
       dialogueText:

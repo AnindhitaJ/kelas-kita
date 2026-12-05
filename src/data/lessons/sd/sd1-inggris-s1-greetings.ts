@@ -45,7 +45,7 @@ export const sd1InggrisS1GreetingsLesson: Lesson = {
       "mainContent": {
         "heading": "Hello, Friends! 👋",
         "body": "Hello, friends! Hari ini Bubu mau mengajakmu menyapa teman dan berhitung 1 sampai 10 dalam Bahasa Inggris. Yuk mulai!",
-        "subheading": "Bahasa Inggris Kelas 1 SD • 18 Scene Seru"
+        "subheading": "Bahasa Inggris Kelas 1 SD • 18 Halaman Seru"
       },
       "visualIllustration": "sd1-en-greetings"
     },

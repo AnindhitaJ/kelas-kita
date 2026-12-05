@@ -40,7 +40,7 @@ export const sd5MtkS1PecahanLesson: Lesson = {
         'Tanyakan ke kelas: "Kalau 1 pizza dipotong 2 diambil 1 (1/2) vs dipotong 4 diambil 2 (2/4), mana yang lebih banyak?" (Sama besar!).',
       mainContent: {
         heading: 'Misi Master Pecahan & KPK-FPB',
-        subheading: 'Matematika Kelas 5 SD • 18 Scene (4 Babak)',
+        subheading: 'Matematika Kelas 5 SD • 18 Halaman (4 Babak)',
         body: 'Pecahan, desimal, dan persen ternyata adalah tiga "kostum" berbeda untuk nilai yang sama!',
       },
       visualIllustration: 'equivalent-fractions',

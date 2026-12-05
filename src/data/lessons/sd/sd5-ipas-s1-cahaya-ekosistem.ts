@@ -37,7 +37,7 @@ export const sd5IpasS1CahayaEkosistemLesson: Lesson = {
       teacherPrompt: 'Tanyakan siswa mengapa kita tidak bisa melihat benda apa pun di ruangan yang gelap gulita.',
       mainContent: {
         heading: 'Cahaya, Bunyi & Harmoni Ekosistem',
-        subheading: 'IPAS Kelas 5 SD • 18 Scene Seru',
+        subheading: 'IPAS Kelas 5 SD • 18 Halaman Seru',
         body: 'Mata kita melihat benda karena cahaya memantul dari benda menuju mata kita!',
       },
       visualIllustration: 'sd5-light-foodchain',

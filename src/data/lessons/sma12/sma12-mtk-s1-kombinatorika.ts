@@ -40,7 +40,7 @@ export const sma12MtkS1KombinatorikaLesson: Lesson = {
         'Tanyakan ke kelas: "Kalau PIN-nya cuma 4 digit vs 6 digit, berapa kali lipat peningkatannya?" (10.000 vs 1.000.000 = 100 kali lebih aman!).',
       mainContent: {
         heading: 'Seni Menghitung Peluang: Permutasi & Kombinasi',
-        subheading: 'Matematika SMA Kelas 12 • Semester 1 • 18 Scene (4 Babak)',
+        subheading: 'Matematika SMA Kelas 12 • Semester 1 • 18 Halaman (4 Babak)',
         body: 'Kaidah Pencacahan (Kombinatorika) adalah seni menghitung banyaknya susunan atau pilihan tanpa harus mendaftar satu per satu secara manual!',
         highlightFact: 'Bab ini termasuk materi paling sering muncul di UTBK-SNBT Penalaran Matematika!',
       },
@@ -490,7 +490,7 @@ export const sma12MtkS1KombinatorikaLesson: Lesson = {
       order: 18,
       type: 'completion',
       chapterTitle: 'Babak 4: Panitia Bersyarat & Misi Penguasaan',
-      title: 'Combinatorics Pro! 18 Scene Tuntas!',
+      title: 'Combinatorics Pro! 18 Halaman Tuntas!',
       backgroundTheme: 'sunny-meadow',
       characterExpression: 'celebrate',
       dialogueText:
