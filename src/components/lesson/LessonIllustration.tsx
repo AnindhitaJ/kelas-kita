@@ -1411,20 +1411,20 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
       return (
         <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
           <rect width="420" height="260" rx="28" fill="#FEF9C3" />
-          <text x="210" y="44" textAnchor="middle" fill="#713F12" fontSize="20" fontWeight="900">Ayo Berhitung 1 – 10! 🍎🎈</text>
-          {[76, 134, 192, 250, 308].map((x, idx) => (
+          {[76, 143, 210, 277, 344].map((x, idx) => (
             <g key={`ap-${x}`}>
-              <circle cx={x} cy="108" r="22" fill="#FB7185" stroke="#BE123C" strokeWidth="3.5" />
-              <path d={`M${x} 86 Q${x + 8} 74 ${x + 14} 82`} stroke="#10B981" strokeWidth="4" strokeLinecap="round" />
-              <text x={x} y="115" textAnchor="middle" fill="#FFFFFF" fontSize="17" fontWeight="900">{idx + 1}</text>
+              <circle cx={x} cy="96" r="23" fill="#FB7185" stroke="#BE123C" strokeWidth="3.5" />
+              <path d={`M${x} 73 Q${x + 8} 61 ${x + 14} 69`} stroke="#10B981" strokeWidth="4" strokeLinecap="round" />
+              <text x={x} y="103" textAnchor="middle" fill="#FFFFFF" fontSize="18" fontWeight="900">{idx + 1}</text>
             </g>
           ))}
           {[105, 175, 245, 315].map((x, idx) => (
             <g key={`bl-${x}`}>
-              <ellipse cx={x} cy="184" rx="20" ry="24" fill={['#38BDF8', '#7C3AED', '#34D399', '#FACC15'][idx]} stroke="#2E1065" strokeWidth="3" />
-              <text x={x} y="190" textAnchor="middle" fill="#FFFFFF" fontSize="16" fontWeight="900">{idx + 6}</text>
+              <ellipse cx={x} cy="168" rx="21" ry="25" fill={['#38BDF8', '#7C3AED', '#34D399', '#F59E0B'][idx]} stroke="#2E1065" strokeWidth="3" />
+              <text x={x} y="175" textAnchor="middle" fill="#FFFFFF" fontSize="17" fontWeight="900">{idx + 6}</text>
             </g>
           ))}
+          <text x="210" y="232" textAnchor="middle" fill="#713F12" fontSize="19" fontWeight="900">Ayo Berhitung 1 – 10! 🍎🎈</text>
         </svg>
       );
 
@@ -1469,24 +1469,119 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
     case 'plant-anatomy':
       return (
         <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
-          <rect width="420" height="260" rx="28" fill="#DCFCE7" />
-          {/* Soil */}
-          <rect x="0" y="196" width="420" height="64" rx="18" fill="#B45309" />
-          {/* Roots */}
-          <path d="M168 196 L142 232 M168 196 L168 240 M168 196 L196 232" stroke="#FEF08A" strokeWidth="5" strokeLinecap="round" />
-          {/* Stem */}
-          <rect x="162" y="92" width="12" height="106" rx="6" fill="#059669" />
-          {/* Leaves */}
-          <ellipse cx="132" cy="146" rx="30" ry="15" transform="rotate(-22 132 146)" fill="#34D399" stroke="#047857" strokeWidth="3.5" />
-          <ellipse cx="204" cy="134" rx="30" ry="15" transform="rotate(22 204 134)" fill="#34D399" stroke="#047857" strokeWidth="3.5" />
-          {/* Flower */}
-          <circle cx="168" cy="70" r="24" fill="#FB7185" stroke="#BE123C" strokeWidth="4" />
-          <circle cx="168" cy="70" r="10" fill="#FACC15" />
-          {/* Labels */}
-          <text x="256" y="72" fill="#BE123C" fontSize="15" fontWeight="900">🌸 Bunga (Alat Perkembangbiakan)</text>
-          <text x="256" y="124" fill="#047857" fontSize="15" fontWeight="900">🍃 Daun (Dapur Fotosintesis)</text>
-          <text x="256" y="168" fill="#064E3B" fontSize="15" fontWeight="900">🌿 Batang (Pengangkut Air)</text>
-          <text x="256" y="226" fill="#FEF9C3" fontSize="15" fontWeight="900">🌱 Akar (Penyerap Air &amp; Mineral)</text>
+          {/* Sky Background */}
+          <rect width="420" height="260" rx="28" fill="#ECFDF5" />
+          {/* Soft Sun Accent */}
+          <circle cx="44" cy="40" r="18" fill="#FDE047" fillOpacity="0.85" />
+          <circle cx="44" cy="40" r="24" stroke="#FACC15" strokeWidth="2.5" strokeDasharray="4 6" />
+
+          {/* Soil Mound */}
+          <path d="M0 196 Q112 184 220 196 T420 196 V260 H0 Z" fill="#B45309" />
+          <path d="M0 196 Q112 184 220 196 T420 196" stroke="#10B981" strokeWidth="7" strokeLinecap="round" />
+          {/* Soil pebbles */}
+          <circle cx="52" cy="222" r="4" fill="#92400E" />
+          <circle cx="170" cy="236" r="5" fill="#92400E" />
+          <circle cx="68" cy="242" r="3" fill="#78350F" />
+
+          {/* Organic Branching Roots */}
+          <g stroke="#FEF08A" strokeLinecap="round">
+            <path d="M112 194 Q106 218 82 236" strokeWidth="4.5" />
+            <path d="M98 216 Q88 220 78 218" strokeWidth="2.8" />
+            <path d="M112 194 Q112 222 110 246" strokeWidth="5" />
+            <path d="M112 224 Q122 232 128 242" strokeWidth="2.8" />
+            <path d="M112 194 Q124 216 146 232" strokeWidth="4.5" />
+            <path d="M128 214 Q140 214 148 210" strokeWidth="2.8" />
+          </g>
+
+          {/* Curved Stem */}
+          <path d="M112 194 Q106 144 112 88" stroke="#059669" strokeWidth="10" strokeLinecap="round" />
+          <path d="M110 190 Q105 144 110 92" stroke="#34D399" strokeWidth="3" strokeLinecap="round" />
+
+          {/* Left Pointed Leaf with Vein */}
+          <path
+            d="M108 152 C74 150 54 134 56 116 C74 112 98 124 108 144 Z"
+            fill="#34D399"
+            stroke="#047857"
+            strokeWidth="3.5"
+            strokeLinejoin="round"
+          />
+          <path d="M105 146 Q82 134 64 122" stroke="#047857" strokeWidth="2.2" strokeLinecap="round" />
+
+          {/* Right Pointed Leaf with Vein */}
+          <path
+            d="M112 136 C146 134 166 118 164 100 C146 96 122 108 112 128 Z"
+            fill="#34D399"
+            stroke="#047857"
+            strokeWidth="3.5"
+            strokeLinejoin="round"
+          />
+          <path d="M115 130 Q138 118 156 106" stroke="#047857" strokeWidth="2.2" strokeLinecap="round" />
+
+          {/* Sepals / Calyx */}
+          <path d="M100 88 Q112 78 124 88 Q112 94 100 88 Z" fill="#059669" />
+
+          {/* 6-Petal Cute Blossom Flower */}
+          <g transform="translate(112 64)">
+            {[0, 60, 120, 180, 240, 300].map((angle) => (
+              <ellipse
+                key={angle}
+                cx="0"
+                cy="-20"
+                rx="13"
+                ry="18"
+                transform={`rotate(${angle})`}
+                fill="#FB7185"
+                stroke="#BE123C"
+                strokeWidth="3"
+              />
+            ))}
+            {/* Inner Petal Highlight */}
+            {[0, 60, 120, 180, 240, 300].map((angle) => (
+              <ellipse
+                key={`hl-${angle}`}
+                cx="0"
+                cy="-17"
+                rx="5"
+                ry="9"
+                transform={`rotate(${angle})`}
+                fill="#FDA4AF"
+                fillOpacity="0.65"
+              />
+            ))}
+            {/* Sunny Yellow Center */}
+            <circle cx="0" cy="0" r="14" fill="#FACC15" stroke="#CA8A04" strokeWidth="3" />
+            {/* Cute Smile on Flower */}
+            <circle cx="-4.5" cy="-2" r="1.8" fill="#713F12" />
+            <circle cx="4.5" cy="-2" r="1.8" fill="#713F12" />
+            <path d="M-4 3.5 Q0 7.5 4 3.5" stroke="#713F12" strokeWidth="2" strokeLinecap="round" />
+          </g>
+
+          {/* Dashed Pointer Lines */}
+          <g stroke="#64748B" strokeWidth="2" strokeDasharray="4 4" strokeLinecap="round">
+            <line x1="150" y1="62" x2="206" y2="50" />
+            <line x1="164" y1="108" x2="206" y2="104" />
+            <line x1="118" y1="156" x2="206" y2="156" />
+            <line x1="146" y1="222" x2="206" y2="222" />
+          </g>
+
+          {/* Right Callout Pill Badges (Strictly Inside ViewBox) */}
+          <g>
+            <rect x="208" y="30" width="194" height="38" rx="14" fill="#FFF1F2" stroke="#FB7185" strokeWidth="2.5" />
+            <text x="220" y="47" fill="#BE123C" fontSize="13" fontWeight="900">🌸 Bunga</text>
+            <text x="220" y="61" fill="#9F1239" fontSize="10.5" fontWeight="700">Alat perkembangbiakan</text>
+
+            <rect x="208" y="84" width="194" height="38" rx="14" fill="#ECFDF5" stroke="#34D399" strokeWidth="2.5" />
+            <text x="220" y="101" fill="#047857" fontSize="13" fontWeight="900">🍃 Daun</text>
+            <text x="220" y="115" fill="#065F46" fontSize="10.5" fontWeight="700">Dapur fotosintesis</text>
+
+            <rect x="208" y="138" width="194" height="38" rx="14" fill="#F0FDF4" stroke="#10B981" strokeWidth="2.5" />
+            <text x="220" y="155" fill="#065F46" fontSize="13" fontWeight="900">🌿 Batang</text>
+            <text x="220" y="169" fill="#047857" fontSize="10.5" fontWeight="700">Pengangkut air &amp; makanan</text>
+
+            <rect x="208" y="204" width="194" height="38" rx="14" fill="#FEF3C7" stroke="#F59E0B" strokeWidth="2.5" />
+            <text x="220" y="221" fill="#92400E" fontSize="13" fontWeight="900">🌱 Akar</text>
+            <text x="220" y="235" fill="#78350F" fontSize="10.5" fontWeight="700">Penyerap air &amp; mineral</text>
+          </g>
         </svg>
       );
 
@@ -1517,17 +1612,71 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
       return (
         <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
           <rect width="420" height="260" rx="28" fill="#FEF9C3" />
-          {/* Flower */}
-          <circle cx="288" cy="154" r="46" fill="#FB7185" stroke="#BE123C" strokeWidth="4" />
-          <circle cx="288" cy="154" r="20" fill="#FACC15" />
+          {/* Stem & Leaf under Flower */}
+          <path d="M292 150 Q288 184 292 212" stroke="#059669" strokeWidth="9" strokeLinecap="round" />
+          <path d="M292 192 C318 190 332 178 330 166 C316 164 300 174 292 186 Z" fill="#34D399" stroke="#047857" strokeWidth="3" />
+
+          {/* 6-Petal Blooming Flower */}
+          <g transform="translate(292 126)">
+            {[0, 60, 120, 180, 240, 300].map((angle) => (
+              <ellipse
+                key={angle}
+                cx="0"
+                cy="-28"
+                rx="17"
+                ry="24"
+                transform={`rotate(${angle})`}
+                fill="#FB7185"
+                stroke="#BE123C"
+                strokeWidth="3.5"
+              />
+            ))}
+            {[0, 60, 120, 180, 240, 300].map((angle) => (
+              <ellipse
+                key={`bhl-${angle}`}
+                cx="0"
+                cy="-24"
+                rx="7"
+                ry="12"
+                transform={`rotate(${angle})`}
+                fill="#FDA4AF"
+                fillOpacity="0.65"
+              />
+            ))}
+            <circle cx="0" cy="0" r="19" fill="#FACC15" stroke="#CA8A04" strokeWidth="3.5" />
+            {/* Pollen Dots */}
+            <circle cx="-6" cy="-5" r="2.2" fill="#EA580C" />
+            <circle cx="6" cy="-3" r="2.2" fill="#EA580C" />
+            <circle cx="0" cy="6" r="2.2" fill="#EA580C" />
+          </g>
+
           {/* Cute Bee */}
-          <ellipse cx="132" cy="108" rx="34" ry="22" fill="#FACC15" stroke="#2E1065" strokeWidth="4" />
-          <line x1="122" y1="88" x2="122" y2="128" stroke="#2E1065" strokeWidth="6" />
-          <line x1="142" y1="88" x2="142" y2="128" stroke="#2E1065" strokeWidth="6" />
-          <ellipse cx="128" cy="78" rx="14" ry="18" fill="#E0F2FE" stroke="#38BDF8" strokeWidth="3" />
+          <g transform="translate(122 106)">
+            {/* Wings */}
+            <ellipse cx="-6" cy="-26" rx="14" ry="18" transform="rotate(-18 -6 -26)" fill="#E0F2FE" stroke="#38BDF8" strokeWidth="3" />
+            <ellipse cx="10" cy="-24" rx="12" ry="16" transform="rotate(14 10 -24)" fill="#E0F2FE" stroke="#38BDF8" strokeWidth="3" />
+            {/* Stinger */}
+            <polygon points="-34,0 -44,-5 -44,5" fill="#2E1065" />
+            {/* Body */}
+            <ellipse cx="0" cy="0" rx="34" ry="22" fill="#FACC15" stroke="#2E1065" strokeWidth="3.5" />
+            {/* Stripes */}
+            <path d="M-12 -20 V20" stroke="#2E1065" strokeWidth="6" />
+            <path d="M4 -21 V21" stroke="#2E1065" strokeWidth="6" />
+            {/* Eye & Smile */}
+            <circle cx="20" cy="-4" r="3" fill="#2E1065" />
+            <circle cx="23" cy="3" r="3.5" fill="#FB7185" fillOpacity="0.6" />
+            <path d="M16 5 Q20 9 24 5" stroke="#2E1065" strokeWidth="2" strokeLinecap="round" />
+            {/* Antennae */}
+            <path d="M24 -18 Q32 -30 38 -24" stroke="#2E1065" strokeWidth="2.8" strokeLinecap="round" />
+            <circle cx="38" cy="-24" r="3" fill="#2E1065" />
+          </g>
+
           {/* Pollen Trail */}
-          <path d="M174 114 Q220 112 246 138" stroke="#EA580C" strokeWidth="4" strokeDasharray="6 6" strokeLinecap="round" />
-          <text x="210" y="232" textAnchor="middle" fill="#713F12" fontSize="17" fontWeight="900">Lebah Membantu Penyerbukan Bunga! 🐝🌸</text>
+          <path d="M166 108 Q212 96 244 114" stroke="#EA580C" strokeWidth="3.5" strokeDasharray="6 6" strokeLinecap="round" />
+          <circle cx="192" cy="102" r="4" fill="#F59E0B" />
+          <circle cx="218" cy="100" r="3.5" fill="#FACC15" stroke="#EA580C" strokeWidth="1.5" />
+
+          <text x="210" y="238" textAnchor="middle" fill="#713F12" fontSize="16" fontWeight="900">Lebah Membantu Penyerbukan Bunga! 🐝🌸</text>
         </svg>
       );
 
@@ -1567,6 +1716,188 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
           {/* Alignment Dashed Line */}
           <line x1="120" y1="126" x2="292" y2="126" stroke="#FDE047" strokeWidth="3" strokeDasharray="6 6" />
           <text x="210" y="220" textAnchor="middle" fill="#FDE047" fontSize="16" fontWeight="900">Rotasi (Siang-Malam) &amp; Gerhana Matahari</text>
+        </svg>
+      );
+
+    case 'sd1-measure':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#E0F2FE" />
+          {/* Left Panel: Long vs Short Pencils */}
+          <rect x="22" y="44" width="180" height="156" rx="20" fill="#FFFFFF" stroke="#38BDF8" strokeWidth="3.5" />
+          {/* Long Pencil */}
+          <rect x="38" y="84" width="128" height="22" rx="6" fill="#FACC15" stroke="#CA8A04" strokeWidth="3" />
+          <polygon points="166,84 186,95 166,106" fill="#FDE68A" stroke="#CA8A04" strokeWidth="3" strokeLinejoin="round" />
+          <polygon points="180,92 186,95 180,98" fill="#2E1065" />
+          <text x="112" y="75" textAnchor="middle" fill="#0369A1" fontSize="12" fontWeight="900">PANJANG</text>
+          {/* Short Pencil */}
+          <rect x="38" y="142" width="68" height="22" rx="6" fill="#FB7185" stroke="#BE123C" strokeWidth="3" />
+          <polygon points="106,142 126,153 106,164" fill="#FDE68A" stroke="#BE123C" strokeWidth="3" strokeLinejoin="round" />
+          <polygon points="120,150 126,153 120,156" fill="#2E1065" />
+          <text x="82" y="133" textAnchor="middle" fill="#BE123C" fontSize="12" fontWeight="900">PENDEK</text>
+
+          {/* Right Panel: Heavy vs Light Scale */}
+          <rect x="218" y="44" width="180" height="156" rx="20" fill="#FFFFFF" stroke="#34D399" strokeWidth="3.5" />
+          {/* Fulcrum */}
+          <polygon points="308,144 290,180 326,180" fill="#7C3AED" />
+          {/* Tilted Beam */}
+          <line x1="244" y1="154" x2="372" y2="120" stroke="#2E1065" strokeWidth="6" strokeLinecap="round" />
+          {/* Heavy Watermelon (Low Left) */}
+          <circle cx="262" cy="134" r="22" fill="#10B981" stroke="#065F46" strokeWidth="3.5" />
+          <path d="M254 114 Q262 134 254 154 M270 114 Q262 134 270 154" stroke="#065F46" strokeWidth="2.5" />
+          <text x="262" y="104" textAnchor="middle" fill="#065F46" fontSize="11.5" fontWeight="900">BERAT</text>
+          {/* Light Strawberry (High Right) */}
+          <circle cx="356" cy="106" r="12" fill="#FB7185" stroke="#BE123C" strokeWidth="3" />
+          <text x="356" y="86" textAnchor="middle" fill="#BE123C" fontSize="11.5" fontWeight="900">RINGAN</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#0C4A6E" fontSize="17" fontWeight="900">Panjang–Pendek &amp; Berat–Ringan! 📏⚖️</text>
+        </svg>
+      );
+
+    case 'sd1-tens-ones':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FEF3C7" />
+          {/* Tens Box */}
+          <rect x="28" y="54" width="166" height="136" rx="20" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="4" />
+          <text x="111" y="82" textAnchor="middle" fill="#5B21B6" fontSize="15" fontWeight="900">1 PULUHAN (10)</text>
+          {/* Bundle of 10 sticks */}
+          {[68, 78, 88, 98, 108, 118, 128, 138, 148, 158].map((x) => (
+            <rect key={x} x={x} y="96" width="6" height="68" rx="3" fill="#A855F7" stroke="#5B21B6" strokeWidth="1.5" />
+          ))}
+          <rect x="64" y="124" width="104" height="12" rx="6" fill="#FACC15" stroke="#CA8A04" strokeWidth="2.5" />
+
+          {/* Plus */}
+          <text x="210" y="132" textAnchor="middle" fill="#CA8A04" fontSize="30" fontWeight="900">+</text>
+
+          {/* Ones Box */}
+          <rect x="226" y="54" width="166" height="136" rx="20" fill="#FFFFFF" stroke="#0284C7" strokeWidth="4" />
+          <text x="309" y="82" textAnchor="middle" fill="#0369A1" fontSize="15" fontWeight="900">4 SATUAN (4)</text>
+          {[268, 292, 316, 340].map((x) => (
+            <rect key={x} x={x} y="98" width="12" height="66" rx="6" fill="#38BDF8" stroke="#0284C7" strokeWidth="2.5" />
+          ))}
+
+          <rect x="96" y="204" width="228" height="38" rx="16" fill="#7C3AED" />
+          <text x="210" y="229" textAnchor="middle" fill="#FFFFFF" fontSize="18" fontWeight="900">10 + 4 = 14 (Empat Belas)</text>
+        </svg>
+      );
+
+    case 'sd1-clock-chart':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#F3E8FF" />
+          {/* Left: Cute Analog Clock */}
+          <circle cx="116" cy="126" r="72" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="6" />
+          <circle cx="116" cy="126" r="60" fill="#FAF5FF" />
+          <text x="116" y="82" textAnchor="middle" fill="#5B21B6" fontSize="16" fontWeight="900">12</text>
+          <text x="162" y="132" textAnchor="middle" fill="#5B21B6" fontSize="16" fontWeight="900">3</text>
+          <text x="116" y="178" textAnchor="middle" fill="#5B21B6" fontSize="16" fontWeight="900">6</text>
+          <text x="70" y="132" textAnchor="middle" fill="#5B21B6" fontSize="16" fontWeight="900">9</text>
+          {/* Clock Hands showing 07:00 */}
+          <line x1="116" y1="126" x2="116" y2="86" stroke="#38BDF8" strokeWidth="5" strokeLinecap="round" />
+          <line x1="116" y1="126" x2="94" y2="152" stroke="#FB7185" strokeWidth="6" strokeLinecap="round" />
+          <circle cx="116" cy="126" r="6" fill="#FACC15" stroke="#2E1065" strokeWidth="2.5" />
+          <text x="116" y="226" textAnchor="middle" fill="#5B21B6" fontSize="15" fontWeight="900">Pukul 07.00 Pagi</text>
+
+          {/* Right: Pictograph Chart */}
+          <rect x="216" y="54" width="180" height="148" rx="20" fill="#FFFFFF" stroke="#34D399" strokeWidth="4" />
+          <text x="306" y="80" textAnchor="middle" fill="#065F46" fontSize="13.5" fontWeight="900">Diagram Buah Favorit</text>
+          <text x="234" y="116" fill="#BE123C" fontSize="14" fontWeight="900">🍎 🍎 🍎 🍎 (4)</text>
+          <text x="234" y="148" fill="#CA8A04" fontSize="14" fontWeight="900">🍌 🍌 🍌 (3)</text>
+          <text x="234" y="180" fill="#7C3AED" fontSize="14" fontWeight="900">🍇 🍇 (2)</text>
+          <text x="306" y="226" textAnchor="middle" fill="#065F46" fontSize="15" fontWeight="900">Diagram Gambar</text>
+        </svg>
+      );
+
+    case 'sd1-syllables':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FFF1F2" />
+          {[
+            { x: 24, txt: 'ba', bg: '#FEE2E2', stroke: '#EF4444', fg: '#991B1B' },
+            { x: 100, txt: 'bi', bg: '#FEF9C3', stroke: '#EAB308', fg: '#854D0E' },
+            { x: 176, txt: 'bu', bg: '#D1FAE5', stroke: '#10B981', fg: '#065F46' },
+            { x: 252, txt: 'be', bg: '#E0F2FE', stroke: '#0EA5E9', fg: '#075985' },
+            { x: 328, txt: 'bo', bg: '#F3E8FF', stroke: '#9333EA', fg: '#581C87' },
+          ].map((c) => (
+            <g key={c.txt}>
+              <rect x={c.x} y="66" width="68" height="86" rx="18" fill={c.bg} stroke={c.stroke} strokeWidth="4" />
+              <text x={c.x + 34} y="120" textAnchor="middle" fill={c.fg} fontSize="30" fontWeight="900">{c.txt}</text>
+            </g>
+          ))}
+          <rect x="44" y="176" width="332" height="48" rx="18" fill="#FFFFFF" stroke="#FB7185" strokeWidth="3.5" />
+          <text x="210" y="206" textAnchor="middle" fill="#9F1239" fontSize="17" fontWeight="900">bo + la = BOLA ⚽ · bu + ku = BUKU 📖</text>
+        </svg>
+      );
+
+    case 'sd1-short-story':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FFE4E6" />
+          {/* Open Storybook */}
+          <path d="M56 66 Q134 48 210 72 Q286 48 364 66 V196 Q286 178 210 200 Q134 178 56 196 Z" fill="#FFFFFF" stroke="#E11D48" strokeWidth="4.5" strokeLinejoin="round" />
+          <line x1="210" y1="72" x2="210" y2="200" stroke="#FDA4AF" strokeWidth="3.5" />
+          {/* Left Page: Cute Cat Illustration */}
+          <circle cx="134" cy="122" r="28" fill="#FDE047" stroke="#CA8A04" strokeWidth="3.5" />
+          <polygon points="112,102 108,82 126,94" fill="#FDE047" stroke="#CA8A04" strokeWidth="3" strokeLinejoin="round" />
+          <polygon points="156,102 160,82 142,94" fill="#FDE047" stroke="#CA8A04" strokeWidth="3" strokeLinejoin="round" />
+          <circle cx="124" cy="118" r="3" fill="#2E1065" />
+          <circle cx="144" cy="118" r="3" fill="#2E1065" />
+          <path d="M128 128 Q134 134 140 128" stroke="#2E1065" strokeWidth="2.5" strokeLinecap="round" />
+          <text x="134" y="172" textAnchor="middle" fill="#9F1239" fontSize="13" fontWeight="900">Milo si Kucing</text>
+          {/* Right Page: Text lines & punctuation */}
+          <rect x="234" y="92" width="106" height="10" rx="5" fill="#DDD6FE" />
+          <rect x="234" y="114" width="90" height="10" rx="5" fill="#DDD6FE" />
+          <rect x="234" y="136" width="100" height="10" rx="5" fill="#DDD6FE" />
+          <circle cx="256" cy="170" r="14" fill="#D1FAE5" stroke="#059669" strokeWidth="2.5" />
+          <text x="256" y="176" textAnchor="middle" fill="#065F46" fontSize="18" fontWeight="900">.</text>
+          <circle cx="294" cy="170" r="14" fill="#E0F2FE" stroke="#0284C7" strokeWidth="2.5" />
+          <text x="294" y="176" textAnchor="middle" fill="#0369A1" fontSize="18" fontWeight="900">?</text>
+          <circle cx="332" cy="170" r="14" fill="#FEF9C3" stroke="#CA8A04" strokeWidth="2.5" />
+          <text x="332" y="176" textAnchor="middle" fill="#854D0E" fontSize="18" fontWeight="900">!</text>
+          <text x="210" y="236" textAnchor="middle" fill="#9F1239" fontSize="17" fontWeight="900">Membaca &amp; Menulis Cerita Pendek 📖✨</text>
+        </svg>
+      );
+
+    case 'sd1-en-greetings':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#E0F2FE" />
+          {/* Speech Bubble 1 */}
+          <rect x="28" y="48" width="190" height="62" rx="20" fill="#FFFFFF" stroke="#0284C7" strokeWidth="4" />
+          <text x="123" y="75" textAnchor="middle" fill="#0369A1" fontSize="17" fontWeight="900">Hello, Friends! 👋</text>
+          <text x="123" y="96" textAnchor="middle" fill="#0C4A6E" fontSize="13" fontWeight="800">Good Morning!</text>
+          {/* Speech Bubble 2 */}
+          <rect x="196" y="124" width="196" height="58" rx="20" fill="#FEF9C3" stroke="#CA8A04" strokeWidth="4" />
+          <text x="294" y="150" textAnchor="middle" fill="#854D0E" fontSize="16" fontWeight="900">My name is Bubu!</text>
+          <text x="294" y="170" textAnchor="middle" fill="#A16207" fontSize="12.5" fontWeight="800">One, Two, Three... Ten!</text>
+          {/* Number Pills */}
+          {['1', '2', '3', '4', '5'].map((num, idx) => (
+            <g key={num}>
+              <circle cx={68 + idx * 70} cy="218" r="20" fill={['#FB7185', '#FACC15', '#34D399', '#38BDF8', '#A855F7'][idx]} stroke="#2E1065" strokeWidth="3" />
+              <text x={68 + idx * 70} y="225" textAnchor="middle" fill="#FFFFFF" fontSize="18" fontWeight="900">{num}</text>
+            </g>
+          ))}
+        </svg>
+      );
+
+    case 'sd1-en-colors-family':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FAF5FF" />
+          {/* Rainbow Arc */}
+          <path d="M56 154 A154 106 0 0 1 364 154" stroke="#FB7185" strokeWidth="14" strokeLinecap="round" />
+          <path d="M74 154 A136 90 0 0 1 346 154" stroke="#FACC15" strokeWidth="14" strokeLinecap="round" />
+          <path d="M92 154 A118 74 0 0 1 328 154" stroke="#34D399" strokeWidth="14" strokeLinecap="round" />
+          <path d="M110 154 A100 58 0 0 1 310 154" stroke="#38BDF8" strokeWidth="14" strokeLinecap="round" />
+          {/* Family & Fruits Pills */}
+          <rect x="34" y="168" width="166" height="58" rx="18" fill="#FFFFFF" stroke="#FB7185" strokeWidth="3.5" />
+          <text x="117" y="194" textAnchor="middle" fill="#BE123C" fontSize="15" fontWeight="900">🍎 Red · 🍌 Yellow</text>
+          <text x="117" y="214" textAnchor="middle" fill="#9F1239" fontSize="12" fontWeight="800">Colors &amp; Fruits</text>
+
+          <rect x="220" y="168" width="166" height="58" rx="18" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="3.5" />
+          <text x="303" y="194" textAnchor="middle" fill="#5B21B6" fontSize="15" fontWeight="900">👨‍👩‍👧‍👦 My Family</text>
+          <text x="303" y="214" textAnchor="middle" fill="#6D28D9" fontSize="12" fontWeight="800">Father, Mother, Sister</text>
         </svg>
       );
   }

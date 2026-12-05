@@ -127,7 +127,14 @@ export type IllustrationKey =
   | 'photosynthesis-kitchen'
   | 'bee-pollination'
   | 'fraction-percent'
-  | 'eclipse-and-rotation';
+  | 'eclipse-and-rotation'
+  | 'sd1-measure'
+  | 'sd1-tens-ones'
+  | 'sd1-clock-chart'
+  | 'sd1-syllables'
+  | 'sd1-short-story'
+  | 'sd1-en-greetings'
+  | 'sd1-en-colors-family';
 
 export interface MultipleChoiceOption {
   id: string;

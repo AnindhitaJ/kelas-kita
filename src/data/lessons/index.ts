@@ -1,5 +1,12 @@
 import type { GradeLevel, Lesson, Subject } from '../../types/lesson';
 import { sd1MtkS1BilanganLesson } from './sd/sd1-mtk-s1-bilangan';
+import { sd1MtkS1PengukuranLesson } from './sd/sd1-mtk-s1-pengukuran';
+import { sd1MtkS2Bilangan20Lesson } from './sd/sd1-mtk-s2-bilangan20';
+import { sd1MtkS2WaktuDataLesson } from './sd/sd1-mtk-s2-waktu-data';
+import { sd1BindoS1HurufLesson } from './sd/sd1-bindo-s1-huruf';
+import { sd1BindoS2CeritaLesson } from './sd/sd1-bindo-s2-cerita';
+import { sd1InggrisS1GreetingsLesson } from './sd/sd1-inggris-s1-greetings';
+import { sd1InggrisS2ColorsFamilyLesson } from './sd/sd1-inggris-s2-colors-family';
 import { sd2InggrisS2DailyLesson } from './sd/sd2-inggris-s2-daily';
 import { sd3BindoS1CeritaLesson } from './sd/sd3-bindo-s1-cerita';
 import { sd4IpasS1TumbuhanLesson } from './sd/sd4-ipas-s1-tumbuhan';
@@ -38,8 +45,16 @@ export const SUBJECTS: Subject[] = [
 export const GRADES: GradeLevel[] = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
 
 export const FULL_LESSONS: Lesson[] = [
-  // SD Kelas 1–6 (6 materi lengkap 18 scene · 4 babak)
+  // SD Kelas 1 (8 materi lengkap 18 scene · 4 babak — 0 Preview Silabus)
   sd1MtkS1BilanganLesson,
+  sd1MtkS1PengukuranLesson,
+  sd1MtkS2Bilangan20Lesson,
+  sd1MtkS2WaktuDataLesson,
+  sd1BindoS1HurufLesson,
+  sd1BindoS2CeritaLesson,
+  sd1InggrisS1GreetingsLesson,
+  sd1InggrisS2ColorsFamilyLesson,
+  // SD Kelas 2–6 (5 materi lengkap 18 scene · 4 babak)
   sd2InggrisS2DailyLesson,
   sd3BindoS1CeritaLesson,
   sd4IpasS1TumbuhanLesson,
@@ -75,6 +90,13 @@ export function getLessonById(idOrSlug: string): Lesson | undefined {
 
 export {
   sd1MtkS1BilanganLesson,
+  sd1MtkS1PengukuranLesson,
+  sd1MtkS2Bilangan20Lesson,
+  sd1MtkS2WaktuDataLesson,
+  sd1BindoS1HurufLesson,
+  sd1BindoS2CeritaLesson,
+  sd1InggrisS1GreetingsLesson,
+  sd1InggrisS2ColorsFamilyLesson,
   sd2InggrisS2DailyLesson,
   sd3BindoS1CeritaLesson,
   sd4IpasS1TumbuhanLesson,
