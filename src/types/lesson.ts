@@ -148,7 +148,21 @@ export type IllustrationKey =
   | 'sd3-energy-map'
   | 'sd3-main-idea'
   | 'sd3-food-hobbies'
-  | 'sd3-school-days';
+  | 'sd3-school-days'
+  | 'sd4-ten-thousands'
+  | 'sd4-area-volume'
+  | 'sd4-force-culture'
+  | 'sd4-homonym-desc'
+  | 'sd4-infographic-majas'
+  | 'sd4-present-cont'
+  | 'sd4-time-transport'
+  | 'sd5-tri-trap'
+  | 'sd5-light-foodchain'
+  | 'sd5-organs-map'
+  | 'sd5-majas-nonfiksi'
+  | 'sd5-email-speech'
+  | 'sd5-taste-price'
+  | 'sd5-health-compare';
 
 export interface MultipleChoiceOption {
   id: string;

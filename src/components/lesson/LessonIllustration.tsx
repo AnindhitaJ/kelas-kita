@@ -2213,5 +2213,307 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
           <text x="210" y="232" textAnchor="middle" fill="#5B21B6" fontSize="17" fontWeight="900">Days of the Week &amp; School Subjects! 🏫</text>
         </svg>
       );
+
+    case 'sd4-ten-thousands':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FEF9C3" />
+          {[
+            { x: 24, n: '3', lbl: 'Ribuan', bg: '#F3E8FF', stroke: '#7C3AED', fg: '#5B21B6' },
+            { x: 122, n: '4', lbl: 'Ratusan', bg: '#E0F2FE', stroke: '#0284C7', fg: '#0369A1' },
+            { x: 220, n: '6', lbl: 'Puluhan', bg: '#D1FAE5', stroke: '#059669', fg: '#065F46' },
+            { x: 318, n: '8', lbl: 'Satuan', bg: '#FFE4E6', stroke: '#E11D48', fg: '#9F1239' },
+          ].map((c) => (
+            <g key={c.lbl}>
+              <rect x={c.x} y="54" width="78" height="114" rx="18" fill={c.bg} stroke={c.stroke} strokeWidth="3.5" />
+              <text x={c.x + 39} y="114" textAnchor="middle" fill={c.fg} fontSize="42" fontWeight="900">{c.n}</text>
+              <text x={c.x + 39} y="148" textAnchor="middle" fill={c.fg} fontSize="12" fontWeight="900">{c.lbl}</text>
+            </g>
+          ))}
+          <rect x="44" y="188" width="332" height="44" rx="16" fill="#FFFFFF" stroke="#CA8A04" strokeWidth="3.5" />
+          <text x="210" y="216" textAnchor="middle" fill="#713F12" fontSize="16" fontWeight="900">3.468 · Pecahan Senilai: 1/2 = 2/4 = 4/8! 🍕</text>
+        </svg>
+      );
+
+    case 'sd4-area-volume':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#E0F2FE" />
+          {/* Left: Area Grid 4x3 */}
+          <rect x="26" y="54" width="176" height="142" rx="18" fill="#FFFFFF" stroke="#0284C7" strokeWidth="3.5" />
+          {[0, 1, 2, 3].map((col) =>
+            [0, 1, 2].map((row) => (
+              <rect
+                key={`${col}-${row}`}
+                x={46 + col * 34}
+                y={72 + row * 30}
+                width="30"
+                height="26"
+                rx="5"
+                fill="#38BDF8"
+                stroke="#0369A1"
+                strokeWidth="2"
+              />
+            ))
+          )}
+          <text x="114" y="184" textAnchor="middle" fill="#0369A1" fontSize="12.5" fontWeight="900">Luas = 4 × 3 = 12 satuan</text>
+
+          {/* Right: Volume Beaker (Liter & mL) */}
+          <rect x="218" y="54" width="176" height="142" rx="18" fill="#FFFFFF" stroke="#10B981" strokeWidth="3.5" />
+          <rect x="268" y="76" width="76" height="84" rx="10" fill="#ECFDF5" stroke="#059669" strokeWidth="3.5" />
+          <rect x="272" y="112" width="68" height="44" rx="6" fill="#34D399" />
+          <text x="306" y="140" textAnchor="middle" fill="#FFFFFF" fontSize="14" fontWeight="900">1 Liter</text>
+          <text x="306" y="184" textAnchor="middle" fill="#065F46" fontSize="12.5" fontWeight="900">1 L = 1.000 mL</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#0C4A6E" fontSize="17" fontWeight="900">Luas Bangun Datar &amp; Volume Liter! 📐🧪</text>
+        </svg>
+      );
+
+    case 'sd4-force-culture':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#ECFDF5" />
+          {/* Left: Horseshoe Magnet */}
+          <rect x="24" y="52" width="180" height="146" rx="20" fill="#FFFFFF" stroke="#FB7185" strokeWidth="3.5" />
+          <path d="M74 152 V102 A40 40 0 0 1 154 102 V152" stroke="#E11D48" strokeWidth="18" strokeLinecap="butt" />
+          <rect x="65" y="140" width="18" height="18" fill="#CBD5E1" stroke="#475569" strokeWidth="2" />
+          <rect x="145" y="140" width="18" height="18" fill="#38BDF8" stroke="#0369A1" strokeWidth="2" />
+          <text x="74" y="153" textAnchor="middle" fill="#1E293B" fontSize="11" fontWeight="900">U</text>
+          <text x="154" y="153" textAnchor="middle" fill="#FFFFFF" fontSize="11" fontWeight="900">S</text>
+          <text x="114" y="184" textAnchor="middle" fill="#9F1239" fontSize="13" fontWeight="900">Gaya Magnet &amp; Gravitasi</text>
+
+          {/* Right: Nusantara Culture */}
+          <rect x="216" y="52" width="180" height="146" rx="20" fill="#FEF9C3" stroke="#CA8A04" strokeWidth="3.5" />
+          <text x="306" y="108" textAnchor="middle" fontSize="34">🇮🇩 🎭</text>
+          <text x="306" y="148" textAnchor="middle" fill="#713F12" fontSize="14" fontWeight="900">Bhinneka Tunggal Ika</text>
+          <text x="306" y="176" textAnchor="middle" fill="#854D0E" fontSize="12" fontWeight="800">Rumah Adat · Tari · Batik</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#065F46" fontSize="16.5" fontWeight="900">Gaya, Magnet &amp; Budaya Nusantara! 🧲🇮🇩</text>
+        </svg>
+      );
+
+    case 'sd4-homonym-desc':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FFF1F2" />
+          {/* Homonym Example: BISA */}
+          <rect x="140" y="42" width="140" height="44" rx="16" fill="#7C3AED" />
+          <text x="210" y="71" textAnchor="middle" fill="#FFFFFF" fontSize="22" fontWeight="900">Kata "BISA"</text>
+          <path d="M170 86 L112 114 M250 86 L308 114" stroke="#7C3AED" strokeWidth="4" strokeLinecap="round" />
+          {/* Meaning 1 */}
+          <rect x="26" y="116" width="174" height="82" rx="18" fill="#FFFFFF" stroke="#10B981" strokeWidth="3.5" />
+          <text x="113" y="148" textAnchor="middle" fill="#065F46" fontSize="15" fontWeight="900">💪 Mampu / Dapat</text>
+          <text x="113" y="174" textAnchor="middle" fill="#047857" fontSize="12" fontWeight="800">"Aku bisa bersepeda!"</text>
+          {/* Meaning 2 */}
+          <rect x="220" y="116" width="174" height="82" rx="18" fill="#FFFFFF" stroke="#FB7185" strokeWidth="3.5" />
+          <text x="307" y="148" textAnchor="middle" fill="#9F1239" fontSize="15" fontWeight="900">🐍 Racun Ular</text>
+          <text x="307" y="174" textAnchor="middle" fill="#BE123C" fontSize="12" fontWeight="800">"Bisa ular kobra bahaya"</text>
+          <text x="210" y="232" textAnchor="middle" fill="#9F1239" fontSize="16.5" fontWeight="900">Homonim, Transitif &amp; Deskripsi! ✍️</text>
+        </svg>
+      );
+
+    case 'sd4-infographic-majas':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#F3E8FF" />
+          {/* Left: Infographic Mini */}
+          <rect x="24" y="52" width="180" height="146" rx="20" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="3.5" />
+          <text x="114" y="82" textAnchor="middle" fill="#5B21B6" fontSize="14" fontWeight="900">📊 INFOGRAFIK</text>
+          <rect x="44" y="96" width="140" height="22" rx="8" fill="#FEF08A" />
+          <text x="114" y="111" textAnchor="middle" fill="#854D0E" fontSize="11.5" fontWeight="900">1. Data Ringkas</text>
+          <rect x="44" y="126" width="140" height="22" rx="8" fill="#BAE6FD" />
+          <text x="114" y="141" textAnchor="middle" fill="#0369A1" fontSize="11.5" fontWeight="900">2. Ikon &amp; Grafik</text>
+          <rect x="44" y="156" width="140" height="22" rx="8" fill="#A7F3D0" />
+          <text x="114" y="171" textAnchor="middle" fill="#065F46" fontSize="11.5" fontWeight="900">3. Mudah Dipahami</text>
+
+          {/* Right: Personification */}
+          <rect x="216" y="52" width="180" height="146" rx="20" fill="#FFF1F2" stroke="#FB7185" strokeWidth="3.5" />
+          <text x="306" y="106" textAnchor="middle" fontSize="34">🌴🌬️</text>
+          <text x="306" y="140" textAnchor="middle" fill="#9F1239" fontSize="13.5" fontWeight="900">Majas Personifikasi</text>
+          <text x="306" y="164" textAnchor="middle" fill="#BE123C" fontSize="11.5" fontWeight="800">"Daun kelapa melambai"</text>
+          <text x="210" y="232" textAnchor="middle" fill="#5B21B6" fontSize="16.5" fontWeight="900">Infografik, Majas &amp; Teks Prosedur! ✨</text>
+        </svg>
+      );
+
+    case 'sd4-present-cont':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#E0F2FE" />
+          <rect x="30" y="52" width="360" height="90" rx="20" fill="#FFFFFF" stroke="#0284C7" strokeWidth="4" />
+          <text x="210" y="88" textAnchor="middle" fill="#0369A1" fontSize="18" fontWeight="900">What are you doing? (V-ing)</text>
+          <text x="210" y="118" textAnchor="middle" fill="#0C4A6E" fontSize="14.5" fontWeight="800">She is reading · They are playing! 📖⚽</text>
+          {['50', '60', '70', '80', '90', '100'].map((n, idx) => (
+            <g key={n}>
+              <rect x={30 + idx * 61} y="164" width="54" height="44" rx="12" fill={['#FB7185', '#FACC15', '#34D399', '#38BDF8', '#A855F7', '#F97316'][idx]} />
+              <text x={57 + idx * 61} y="192" textAnchor="middle" fill="#FFFFFF" fontSize="16" fontWeight="900">{n}</text>
+            </g>
+          ))}
+          <text x="210" y="238" textAnchor="middle" fill="#0369A1" fontSize="16" fontWeight="900">Verb-ing &amp; Numbers 50–100! 🔢</text>
+        </svg>
+      );
+
+    case 'sd4-time-transport':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FEF3C7" />
+          {/* Left: Half Past Clock */}
+          <rect x="24" y="50" width="180" height="148" rx="20" fill="#FFFFFF" stroke="#CA8A04" strokeWidth="3.5" />
+          <circle cx="114" cy="112" r="42" fill="#FEF9C3" stroke="#CA8A04" strokeWidth="4" />
+          <line x1="114" y1="112" x2="114" y2="144" stroke="#38BDF8" strokeWidth="4.5" strokeLinecap="round" />
+          <line x1="114" y1="112" x2="90" y2="122" stroke="#FB7185" strokeWidth="5" strokeLinecap="round" />
+          <text x="114" y="180" textAnchor="middle" fill="#854D0E" fontSize="13" fontWeight="900">Half past seven (07:30)</text>
+
+          {/* Right: Transport */}
+          <rect x="216" y="50" width="180" height="148" rx="20" fill="#E0F2FE" stroke="#0284C7" strokeWidth="3.5" />
+          <text x="306" y="104" textAnchor="middle" fontSize="30">🚌 🚆</text>
+          <text x="306" y="142" textAnchor="middle" fontSize="30">✈️ 🚢</text>
+          <text x="306" y="180" textAnchor="middle" fill="#0369A1" fontSize="13" fontWeight="900">Land · Air · Sea</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#713F12" fontSize="17" fontWeight="900">Telling the Time &amp; Transportation! ⏰🚆</text>
+        </svg>
+      );
+
+    case 'sd5-tri-trap':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#EEF2FF" />
+          {/* Left: Triangle Area */}
+          <rect x="24" y="50" width="180" height="148" rx="20" fill="#FFFFFF" stroke="#4F46E5" strokeWidth="3.5" />
+          <polygon points="56,154 174,154 115,74" fill="#A5B4FC" stroke="#4338CA" strokeWidth="3.5" strokeLinejoin="round" />
+          <line x1="115" y1="74" x2="115" y2="154" stroke="#E11D48" strokeWidth="3" strokeDasharray="4 4" />
+          <text x="114" y="180" textAnchor="middle" fill="#312E81" fontSize="13" fontWeight="900">L = 1/2 × alas × tinggi</text>
+
+          {/* Right: Bar Chart */}
+          <rect x="216" y="50" width="180" height="148" rx="20" fill="#FFFFFF" stroke="#10B981" strokeWidth="3.5" />
+          <rect x="244" y="114" width="24" height="50" rx="6" fill="#38BDF8" />
+          <rect x="280" y="84" width="24" height="80" rx="6" fill="#34D399" />
+          <rect x="316" y="100" width="24" height="64" rx="6" fill="#FACC15" />
+          <rect x="352" y="128" width="24" height="36" rx="6" fill="#FB7185" />
+          <line x1="234" y1="164" x2="384" y2="164" stroke="#334155" strokeWidth="3" />
+          <text x="306" y="184" textAnchor="middle" fill="#065F46" fontSize="12.5" fontWeight="900">Diagram Batang &amp; Sudut</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#312E81" fontSize="16.5" fontWeight="900">Luas Segitiga, Sudut &amp; Diagram Batang! 📐📊</text>
+        </svg>
+      );
+
+    case 'sd5-light-foodchain':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#ECFDF5" />
+          {/* Left: Light Prism Rainbow */}
+          <rect x="24" y="50" width="180" height="148" rx="20" fill="#1E1B4B" stroke="#7C3AED" strokeWidth="3.5" />
+          <line x1="36" y1="120" x2="96" y2="120" stroke="#FFFFFF" strokeWidth="5" />
+          <polygon points="96,86 142,150 76,150" fill="#E0F2FE" fillOpacity="0.35" stroke="#38BDF8" strokeWidth="3" />
+          <line x1="126" y1="114" x2="188" y2="96" stroke="#FB7185" strokeWidth="4" />
+          <line x1="130" y1="122" x2="188" y2="122" stroke="#FACC15" strokeWidth="4" />
+          <line x1="134" y1="130" x2="188" y2="148" stroke="#38BDF8" strokeWidth="4" />
+          <text x="114" y="182" textAnchor="middle" fill="#FEF08A" fontSize="12.5" fontWeight="900">Cahaya &amp; Bunyi</text>
+
+          {/* Right: Food Chain */}
+          <rect x="216" y="50" width="180" height="148" rx="20" fill="#FFFFFF" stroke="#10B981" strokeWidth="3.5" />
+          <text x="306" y="106" textAnchor="middle" fontSize="26">🌾 → 🐭 → 🐍</text>
+          <text x="306" y="144" textAnchor="middle" fontSize="24">→ 🦅 → 🍄</text>
+          <text x="306" y="180" textAnchor="middle" fill="#065F46" fontSize="12.5" fontWeight="900">Rantai Makanan</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#065F46" fontSize="16.5" fontWeight="900">Sifat Cahaya, Bunyi &amp; Ekosistem! 🌈🌾</text>
+        </svg>
+      );
+
+    case 'sd5-organs-map':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FFF1F2" />
+          {/* Left: Lungs & Breathing */}
+          <rect x="24" y="50" width="180" height="148" rx="20" fill="#FFFFFF" stroke="#FB7185" strokeWidth="3.5" />
+          <rect x="108" y="68" width="12" height="34" rx="5" fill="#94A3B8" />
+          <ellipse cx="86" cy="126" rx="24" ry="34" fill="#FDA4AF" stroke="#E11D48" strokeWidth="3.5" />
+          <ellipse cx="142" cy="126" rx="24" ry="34" fill="#FDA4AF" stroke="#E11D48" strokeWidth="3.5" />
+          <text x="114" y="182" textAnchor="middle" fill="#9F1239" fontSize="12.5" fontWeight="900">Paru-Paru &amp; Pencernaan</text>
+
+          {/* Right: Indonesia Archipelago Badge */}
+          <rect x="216" y="50" width="180" height="148" rx="20" fill="#E0F2FE" stroke="#0284C7" strokeWidth="3.5" />
+          <text x="306" y="108" textAnchor="middle" fontSize="34">🗺️ 🇮🇩</text>
+          <text x="306" y="146" textAnchor="middle" fill="#0369A1" fontSize="13.5" fontWeight="900">Maritim &amp; Agraris</text>
+          <text x="306" y="174" textAnchor="middle" fill="#0C4A6E" fontSize="11.5" fontWeight="800">Peta &amp; Legenda</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#9F1239" fontSize="16.5" fontWeight="900">Organ Tubuh Manusia &amp; Peta Indonesia! 🫁🗺️</text>
+        </svg>
+      );
+
+    case 'sd5-majas-nonfiksi':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FAF5FF" />
+          <rect x="24" y="52" width="180" height="146" rx="20" fill="#FFFFFF" stroke="#7C3AED" strokeWidth="3.5" />
+          <text x="114" y="88" textAnchor="middle" fill="#5B21B6" fontSize="14.5" fontWeight="900">Sinonim = Sama</text>
+          <text x="114" y="114" textAnchor="middle" fill="#6D28D9" fontSize="12.5" fontWeight="800">Pintar = Cerdas</text>
+          <line x1="48" y1="130" x2="180" y2="130" stroke="#DDD6FE" strokeWidth="2.5" />
+          <text x="114" y="156" textAnchor="middle" fill="#BE123C" fontSize="14.5" fontWeight="900">Antonim = Lawan</text>
+          <text x="114" y="180" textAnchor="middle" fill="#9F1239" fontSize="12.5" fontWeight="800">Rajin × Malas</text>
+
+          <rect x="216" y="52" width="180" height="146" rx="20" fill="#FEF9C3" stroke="#CA8A04" strokeWidth="3.5" />
+          <text x="306" y="96" textAnchor="middle" fontSize="30">✨ 📚</text>
+          <text x="306" y="136" textAnchor="middle" fill="#854D0E" fontSize="14" fontWeight="900">Metafora &amp; Hiperbola</text>
+          <text x="306" y="164" textAnchor="middle" fill="#713F12" fontSize="12" fontWeight="800">+ Fiksi vs Nonfiksi</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#5B21B6" fontSize="16.5" fontWeight="900">Sinonim, Majas &amp; Buku Nonfiksi! 📖✨</text>
+        </svg>
+      );
+
+    case 'sd5-email-speech':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#E0F2FE" />
+          {/* Left: Email Envelope */}
+          <rect x="24" y="54" width="180" height="142" rx="20" fill="#FFFFFF" stroke="#0284C7" strokeWidth="3.5" />
+          <rect x="58" y="78" width="112" height="72" rx="10" fill="#BAE6FD" stroke="#0284C7" strokeWidth="3" />
+          <path d="M58 84 L114 122 L170 84" stroke="#0369A1" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" />
+          <text x="114" y="176" textAnchor="middle" fill="#0369A1" fontSize="13.5" fontWeight="900">Surel (Email) &amp; Akronim</text>
+
+          {/* Right: Speech Mic */}
+          <rect x="216" y="54" width="180" height="142" rx="20" fill="#FFF1F2" stroke="#FB7185" strokeWidth="3.5" />
+          <text x="306" y="114" textAnchor="middle" fontSize="38">🎤</text>
+          <text x="306" y="152" textAnchor="middle" fill="#9F1239" fontSize="14" fontWeight="900">Pidato Persuasi</text>
+          <text x="306" y="174" textAnchor="middle" fill="#BE123C" fontSize="11.5" fontWeight="800">Pembuka · Isi · Penutup</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#0C4A6E" fontSize="16.5" fontWeight="900">Singkatan, Surel &amp; Pidato Hebat! 📧🎤</text>
+        </svg>
+      );
+
+    case 'sd5-taste-price':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#FEF3C7" />
+          <rect x="24" y="52" width="180" height="146" rx="20" fill="#FFFFFF" stroke="#F59E0B" strokeWidth="3.5" />
+          <text x="114" y="96" textAnchor="middle" fontSize="34">🍜 🍋</text>
+          <text x="114" y="138" textAnchor="middle" fill="#92400E" fontSize="13.5" fontWeight="900">Sweet · Sour · Salty</text>
+          <text x="114" y="164" textAnchor="middle" fill="#B45309" fontSize="12.5" fontWeight="800">Spicy · Bitter</text>
+
+          <rect x="216" y="52" width="180" height="146" rx="20" fill="#D1FAE5" stroke="#059669" strokeWidth="3.5" />
+          <text x="306" y="96" textAnchor="middle" fontSize="30">🏷️ 💰</text>
+          <text x="306" y="136" textAnchor="middle" fill="#065F46" fontSize="14.5" fontWeight="900">How much is it?</text>
+          <text x="306" y="164" textAnchor="middle" fill="#047857" fontSize="12.5" fontWeight="800">A bowl of bakso!</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#78350F" fontSize="16.5" fontWeight="900">Tastes, Quantifiers &amp; Prices! 🍜💰</text>
+        </svg>
+      );
+
+    case 'sd5-health-compare':
+      return (
+        <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          <rect width="420" height="260" rx="28" fill="#D1FAE5" />
+          <rect x="24" y="52" width="180" height="146" rx="20" fill="#FFFFFF" stroke="#10B981" strokeWidth="3.5" />
+          <text x="114" y="102" textAnchor="middle" fontSize="34">🩺 🤒</text>
+          <text x="114" y="142" textAnchor="middle" fill="#065F46" fontSize="13.5" fontWeight="900">Body &amp; Health</text>
+          <text x="114" y="166" textAnchor="middle" fill="#047857" fontSize="12" fontWeight="800">Headache · Toothache</text>
+
+          <rect x="216" y="52" width="180" height="146" rx="20" fill="#F3E8FF" stroke="#7C3AED" strokeWidth="3.5" />
+          <text x="306" y="102" textAnchor="middle" fontSize="34">🦒 &gt; 🐇</text>
+          <text x="306" y="142" textAnchor="middle" fill="#5B21B6" fontSize="13.5" fontWeight="900">Taller · Bigger</text>
+          <text x="306" y="166" textAnchor="middle" fill="#6D28D9" fontSize="12" fontWeight="800">Fastest · Tallest!</text>
+
+          <text x="210" y="232" textAnchor="middle" fill="#065F46" fontSize="16.5" fontWeight="900">Health &amp; Comparative Adjectives! 🩺🦒</text>
+        </svg>
+      );
   }
 };

@@ -23,7 +23,14 @@ import { sd3BindoS1CeritaLesson } from './sd/sd3-bindo-s1-cerita';
 import { sd3BindoS2IdePokokPosterLesson } from './sd/sd3-bindo-s2-idepokok-poster';
 import { sd3InggrisS1FoodHobbiesLesson } from './sd/sd3-inggris-s1-food-hobbies';
 import { sd3InggrisS2DaysSchoolLesson } from './sd/sd3-inggris-s2-days-school';
+import { sd4MtkS1PecahanCacahLesson } from './sd/sd4-mtk-s1-pecahan-cacah';
+import { sd4MtkS2LuasVolumeLesson } from './sd/sd4-mtk-s2-luas-volume';
 import { sd4IpasS1TumbuhanLesson } from './sd/sd4-ipas-s1-tumbuhan';
+import { sd4IpasS2GayaBudayaLesson } from './sd/sd4-ipas-s2-gaya-budaya';
+import { sd4BindoS1KalimatHomonimLesson } from './sd/sd4-bindo-s1-kalimat-homonim';
+import { sd4BindoS2InfografikMajasLesson } from './sd/sd4-bindo-s2-infografik-majas';
+import { sd4InggrisS1DoingNumbersLesson } from './sd/sd4-inggris-s1-doing-numbers';
+import { sd4InggrisS2TimeTransportLesson } from './sd/sd4-inggris-s2-time-transport';
 import { sd5MtkS1PecahanLesson } from './sd/sd5-mtk-s1-pecahan';
 import { sd6IpasS1TataSuryaLesson } from './sd/sd6-ipas-s1-tatasurya';
 import { smp7MtkS1AljabarLesson } from './smp7/smp7-mtk-s1-aljabar';
@@ -86,8 +93,16 @@ export const FULL_LESSONS: Lesson[] = [
   sd3BindoS2IdePokokPosterLesson,
   sd3InggrisS1FoodHobbiesLesson,
   sd3InggrisS2DaysSchoolLesson,
-  // SD Kelas 4–6 (3 materi lengkap 18 scene · 4 babak)
+  // SD Kelas 4 (8 materi lengkap 18 scene · 4 babak — 0 Preview Silabus)
+  sd4MtkS1PecahanCacahLesson,
+  sd4MtkS2LuasVolumeLesson,
   sd4IpasS1TumbuhanLesson,
+  sd4IpasS2GayaBudayaLesson,
+  sd4BindoS1KalimatHomonimLesson,
+  sd4BindoS2InfografikMajasLesson,
+  sd4InggrisS1DoingNumbersLesson,
+  sd4InggrisS2TimeTransportLesson,
+  // SD Kelas 5–6 (2 materi lengkap 18 scene · 4 babak)
   sd5MtkS1PecahanLesson,
   sd6IpasS1TataSuryaLesson,
   // SMP Kelas 7 (6 materi lengkap: 2× 18 scene + 4× 8 scene)
@@ -143,7 +158,14 @@ export {
   sd3BindoS2IdePokokPosterLesson,
   sd3InggrisS1FoodHobbiesLesson,
   sd3InggrisS2DaysSchoolLesson,
+  sd4MtkS1PecahanCacahLesson,
+  sd4MtkS2LuasVolumeLesson,
   sd4IpasS1TumbuhanLesson,
+  sd4IpasS2GayaBudayaLesson,
+  sd4BindoS1KalimatHomonimLesson,
+  sd4BindoS2InfografikMajasLesson,
+  sd4InggrisS1DoingNumbersLesson,
+  sd4InggrisS2TimeTransportLesson,
   sd5MtkS1PecahanLesson,
   sd6IpasS1TataSuryaLesson,
   smp7MtkS1AljabarLesson,
