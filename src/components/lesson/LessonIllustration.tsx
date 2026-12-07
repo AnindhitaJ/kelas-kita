@@ -239,12 +239,102 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
     case 'english-greetings':
       return (
         <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          {/* Morning Sky & Rolling Park Meadow */}
           <rect width="420" height="260" rx="28" fill="#E0F2FE" />
-          <circle cx="96" cy="84" r="34" fill="#FACC15" stroke="#EA580C" strokeWidth="4" />
-          <rect x="160" y="64" width="190" height="66" rx="24" fill="#FFFFFF" stroke="#0284C7" strokeWidth="4" />
-          <text x="255" y="106" textAnchor="middle" fill="#0369A1" fontSize="24" fontWeight="900">Good Morning!</text>
-          <rect x="90" y="152" width="180" height="58" rx="24" fill="#7C3AED" stroke="#5B21B6" strokeWidth="4" />
-          <text x="180" y="189" textAnchor="middle" fill="#FFFFFF" fontSize="22" fontWeight="900">Hello, Friend!</text>
+          <path d="M 0 198 Q 110 176 210 194 T 420 186 L 420 260 L 0 260 Z" fill="#BBF7D0" />
+          <path d="M 0 218 Q 150 202 290 216 T 420 210 L 420 260 L 0 260 Z" fill="#86EFAC" opacity="0.7" />
+
+          {/* Radiant Smiling Sun (Upper Left) */}
+          <g transform="translate(58, 56)">
+            {[0, 45, 90, 135, 180, 225, 270, 315].map((deg) => (
+              <line
+                key={deg}
+                x1="0"
+                y1="-25"
+                x2="0"
+                y2="-33"
+                stroke="#F59E0B"
+                strokeWidth="3.2"
+                strokeLinecap="round"
+                transform={`rotate(${deg})`}
+              />
+            ))}
+            <circle cx="0" cy="0" r="20" fill="#FDE047" stroke="#F59E0B" strokeWidth="3" />
+            <circle cx="-6" cy="-2" r="2" fill="#92400E" />
+            <circle cx="6" cy="-2" r="2" fill="#92400E" />
+            <path d="M -5 4 Q 0 9 5 4" stroke="#92400E" strokeWidth="2" strokeLinecap="round" />
+          </g>
+
+          {/* Fluffy Cloud */}
+          <g fill="#FFFFFF" opacity="0.92">
+            <circle cx="176" cy="44" r="12" />
+            <circle cx="192" cy="39" r="15" />
+            <circle cx="209" cy="45" r="11" />
+            <rect x="174" y="44" width="38" height="12" rx="6" />
+          </g>
+
+          {/* Left Student Waving */}
+          <g transform="translate(74, 178)">
+            {/* Waving Arm */}
+            <path d="M 16 14 Q 32 4 36 -14" stroke="#FED7AA" strokeWidth="8.5" strokeLinecap="round" />
+            <circle cx="37" cy="-16" r="5.5" fill="#FED7AA" stroke="#C2410C" strokeWidth="1.8" />
+            {/* Body / Shirt */}
+            <path d="M -22 40 C -22 14 22 14 22 40 Z" fill="#FB7185" stroke="#BE123C" strokeWidth="2.8" />
+            <path d="M -7 18 L 0 26 L 7 18" fill="#FFFFFF" />
+            {/* Hair & Head */}
+            <circle cx="0" cy="-4" r="21" fill="#1E293B" />
+            <circle cx="0" cy="0" r="18.5" fill="#FED7AA" stroke="#C2410C" strokeWidth="2.2" />
+            <path d="M -18 -5 C -12 -20 12 -20 18 -5 C 8 -12 -8 -12 -18 -5 Z" fill="#1E293B" />
+            {/* Happy Face */}
+            <circle cx="-6.5" cy="-1" r="2.2" fill="#1E293B" />
+            <circle cx="6.5" cy="-1" r="2.2" fill="#1E293B" />
+            <circle cx="-11" cy="3.5" r="3" fill="#FDA4AF" opacity="0.85" />
+            <circle cx="11" cy="3.5" r="3" fill="#FDA4AF" opacity="0.85" />
+            <path d="M -5 6 Q 0 11 5 6" stroke="#9A3412" strokeWidth="2.2" strokeLinecap="round" />
+          </g>
+
+          {/* Right Student Waving */}
+          <g transform="translate(346, 178)">
+            {/* Waving Arm */}
+            <path d="M -16 14 Q -32 4 -36 -14" stroke="#FDE68A" strokeWidth="8.5" strokeLinecap="round" />
+            <circle cx="-37" cy="-16" r="5.5" fill="#FDE68A" stroke="#B45309" strokeWidth="1.8" />
+            {/* Body / Shirt */}
+            <path d="M -22 40 C -22 14 22 14 22 40 Z" fill="#7C3AED" stroke="#4C1D95" strokeWidth="2.8" />
+            <path d="M -7 18 L 0 26 L 7 18" fill="#FDE047" />
+            {/* Hair Back & Bob */}
+            <circle cx="0" cy="-2" r="22" fill="#4C1D95" />
+            <circle cx="-18" cy="4" r="8" fill="#4C1D95" />
+            <circle cx="18" cy="4" r="8" fill="#4C1D95" />
+            {/* Face */}
+            <circle cx="0" cy="0" r="18" fill="#FDE68A" stroke="#B45309" strokeWidth="2.2" />
+            <path d="M -17 -5 C -10 -19 10 -19 17 -5 C 6 -12 -6 -12 -17 -5 Z" fill="#4C1D95" />
+            {/* Happy Face */}
+            <circle cx="-6" cy="-1" r="2.2" fill="#1E293B" />
+            <circle cx="6" cy="-1" r="2.2" fill="#1E293B" />
+            <circle cx="-10.5" cy="3.5" r="3" fill="#FB7185" opacity="0.65" />
+            <circle cx="10.5" cy="3.5" r="3" fill="#FB7185" opacity="0.65" />
+            <path d="M -5 6 Q 0 11 5 6" stroke="#92400E" strokeWidth="2.2" strokeLinecap="round" />
+          </g>
+
+          {/* Speech Bubble 1 (Left Student -> Good Morning!) */}
+          <g>
+            <rect x="116" y="68" width="174" height="50" rx="20" fill="#FFFFFF" stroke="#0284C7" strokeWidth="3.5" />
+            <polygon points="134,116 116,132 152,116" fill="#FFFFFF" stroke="#0284C7" strokeWidth="3.2" strokeLinejoin="round" />
+            <line x1="133" y1="115" x2="152" y2="115" stroke="#FFFFFF" strokeWidth="5" />
+            <text x="203" y="100" textAnchor="middle" fill="#0369A1" fontSize="20" fontWeight="900">Good Morning!</text>
+          </g>
+
+          {/* Speech Bubble 2 (Right Student -> Hello, Friend!) */}
+          <g>
+            <rect x="136" y="136" width="166" height="48" rx="20" fill="#7C3AED" stroke="#5B21B6" strokeWidth="3.5" />
+            <polygon points="270,182 294,196 284,180" fill="#7C3AED" stroke="#5B21B6" strokeWidth="3.2" strokeLinejoin="round" />
+            <line x1="269" y1="181" x2="285" y2="181" stroke="#7C3AED" strokeWidth="5" />
+            <text x="219" y="167" textAnchor="middle" fill="#FFFFFF" fontSize="19" fontWeight="900">Hello, Friend!</text>
+          </g>
+
+          {/* Little Sparkle Accents */}
+          <circle cx="308" cy="112" r="4.5" fill="#FACC15" />
+          <circle cx="114" cy="156" r="4" fill="#FB7185" />
         </svg>
       );
 
@@ -470,14 +560,68 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
     case 'fable-moral':
       return (
         <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
+          {/* Warm Pastel Sky & Soft Meadow */}
           <rect width="420" height="260" rx="28" fill="#FEF3C7" />
-          {/* Big Heart Badge */}
-          <path d="M210 198 C142 152 114 114 134 80 C150 54 186 58 210 86 C234 58 270 54 286 80 C306 114 278 152 210 198 Z" fill="#FB7185" stroke="#BE123C" strokeWidth="5" />
-          <text x="210" y="134" textAnchor="middle" fill="#FFFFFF" fontSize="22" fontWeight="900">BAIK HATI</text>
-          <circle cx="80" cy="70" r="10" fill="#FACC15" />
-          <circle cx="340" cy="76" r="10" fill="#34D399" />
-          <circle cx="96" cy="204" r="8" fill="#38BDF8" />
-          <circle cx="326" cy="204" r="8" fill="#7C3AED" />
+          <path d="M 0 198 Q 105 178 210 194 T 420 186 L 420 260 L 0 260 Z" fill="#DCFCE7" />
+          <path d="M 0 218 Q 140 206 280 218 T 420 212 L 420 260 L 0 260 Z" fill="#BBF7D0" opacity="0.7" />
+
+          {/* Soft Radiant Glow behind Center */}
+          <circle cx="210" cy="116" r="72" fill="#FEF9C3" opacity="0.9" />
+          <circle cx="210" cy="116" r="54" fill="#FFFFFF" opacity="0.65" />
+
+          {/* Sprouting Leaves on Left & Right */}
+          <g transform="translate(122, 134)">
+            <path d="M 12 24 Q -6 8 -20 -10" stroke="#15803D" strokeWidth="3.5" strokeLinecap="round" />
+            <path d="M -8 4 Q -26 -2 -26 -18 Q -8 -16 -8 4 Z" fill="#4ADE80" stroke="#15803D" strokeWidth="2.2" strokeLinejoin="round" />
+            <path d="M 2 14 Q 18 2 12 -14 Q -2 -6 2 14 Z" fill="#22C55E" stroke="#15803D" strokeWidth="2.2" strokeLinejoin="round" />
+          </g>
+          <g transform="translate(298, 134)">
+            <path d="M -12 24 Q 6 8 20 -10" stroke="#15803D" strokeWidth="3.5" strokeLinecap="round" />
+            <path d="M 8 4 Q 26 -2 26 -18 Q 8 -16 8 4 Z" fill="#4ADE80" stroke="#15803D" strokeWidth="2.2" strokeLinejoin="round" />
+            <path d="M -2 14 Q -18 2 -12 -14 Q 2 -6 -2 14 Z" fill="#22C55E" stroke="#15803D" strokeWidth="2.2" strokeLinejoin="round" />
+          </g>
+
+          {/* Cute Open Storybook at Bottom-Center */}
+          <g transform="translate(210, 178)">
+            {/* Book Cover */}
+            <path d="M -78 10 Q -40 2 0 12 Q 40 2 78 10 L 72 26 Q 36 18 0 26 Q -36 18 -72 26 Z" fill="#7C3AED" stroke="#4C1D95" strokeWidth="2.8" strokeLinejoin="round" />
+            {/* Left & Right Curved Pages */}
+            <path d="M -72 8 Q -36 -6 0 6 L 0 20 Q -36 10 -68 20 Z" fill="#FFFFFF" stroke="#DDD6FE" strokeWidth="2.2" strokeLinejoin="round" />
+            <path d="M 72 8 Q 36 -6 0 6 L 0 20 Q 36 10 68 20 Z" fill="#FAF5FF" stroke="#DDD6FE" strokeWidth="2.2" strokeLinejoin="round" />
+            <line x1="0" y1="6" x2="0" y2="22" stroke="#A78BFA" strokeWidth="2.5" />
+          </g>
+
+          {/* Glossy Smiling Heart Medallion */}
+          <g transform="translate(210, 110)">
+            <path
+              d="M 0 56 C -54 22 -74 -12 -56 -40 C -42 -62 -14 -56 0 -34 C 14 -56 42 -62 56 -40 C 74 -12 54 22 0 56 Z"
+              fill="#FB7185"
+              stroke="#BE123C"
+              strokeWidth="4"
+              strokeLinejoin="round"
+            />
+            {/* Glossy Highlight */}
+            <path d="M -42 -30 C -36 -42 -22 -44 -14 -36" stroke="#FFE4E6" strokeWidth="4.5" strokeLinecap="round" opacity="0.85" />
+            {/* Cute Smiling Face on Heart */}
+            <circle cx="-18" cy="-8" r="3.5" fill="#4C0519" />
+            <circle cx="18" cy="-8" r="3.5" fill="#4C0519" />
+            <circle cx="-19" cy="-9.5" r="1.2" fill="#FFFFFF" />
+            <circle cx="17" cy="-9.5" r="1.2" fill="#FFFFFF" />
+            <circle cx="-26" cy="-1" r="4.5" fill="#FDA4AF" opacity="0.85" />
+            <circle cx="26" cy="-1" r="4.5" fill="#FDA4AF" opacity="0.85" />
+            <path d="M -9 2 Q 0 12 9 2" stroke="#4C0519" strokeWidth="3" strokeLinecap="round" />
+          </g>
+
+          {/* Floating Mini Hearts & 4-Point Sparkles */}
+          <path d="M 78 96 C 68 89 65 82 69 77 C 72 73 76 76 78 79 C 80 76 84 73 87 77 C 91 82 88 89 78 96 Z" fill="#FB7185" />
+          <path d="M 342 108 C 333 102 330 96 334 91 C 337 88 340 90 342 93 C 344 90 347 88 350 91 C 354 96 351 102 342 108 Z" fill="#38BDF8" />
+          {/* 4-point Stars */}
+          <path d="M 118 60 L 121 69 L 130 72 L 121 75 L 118 84 L 115 75 L 106 72 L 115 69 Z" fill="#FACC15" stroke="#CA8A04" strokeWidth="1.2" />
+          <path d="M 306 66 L 308 73 L 315 75 L 308 77 L 306 84 L 304 77 L 297 75 L 304 73 Z" fill="#A78BFA" />
+
+          {/* Clean Bottom Ribbon Pill */}
+          <rect x="116" y="216" width="188" height="28" rx="14" fill="#FFFFFF" stroke="#FB7185" strokeWidth="2.5" />
+          <text x="210" y="234.5" textAnchor="middle" fill="#BE123C" fontSize="13.5" fontWeight="900">Kindness · Baik Hati ✨</text>
         </svg>
       );
 
@@ -1426,20 +1570,56 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
       return (
         <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
           <rect width="420" height="260" rx="28" fill="#FEF9C3" />
-          {/* Left: Old Price */}
-          <rect x="28" y="54" width="146" height="148" rx="22" fill="#FFFFFF" stroke="#CA8A04" strokeWidth="4" />
-          <text x="101" y="96" textAnchor="middle" fontSize="34" fill="#1E293B">🍜</text>
-          <text x="101" y="136" textAnchor="middle" fill="#713F12" fontSize="15" fontWeight="900">Dulu (1998)</text>
-          <text x="101" y="170" textAnchor="middle" fill="#059669" fontSize="22" fontWeight="900">Rp1.000</text>
-          {/* Rising Arrow */}
-          <path d="M188 128 H232" stroke="#FB7185" strokeWidth="6" strokeLinecap="round" />
-          <text x="210" y="114" textAnchor="middle" fill="#BE123C" fontSize="13" fontWeight="900">INFLASI</text>
-          {/* Right: Now Price */}
-          <rect x="246" y="54" width="146" height="148" rx="22" fill="#FFE4E6" stroke="#FB7185" strokeWidth="4" />
-          <text x="319" y="96" textAnchor="middle" fontSize="34" fill="#1E293B">🍜</text>
-          <text x="319" y="136" textAnchor="middle" fill="#9F1239" fontSize="15" fontWeight="900">Sekarang</text>
-          <text x="319" y="170" textAnchor="middle" fill="#BE123C" fontSize="22" fontWeight="900">Rp15.000</text>
-          <text x="210" y="234" textAnchor="middle" fill="#713F12" fontSize="15" fontWeight="900">Harga Umum Naik Terus-Menerus = Inflasi</text>
+
+          {/* Left Card: 1998 Bakso (Rp1.000) */}
+          <rect x="20" y="50" width="148" height="152" rx="22" fill="#FFFFFF" stroke="#CA8A04" strokeWidth="3.5" />
+          {/* Cute Vector Bakso Bowl */}
+          <g transform="translate(94, 102)">
+            <path d="M -12 -24 Q -15 -31 -10 -36" stroke="#94A3B8" strokeWidth="2.2" strokeLinecap="round" />
+            <path d="M 4 -26 Q 1 -33 6 -38" stroke="#94A3B8" strokeWidth="2.2" strokeLinecap="round" />
+            {/* Meatballs & Noodles */}
+            <circle cx="-11" cy="-9" r="8.5" fill="#A16207" stroke="#713F12" strokeWidth="2" />
+            <circle cx="10" cy="-9" r="8.5" fill="#A16207" stroke="#713F12" strokeWidth="2" />
+            <circle cx="0" cy="-14" r="9" fill="#B45309" stroke="#713F12" strokeWidth="2" />
+            <circle cx="-4" cy="-16" r="2.2" fill="#4ADE80" />
+            <circle cx="8" cy="-14" r="2" fill="#22C55E" />
+            {/* Bowl */}
+            <path d="M -30 -4 L 30 -4 C 28 18 16 26 0 26 C -16 26 -28 18 -30 -4 Z" fill="#38BDF8" stroke="#0284C7" strokeWidth="2.8" />
+            <path d="M -22 6 Q 0 12 22 6" stroke="#E0F2FE" strokeWidth="2.5" strokeLinecap="round" />
+            <rect x="-12" y="25" width="24" height="5" rx="2.5" fill="#0284C7" />
+          </g>
+          <text x="94" y="152" textAnchor="middle" fill="#713F12" fontSize="13.5" fontWeight="900">Dulu (1998)</text>
+          <rect x="44" y="162" width="100" height="28" rx="14" fill="#DCFCE7" stroke="#10B981" strokeWidth="2" />
+          <text x="94" y="181" textAnchor="middle" fill="#065F46" fontSize="16" fontWeight="900">Rp1.000</text>
+
+          {/* Center: Rising Inflation Arrow & Mini Trend */}
+          <g transform="translate(210, 126)">
+            <rect x="-34" y="-34" width="68" height="24" rx="12" fill="#FB7185" />
+            <text x="0" y="-18" textAnchor="middle" fill="#FFFFFF" fontSize="11.5" fontWeight="900">INFLASI</text>
+            <polyline points="-28,22 -8,6 4,14 26,-6" stroke="#E11D48" strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" />
+            <polyline points="14,-6 26,-6 26,6" stroke="#E11D48" strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" />
+          </g>
+
+          {/* Right Card: Sekarang Bakso (Rp15.000) */}
+          <rect x="252" y="50" width="148" height="152" rx="22" fill="#FFF1F2" stroke="#FB7185" strokeWidth="3.5" />
+          {/* Same Cute Vector Bakso Bowl + Gold Coins */}
+          <g transform="translate(326, 102)">
+            <path d="M -12 -24 Q -15 -31 -10 -36" stroke="#FB7185" strokeWidth="2.2" strokeLinecap="round" opacity="0.7" />
+            <path d="M 4 -26 Q 1 -33 6 -38" stroke="#FB7185" strokeWidth="2.2" strokeLinecap="round" opacity="0.7" />
+            <circle cx="-11" cy="-9" r="8.5" fill="#A16207" stroke="#713F12" strokeWidth="2" />
+            <circle cx="10" cy="-9" r="8.5" fill="#A16207" stroke="#713F12" strokeWidth="2" />
+            <circle cx="0" cy="-14" r="9" fill="#B45309" stroke="#713F12" strokeWidth="2" />
+            <circle cx="-4" cy="-16" r="2.2" fill="#4ADE80" />
+            <circle cx="8" cy="-14" r="2" fill="#22C55E" />
+            <path d="M -30 -4 L 30 -4 C 28 18 16 26 0 26 C -16 26 -28 18 -30 -4 Z" fill="#FB7185" stroke="#BE123C" strokeWidth="2.8" />
+            <path d="M -22 6 Q 0 12 22 6" stroke="#FFE4E6" strokeWidth="2.5" strokeLinecap="round" />
+            <rect x="-12" y="25" width="24" height="5" rx="2.5" fill="#BE123C" />
+          </g>
+          <text x="326" y="152" textAnchor="middle" fill="#9F1239" fontSize="13.5" fontWeight="900">Sekarang</text>
+          <rect x="272" y="162" width="108" height="28" rx="14" fill="#FFE4E6" stroke="#E11D48" strokeWidth="2" />
+          <text x="326" y="181" textAnchor="middle" fill="#BE123C" fontSize="16" fontWeight="900">Rp15.000</text>
+
+          <text x="210" y="236" textAnchor="middle" fill="#713F12" fontSize="15.5" fontWeight="900">Harga Umum Naik Terus-Menerus = Inflasi 📈</text>
         </svg>
       );
 
@@ -3168,21 +3348,47 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
       return (
         <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
           <rect width="420" height="260" rx="28" fill="#FAF5FF" />
-          {/* Left: Asosiatif */}
-          <rect x="24" y="50" width="180" height="148" rx="20" fill="#ECFDF5" stroke="#10B981" strokeWidth="3.5" />
-          <text x="114" y="96" textAnchor="middle" fontSize="34" fill="#1E293B">🤝 🌱</text>
-          <text x="114" y="136" textAnchor="middle" fill="#065F46" fontSize="14.5" fontWeight="900">ASOSIATIF</text>
-          <text x="114" y="160" textAnchor="middle" fill="#047857" fontSize="11.5" fontWeight="800">Kerja Sama · Akomodasi</text>
-          <text x="114" y="178" textAnchor="middle" fill="#047857" fontSize="11.5" fontWeight="800">Asimilasi · Akulturasi</text>
 
-          {/* Right: Disosiatif */}
-          <rect x="216" y="50" width="180" height="148" rx="20" fill="#FFF1F2" stroke="#FB7185" strokeWidth="3.5" />
-          <text x="306" y="96" textAnchor="middle" fontSize="34" fill="#1E293B">⚡ 🥊</text>
-          <text x="306" y="136" textAnchor="middle" fill="#9F1239" fontSize="14.5" fontWeight="900">DISOSIATIF</text>
-          <text x="306" y="160" textAnchor="middle" fill="#BE123C" fontSize="11.5" fontWeight="800">Persaingan · Kontravensi</text>
-          <text x="306" y="178" textAnchor="middle" fill="#BE123C" fontSize="11.5" fontWeight="800">Konflik Sosial</text>
+          {/* Left Card: ASOSIATIF (Two Smiling People + Heart Harmony) */}
+          <rect x="22" y="48" width="182" height="154" rx="22" fill="#ECFDF5" stroke="#10B981" strokeWidth="3.5" />
+          <g transform="translate(113, 94)">
+            {/* Connecting Harmony Arc + Heart */}
+            <path d="M -28 8 Q 0 -10 28 8" stroke="#10B981" strokeWidth="3" strokeDasharray="4 3" />
+            <path d="M 0 -10 C -8 -16 -11 -22 -7 -26 C -4 -28 0 -25 0 -22 C 0 -25 4 -28 7 -26 C 11 -22 8 -16 0 -10 Z" fill="#FB7185" />
+            {/* Left Person */}
+            <circle cx="-34" cy="-6" r="13" fill="#FED7AA" stroke="#059669" strokeWidth="2.4" />
+            <path d="M -46 -10 C -40 -20 -28 -20 -22 -10 Z" fill="#065F46" />
+            <path d="M -50 22 C -48 8 -20 8 -18 22 Z" fill="#10B981" stroke="#047857" strokeWidth="2.2" />
+            {/* Right Person */}
+            <circle cx="34" cy="-6" r="13" fill="#FDE68A" stroke="#059669" strokeWidth="2.4" />
+            <path d="M 22 -10 C 28 -20 40 -20 46 -10 Z" fill="#065F46" />
+            <path d="M 18 22 C 20 8 48 8 50 22 Z" fill="#38BDF8" stroke="#0284C7" strokeWidth="2.2" />
+          </g>
+          <rect x="52" y="128" width="122" height="24" rx="12" fill="#10B981" />
+          <text x="113" y="144" textAnchor="middle" fill="#FFFFFF" fontSize="12.5" fontWeight="900">ASOSIATIF</text>
+          <text x="113" y="170" textAnchor="middle" fill="#047857" fontSize="11.5" fontWeight="800">Kerja Sama · Akomodasi</text>
+          <text x="113" y="187" textAnchor="middle" fill="#047857" fontSize="11.5" fontWeight="800">Asimilasi · Akulturasi</text>
 
-          <text x="210" y="232" textAnchor="middle" fill="#5B21B6" fontSize="16.5" fontWeight="900">Interaksi &amp; Lembaga Sosial (Sosiologi)! 🤝</text>
+          {/* Right Card: DISOSIATIF (Opposing Clouds + Lightning Bolt) */}
+          <rect x="216" y="48" width="182" height="154" rx="22" fill="#FFF1F2" stroke="#FB7185" strokeWidth="3.5" />
+          <g transform="translate(307, 94)">
+            {/* Left Opposing Speech Bubble */}
+            <rect x="-66" y="-22" width="44" height="32" rx="12" fill="#FFFFFF" stroke="#E11D48" strokeWidth="2.5" />
+            <line x1="-54" y1="-10" x2="-34" y2="-10" stroke="#FB7185" strokeWidth="3" strokeLinecap="round" />
+            <line x1="-54" y1="-2" x2="-40" y2="-2" stroke="#FDA4AF" strokeWidth="3" strokeLinecap="round" />
+            {/* Right Opposing Speech Bubble */}
+            <rect x="22" y="-22" width="44" height="32" rx="12" fill="#FFFFFF" stroke="#E11D48" strokeWidth="2.5" />
+            <line x1="34" y1="-10" x2="54" y2="-10" stroke="#FB7185" strokeWidth="3" strokeLinecap="round" />
+            <line x1="40" y1="-2" x2="54" y2="-2" stroke="#FDA4AF" strokeWidth="3" strokeLinecap="round" />
+            {/* Center Lightning Bolt */}
+            <polygon points="4,-26 -10,2 0,2 -6,24 12,-4 2,-4" fill="#FACC15" stroke="#B45309" strokeWidth="2.2" strokeLinejoin="round" />
+          </g>
+          <rect x="246" y="128" width="122" height="24" rx="12" fill="#E11D48" />
+          <text x="307" y="144" textAnchor="middle" fill="#FFFFFF" fontSize="12.5" fontWeight="900">DISOSIATIF</text>
+          <text x="307" y="170" textAnchor="middle" fill="#BE123C" fontSize="11.5" fontWeight="800">Persaingan · Kontravensi</text>
+          <text x="307" y="187" textAnchor="middle" fill="#BE123C" fontSize="11.5" fontWeight="800">Konflik Sosial</text>
+
+          <text x="210" y="236" textAnchor="middle" fill="#5B21B6" fontSize="16.5" fontWeight="900">Interaksi &amp; Lembaga Sosial (Sosiologi)! 🤝</text>
         </svg>
       );
 
@@ -3190,12 +3396,52 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
       return (
         <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
           <rect width="420" height="260" rx="28" fill="#FEF3C7" />
-          <rect x="28" y="52" width="364" height="144" rx="22" fill="#FFFFFF" stroke="#CA8A04" strokeWidth="4" />
-          <text x="210" y="94" textAnchor="middle" fontSize="32" fill="#1E293B">🌍 🤝 ⚖️</text>
-          <text x="210" y="132" textAnchor="middle" fill="#713F12" fontSize="16" fontWeight="900">Resolusi Konflik &amp; Multikultural</text>
-          <text x="210" y="158" textAnchor="middle" fill="#854D0E" fontSize="12.5" fontWeight="800">Mediasi · Arbitrase · Konsiliasi · Toleransi</text>
-          <text x="210" y="180" textAnchor="middle" fill="#059669" fontSize="12.5" fontWeight="900">Harmoni dalam Keberagaman!</text>
-          <text x="210" y="232" textAnchor="middle" fill="#713F12" fontSize="16.5" fontWeight="900">Konflik Sosial &amp; Harmoni Multikultural! ⚖️</text>
+
+          {/* Left Card: Golden Scales of Justice (Resolusi Konflik) */}
+          <rect x="22" y="48" width="174" height="154" rx="22" fill="#FFFFFF" stroke="#CA8A04" strokeWidth="3.5" />
+          <g transform="translate(109, 114)">
+            {/* Base & Pillar */}
+            <rect x="-26" y="34" width="52" height="8" rx="4" fill="#CA8A04" />
+            <line x1="0" y1="-34" x2="0" y2="34" stroke="#B45309" strokeWidth="5" strokeLinecap="round" />
+            <circle cx="0" cy="-36" r="6" fill="#FACC15" stroke="#B45309" strokeWidth="2.5" />
+            {/* Crossbeam */}
+            <line x1="-44" y1="-22" x2="44" y2="-22" stroke="#CA8A04" strokeWidth="4.5" strokeLinecap="round" />
+            {/* Left Pan */}
+            <line x1="-40" y1="-22" x2="-52" y2="8" stroke="#92400E" strokeWidth="2" />
+            <line x1="-40" y1="-22" x2="-28" y2="8" stroke="#92400E" strokeWidth="2" />
+            <path d="M -56 8 L -24 8 C -26 20 -54 20 -56 8 Z" fill="#FDE047" stroke="#CA8A04" strokeWidth="2.4" />
+            {/* Right Pan */}
+            <line x1="40" y1="-22" x2="28" y2="8" stroke="#92400E" strokeWidth="2" />
+            <line x1="40" y1="-22" x2="52" y2="8" stroke="#92400E" strokeWidth="2" />
+            <path d="M 24 8 L 56 8 C 54 20 26 20 24 8 Z" fill="#FDE047" stroke="#CA8A04" strokeWidth="2.4" />
+          </g>
+          <rect x="42" y="168" width="134" height="23" rx="11.5" fill="#FEF9C3" stroke="#EAB308" strokeWidth="2" />
+          <text x="109" y="183.5" textAnchor="middle" fill="#854D0E" fontSize="11.5" fontWeight="900">Resolusi Konflik</text>
+
+          {/* Right Card: Multicultural Harmony Globe & Diverse Friends */}
+          <rect x="208" y="48" width="190" height="154" rx="22" fill="#ECFDF5" stroke="#10B981" strokeWidth="3.5" />
+          <g transform="translate(303, 106)">
+            {/* Globe */}
+            <circle cx="0" cy="0" r="30" fill="#38BDF8" stroke="#0284C7" strokeWidth="2.8" />
+            <path d="M -18 -14 Q -4 -22 8 -8 Q 2 8 -14 4 Z" fill="#4ADE80" />
+            <path d="M 6 6 Q 20 2 22 14 Q 10 22 2 14 Z" fill="#22C55E" />
+            {/* 3 Diverse Mini Avatars around Globe */}
+            <g transform="translate(-44, 16)">
+              <circle cx="0" cy="-6" r="10" fill="#FED7AA" stroke="#7C3AED" strokeWidth="2" />
+              <path d="M -12 14 C -10 4 10 4 12 14 Z" fill="#7C3AED" />
+            </g>
+            <g transform="translate(44, 16)">
+              <circle cx="0" cy="-6" r="10" fill="#FDE68A" stroke="#E11D48" strokeWidth="2" />
+              <path d="M -12 14 C -10 4 10 4 12 14 Z" fill="#FB7185" />
+            </g>
+            <g transform="translate(0, -34)">
+              <circle cx="0" cy="0" r="9" fill="#FEF08A" stroke="#059669" strokeWidth="2" />
+            </g>
+          </g>
+          <rect x="224" y="168" width="158" height="23" rx="11.5" fill="#D1FAE5" stroke="#10B981" strokeWidth="2" />
+          <text x="303" y="183.5" textAnchor="middle" fill="#065F46" fontSize="11" fontWeight="900">Mediasi · Toleransi</text>
+
+          <text x="210" y="236" textAnchor="middle" fill="#713F12" fontSize="16.5" fontWeight="900">Konflik Sosial &amp; Harmoni Multikultural! ⚖️</text>
         </svg>
       );
 
@@ -3203,20 +3449,82 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
       return (
         <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
           <rect width="420" height="260" rx="28" fill="#E0F2FE" />
-          {/* Left: Satellite Remote Sensing */}
-          <rect x="24" y="50" width="180" height="148" rx="20" fill="#1E1B4B" stroke="#38BDF8" strokeWidth="3.5" />
-          <text x="114" y="96" textAnchor="middle" fontSize="32" fill="#1E293B">🛰️</text>
-          <path d="M114 110 L78 156 M114 110 L150 156" stroke="#FACC15" strokeWidth="3" strokeDasharray="5 5" />
-          <text x="114" y="176" textAnchor="middle" fill="#BAE6FD" fontSize="12.5" fontWeight="900">Penginderaan Jauh</text>
 
-          {/* Right: GIS Layers */}
-          <rect x="216" y="50" width="180" height="148" rx="20" fill="#FFFFFF" stroke="#0284C7" strokeWidth="3.5" />
-          <polygon points="248,96 306,76 364,96 306,116" fill="#34D399" stroke="#059669" strokeWidth="2.5" />
-          <polygon points="248,124 306,104 364,124 306,144" fill="#38BDF8" stroke="#0284C7" strokeWidth="2.5" />
-          <polygon points="248,152 306,132 364,152 306,172" fill="#FACC15" stroke="#CA8A04" strokeWidth="2.5" />
-          <text x="306" y="188" textAnchor="middle" fill="#0369A1" fontSize="12" fontWeight="900">Layer Overlay SIG</text>
+          {/* Left Card: Satellite Remote Sensing over Earth Horizon */}
+          <rect x="22" y="48" width="182" height="154" rx="22" fill="#1E1B4B" stroke="#38BDF8" strokeWidth="3.5" />
+          {/* Twinkling Stars */}
+          <circle cx="44" cy="70" r="2.2" fill="#FDE047" />
+          <circle cx="176" cy="68" r="2.5" fill="#BAE6FD" />
+          <circle cx="52" cy="116" r="1.8" fill="#E0E7FF" />
+          <circle cx="184" cy="112" r="2" fill="#FDE047" />
 
-          <text x="210" y="232" textAnchor="middle" fill="#0C4A6E" fontSize="16.5" fontWeight="900">Konsep Geografi, Inderaja &amp; SIG! 🛰️🗺️</text>
+          {/* Translucent Scanning Beam Cone */}
+          <polygon points="113,98 62,162 164,162" fill="#38BDF8" opacity="0.22" />
+          <path d="M 113 98 L 62 162 M 113 98 L 164 162" stroke="#FDE047" strokeWidth="2.2" strokeDasharray="4 4" />
+          {/* Radar Wave Arcs */}
+          <path d="M 96 122 Q 113 130 130 122" stroke="#7DD3FC" strokeWidth="2.2" strokeLinecap="round" opacity="0.85" />
+          <path d="M 85 138 Q 113 148 141 138" stroke="#38BDF8" strokeWidth="2.2" strokeLinecap="round" opacity="0.7" />
+
+          {/* Curved Earth Horizon inside Left Card */}
+          <path d="M 24 176 Q 113 140 202 176 L 202 182 C 202 193 193 200 182 200 L 44 200 C 33 200 24 193 24 182 Z" fill="#0284C7" />
+          <path d="M 54 168 Q 84 156 110 166 Q 94 178 68 176 Z" fill="#34D399" />
+          <path d="M 126 164 Q 154 156 176 168 Q 158 178 134 174 Z" fill="#4ADE80" />
+
+          {/* Cute 2D Vector Satellite */}
+          <g transform="translate(113, 82) rotate(-14)">
+            {/* Left Solar Wing */}
+            <rect x="-42" y="-10" width="26" height="20" rx="3" fill="#0284C7" stroke="#BAE6FD" strokeWidth="2" />
+            <line x1="-29" y1="-10" x2="-29" y2="10" stroke="#BAE6FD" strokeWidth="1.4" />
+            <line x1="-42" y1="0" x2="-16" y2="0" stroke="#BAE6FD" strokeWidth="1.4" />
+            {/* Right Solar Wing */}
+            <rect x="16" y="-10" width="26" height="20" rx="3" fill="#0284C7" stroke="#BAE6FD" strokeWidth="2" />
+            <line x1="29" y1="-10" x2="29" y2="10" stroke="#BAE6FD" strokeWidth="1.4" />
+            <line x1="16" y1="0" x2="42" y2="0" stroke="#BAE6FD" strokeWidth="1.4" />
+            {/* Center Hub */}
+            <rect x="-12" y="-12" width="24" height="24" rx="5" fill="#F8FAFC" stroke="#64748B" strokeWidth="2.2" />
+            <circle cx="0" cy="0" r="5" fill="#FACC15" stroke="#CA8A04" strokeWidth="1.6" />
+            {/* Sensor Dish */}
+            <path d="M -7 13 Q 0 21 7 13" stroke="#FDE047" strokeWidth="2.5" strokeLinecap="round" fill="none" />
+          </g>
+
+          <rect x="44" y="172" width="138" height="22" rx="11" fill="#0F172A" opacity="0.85" />
+          <text x="113" y="187" textAnchor="middle" fill="#BAE6FD" fontSize="11.5" fontWeight="900">Penginderaan Jauh</text>
+
+          {/* Right Card: Detailed Isometric GIS Overlay Layers */}
+          <rect x="216" y="48" width="182" height="154" rx="22" fill="#FFFFFF" stroke="#0284C7" strokeWidth="3.5" />
+
+          {/* Bottom Layer: Urban & Road Grid (Amber) */}
+          <g>
+            <polygon points="244,148 307,126 370,148 307,170" fill="#FEF08A" stroke="#CA8A04" strokeWidth="2.6" strokeLinejoin="round" />
+            <line x1="276" y1="137" x2="338" y2="159" stroke="#D97706" strokeWidth="2" opacity="0.7" />
+            <line x1="276" y1="159" x2="338" y2="137" stroke="#D97706" strokeWidth="2" opacity="0.7" />
+          </g>
+
+          {/* Middle Layer: Hydrology / River (Cyan) */}
+          <g>
+            <polygon points="244,122 307,100 370,122 307,144" fill="#BAE6FD" stroke="#0284C7" strokeWidth="2.6" strokeLinejoin="round" />
+            <path d="M 272 122 Q 296 112 308 122 T 342 120" stroke="#0284C7" strokeWidth="3.5" strokeLinecap="round" fill="none" />
+          </g>
+
+          {/* Top Layer: Vegetation / Forest (Mint) */}
+          <g>
+            <polygon points="244,96 307,74 370,96 307,118" fill="#86EFAC" stroke="#059669" strokeWidth="2.6" strokeLinejoin="round" />
+            {/* Tiny stylized contour & trees */}
+            <circle cx="286" cy="94" r="5" fill="#15803D" />
+            <circle cx="326" cy="96" r="5" fill="#15803D" />
+            <circle cx="307" cy="103" r="4" fill="#059669" />
+          </g>
+
+          {/* Coral Map Pin Hovering on Top */}
+          <g transform="translate(307, 74)">
+            <path d="M 0 12 C -8 2 -11 -4 -11 -9 A 11 11 0 1 1 11 -9 C 11 -4 8 2 0 12 Z" fill="#FB7185" stroke="#BE123C" strokeWidth="2.2" />
+            <circle cx="0" cy="-9" r="4" fill="#FFFFFF" />
+          </g>
+
+          <rect x="242" y="172" width="130" height="22" rx="11" fill="#E0F2FE" stroke="#0284C7" strokeWidth="1.8" />
+          <text x="307" y="187" textAnchor="middle" fill="#0369A1" fontSize="11.5" fontWeight="900">Layer Overlay SIG</text>
+
+          <text x="210" y="236" textAnchor="middle" fill="#0C4A6E" fontSize="16.5" fontWeight="900">Konsep Geografi, Inderaja &amp; SIG! 🛰️🗺️</text>
         </svg>
       );
 
@@ -3224,19 +3532,49 @@ export const LessonIllustration: React.FC<LessonIllustrationProps> = ({
       return (
         <svg viewBox="0 0 420 260" className={`w-full h-auto ${className}`} fill="none">
           <rect width="420" height="260" rx="28" fill="#ECFDF5" />
-          {/* Left: Wallace & Weber */}
-          <rect x="24" y="50" width="180" height="148" rx="20" fill="#FFFFFF" stroke="#10B981" strokeWidth="3.5" />
-          <text x="114" y="96" textAnchor="middle" fontSize="28" fill="#1E293B">🐅 | 🦎 | 🦘</text>
-          <text x="114" y="136" textAnchor="middle" fill="#065F46" fontSize="13.5" fontWeight="900">Garis Wallace &amp; Weber</text>
-          <text x="114" y="160" textAnchor="middle" fill="#047857" fontSize="11.5" fontWeight="800">Asiatis · Peralihan · Australis</text>
 
-          {/* Right: Disaster Mitigation */}
-          <rect x="216" y="50" width="180" height="148" rx="20" fill="#FFF1F2" stroke="#FB7185" strokeWidth="3.5" />
-          <text x="306" y="96" textAnchor="middle" fontSize="32" fill="#1E293B">🌋 🌊 🛡️</text>
-          <text x="306" y="136" textAnchor="middle" fill="#9F1239" fontSize="13.5" fontWeight="900">Mitigasi Bencana</text>
-          <text x="306" y="160" textAnchor="middle" fill="#BE123C" fontSize="11.5" fontWeight="800">Pra · Saat · Pasca Bencana</text>
+          {/* Left Card: Wallace & Weber Archipelago Map */}
+          <rect x="22" y="48" width="182" height="154" rx="22" fill="#FFFFFF" stroke="#10B981" strokeWidth="3.5" />
+          {/* Ocean Box inside Card */}
+          <rect x="34" y="60" width="158" height="74" rx="14" fill="#E0F2FE" stroke="#BAE6FD" strokeWidth="2" />
+          {/* 3 Stylized Nusantara Island Zones */}
+          {/* Asiatis (Sumatra-Java-Kalimantan) */}
+          <path d="M 44 96 L 62 78 L 76 92 L 70 112 L 48 110 Z" fill="#34D399" stroke="#059669" strokeWidth="2" strokeLinejoin="round" />
+          {/* Peralihan (Sulawesi) */}
+          <path d="M 102 82 L 118 80 L 122 98 L 112 110 L 98 100 Z" fill="#FACC15" stroke="#CA8A04" strokeWidth="2" strokeLinejoin="round" />
+          {/* Australis (Papua) */}
+          <path d="M 146 86 L 178 90 L 182 110 L 152 112 Z" fill="#FB7185" stroke="#BE123C" strokeWidth="2" strokeLinejoin="round" />
+          {/* Dashed Wallace & Weber Lines */}
+          <line x1="88" y1="64" x2="88" y2="130" stroke="#EA580C" strokeWidth="2.8" strokeDasharray="4 4" />
+          <line x1="134" y1="64" x2="134" y2="130" stroke="#7C3AED" strokeWidth="2.8" strokeDasharray="4 4" />
+          <text x="113" y="156" textAnchor="middle" fill="#065F46" fontSize="12.5" fontWeight="900">Garis Wallace &amp; Weber</text>
+          <rect x="34" y="168" width="158" height="22" rx="11" fill="#D1FAE5" stroke="#10B981" strokeWidth="1.8" />
+          <text x="113" y="183" textAnchor="middle" fill="#047857" fontSize="10.5" fontWeight="900">Asiatis · Peralihan · Australis</text>
 
-          <text x="210" y="232" textAnchor="middle" fill="#065F46" fontSize="16.5" fontWeight="900">Biosfer Nusantara &amp; Mitigasi Bencana! 🌋🛡️</text>
+          {/* Right Card: Disaster Mitigation (Volcano + Wave + Safety Shield) */}
+          <rect x="216" y="48" width="182" height="154" rx="22" fill="#FFF1F2" stroke="#FB7185" strokeWidth="3.5" />
+          {/* Cute Vector Volcano (left side of card) */}
+          <g transform="translate(264, 114)">
+            {/* Smoke Puffs */}
+            <circle cx="0" cy="-34" r="7" fill="#CBD5E1" />
+            <circle cx="10" cy="-40" r="9" fill="#E2E8F0" />
+            {/* Mountain Cone */}
+            <polygon points="-30,18 -8,-20 8,-20 30,18" fill="#78350F" stroke="#451A03" strokeWidth="2.5" strokeLinejoin="round" />
+            {/* Lava Cap */}
+            <path d="M -8 -20 L 8 -20 L 12 -8 L 4 -12 L 0 -5 L -5 -12 L -12 -8 Z" fill="#FB7185" />
+            {/* Blue Wave Accent at Base */}
+            <path d="M -32 22 Q -20 14 -8 22 T 16 22 T 34 22" stroke="#38BDF8" strokeWidth="3" strokeLinecap="round" />
+          </g>
+          {/* Protective Safety Shield with Checkmark (right side of card) */}
+          <g transform="translate(346, 102)">
+            <path d="M 0 -30 L 26 -20 L 24 4 C 22 20 10 28 0 32 C -10 28 -22 20 -24 4 L -26 -20 Z" fill="#10B981" stroke="#065F46" strokeWidth="2.8" strokeLinejoin="round" />
+            <polyline points="-10,2 -2,10 12,-6" stroke="#FFFFFF" strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" />
+          </g>
+          <text x="307" y="156" textAnchor="middle" fill="#9F1239" fontSize="12.5" fontWeight="900">Mitigasi Bencana</text>
+          <rect x="234" y="168" width="146" height="22" rx="11" fill="#FFE4E6" stroke="#FB7185" strokeWidth="1.8" />
+          <text x="307" y="183" textAnchor="middle" fill="#BE123C" fontSize="10.5" fontWeight="900">Pra · Saat · Pasca Bencana</text>
+
+          <text x="210" y="236" textAnchor="middle" fill="#065F46" fontSize="16.5" fontWeight="900">Biosfer Nusantara &amp; Mitigasi Bencana! 🌋🛡️</text>
         </svg>
       );
 

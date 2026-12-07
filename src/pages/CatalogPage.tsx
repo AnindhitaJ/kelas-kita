@@ -117,14 +117,14 @@ export function CatalogPage() {
       if (selectedSemester !== 'Semua' && lesson.semester !== selectedSemester) return false;
       if (selectedSubject !== 'Semua' && lesson.subject !== selectedSubject) return false;
 
-      const q = query.trim().toLowerCase();
+      const q = query.trim().toLowerCase().replace(/^#+/, '').trim();
       if (q) {
         const match =
           lesson.title.toLowerCase().includes(q) ||
           lesson.subtitle.toLowerCase().includes(q) ||
           lesson.subject.toLowerCase().includes(q) ||
-          lesson.topics.some((t) => t.toLowerCase().includes(q)) ||
-          lesson.tags.some((t) => t.toLowerCase().includes(q));
+          lesson.topics.some((t) => t.toLowerCase().replace(/^#+/, '').includes(q)) ||
+          lesson.tags.some((t) => t.toLowerCase().replace(/^#+/, '').includes(q));
         if (!match) return false;
       }
       return true;
